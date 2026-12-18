@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bkcsstk8j70cv"]
+
+[ext_resource type="PackedScene" uid="uid://b7fcllwpu1f2f" path="res://Models/Meshes/Items/Bolt Cutters/bolt_cutters_01_1k.glb" id="1_cbrx8"]
+[ext_resource type="Texture2D" uid="uid://djs13kngvf7ck" path="res://Items/Item Icons/bolt_cutters_icon.png" id="1_hrrpy"]
+[ext_resource type="Script" uid="uid://cwy4g2crx2mns" path="res://Scripts/Utility/Inventory/item_data.gd" id="1_irwqr"]
+
+[resource]
+script = ExtResource("1_irwqr")
+id = "bolt_cutters"
+item_name = "Bolt Cutters"
+description = "Cuts metal. 
+Good for cutting chains specifically"
+icon = ExtResource("1_hrrpy")
+inspect_scene = ExtResource("1_cbrx8")
+metadata/_custom_type_script = "uid://cwy4g2crx2mns"

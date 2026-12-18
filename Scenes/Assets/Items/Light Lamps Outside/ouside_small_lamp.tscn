@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b07svui678y8d"]
+
+[ext_resource type="Script" uid="uid://6yreax82lgv1" path="res://Scripts/Items/Light Triggers/ouside_small_lamp.gd" id="1_q8gw1"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_q8gw1"]
+top_radius = 0.2
+bottom_radius = 0.2
+height = 0.1
+radial_segments = 16
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nfth1"]
+albedo_color = Color(0.29657283, 0.25711703, 0.12924549, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_v0yqp"]
+radius = 0.3
+height = 0.6
+radial_segments = 32
+rings = 16
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q8gw1"]
+emission = Color(0.9384497, 0.9384497, 0.9384497, 1)
+emission_energy_multiplier = 3.0
+
+[node name="ouside_small_lamp" type="Node3D" unique_id=1956683280 node_paths=PackedStringArray("light", "bowl")]
+script = ExtResource("1_q8gw1")
+light = NodePath("lamp_light")
+bowl = NodePath("lamp_mesh")
+
+[node name="lemp_holder" type="MeshInstance3D" parent="." unique_id=2103263841]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.24600273)
+mesh = SubResource("CylinderMesh_q8gw1")
+surface_material_override/0 = SubResource("StandardMaterial3D_nfth1")
+
+[node name="lamp_mesh" type="MeshInstance3D" parent="." unique_id=1646957431]
+cast_shadow = 0
+mesh = SubResource("SphereMesh_v0yqp")
+surface_material_override/0 = SubResource("StandardMaterial3D_q8gw1")
+
+[node name="lamp_light" type="OmniLight3D" parent="." unique_id=823077655]
+visible = false
+shadow_enabled = true
+omni_range = 7.1615415

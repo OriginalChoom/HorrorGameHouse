@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bs1lr03fl71a2"]
+
+[ext_resource type="Script" uid="uid://ctbgt04vi1j78" path="res://Scripts/Items/Light Triggers/basic_light_trigger.gd" id="1_njetv"]
+[ext_resource type="PackedScene" uid="uid://bk0sn04vbjd2y" path="res://Models/Meshes/Items/Light Switches/basic_light_switch.blend" id="1_t0a6c"]
+[ext_resource type="Script" uid="uid://b2kjw1e7xvyfm" path="res://Scripts/Items/Light Triggers/basic_light_trigger_collision.gd" id="3_0i1g8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t0a6c"]
+size = Vector3(0.092502594, 0.09175587, 0.0236969)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0i1g8"]
+size = Vector3(0.09115982, 0.08845997, 0.021621704)
+
+[node name="basic_light_trigger" type="Node3D" unique_id=1954075655]
+script = ExtResource("1_njetv")
+
+[node name="basic_light_switch" parent="." unique_id=1020374223 instance=ExtResource("1_t0a6c")]
+
+[node name="trigger_down" parent="basic_light_switch" index="1" unique_id=32395858]
+visible = false
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1779952912]
+script = ExtResource("3_0i1g8")
+
+[node name="collision_up" type="CollisionShape3D" parent="StaticBody3D" unique_id=52702562]
+transform = Transform3D(1, 0, 0, 0, 0.9580179, -0.28670847, 0, 0.28670847, 0.9580179, 0.00055885315, 0.0024271775, -0.031192932)
+shape = SubResource("BoxShape3D_t0a6c")
+
+[node name="collision_down" type="CollisionShape3D" parent="StaticBody3D" unique_id=1205854090]
+transform = Transform3D(1, 0, 0, 0, 0.9627343, 0.27044922, 0, -0.27044922, 0.9627343, -0.00011253357, -0.003853879, -0.02777655)
+visible = false
+shape = SubResource("BoxShape3D_0i1g8")
+disabled = true
+
+[editable path="basic_light_switch"]

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dgcfkmt52b5dg"]
+
+[ext_resource type="Script" uid="uid://dumn0rv4eb25r" path="res://Scenes/Demo Only/demo_blockade.gd" id="1_jldx7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vpsm0"]
+size = Vector3(2.456707, 1.4726563, 0.18554688)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jldx7"]
+size = Vector3(2.2476807, 1.7809448, 2.0014648)
+
+[node name="DemoBlockade" type="Node3D" unique_id=165675891]
+script = ExtResource("1_jldx7")
+
+[node name="Wall" type="StaticBody3D" parent="." unique_id=1564946617]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wall" unique_id=1694954190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07668877, 0.23632813, -0.0107421875)
+shape = SubResource("BoxShape3D_vpsm0")
+
+[node name="ProximityTrigger" type="Area3D" parent="." unique_id=753992353]
+transform = Transform3D(1, 0, 0, 0, 0.97714216, -0.212587, 0, 0.212587, 0.97714216, 0, -0.44508213, 0.8571495)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ProximityTrigger" unique_id=1778721070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.113098145, -0.25778198, 0.29721963)
+shape = SubResource("BoxShape3D_jldx7")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1216112472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2543268, 0)
+billboard = 1
+text = "Not Part of the Demo"
+outline_size = 8

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bki4eq16w3wi"]
+
+[ext_resource type="Texture2D" uid="uid://dwwt131vm1jlk" path="res://Items/Item Icons/crowbar_icon.png" id="1_asf14"]
+[ext_resource type="Script" uid="uid://cwy4g2crx2mns" path="res://Scripts/Utility/Inventory/item_data.gd" id="1_tgdh5"]
+[ext_resource type="PackedScene" uid="uid://bvb4f037032xi" path="res://Models/Meshes/Items/Crowbar/crowbar_01_4k.glb" id="1_uucj0"]
+
+[resource]
+script = ExtResource("1_tgdh5")
+id = "crowbar"
+item_name = "Crowbar"
+description = "Good for opening stuff"
+icon = ExtResource("1_asf14")
+inspect_scene = ExtResource("1_uucj0")
+metadata/_custom_type_script = "uid://cwy4g2crx2mns"

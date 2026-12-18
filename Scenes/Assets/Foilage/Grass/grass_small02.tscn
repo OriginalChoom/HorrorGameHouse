@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cduywahb3bwg1"]
+
+[ext_resource type="PackedScene" uid="uid://po7268i1ucw4" path="res://Models/Meshes/Outside/Foliage/Grass/grass_small02.glb" id="1_kt8o6"]
+[ext_resource type="Shader" uid="uid://bgfk5v0m2r2ly" path="res://Shaders/grass_sway.gdshader" id="2_6tpbc"]
+[ext_resource type="Texture2D" uid="uid://bcgpna80n863k" path="res://Models/Meshes/Outside/Foliage/Grass/Grass Texture/grass_diffuse.png" id="3_5xmk8"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kf3c8"]
+render_priority = 0
+shader = ExtResource("2_6tpbc")
+shader_parameter/albedo_tex = ExtResource("3_5xmk8")
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/alpha_scissor = 0.25
+shader_parameter/backlight_amount = 0.35
+shader_parameter/ao_strength = 0.050000002375
+shader_parameter/wind_direction = Vector2(1, 0.3)
+shader_parameter/wind_speed = 1.5
+shader_parameter/wind_strength = 0.15
+shader_parameter/wind_scale = 0.4
+shader_parameter/bend_power = 1.5
+shader_parameter/noise_scale = 0.08
+shader_parameter/noise_speed = 0.06
+shader_parameter/light_variation = 0.3
+shader_parameter/normal_tilt = 0.25
+
+[node name="grass_small02" type="Node3D" unique_id=302166993]
+
+[node name="grass_small022" parent="." unique_id=1890288661 instance=ExtResource("1_kt8o6")]
+
+[node name="grass_small02" parent="grass_small022" index="0" unique_id=991899720]
+surface_material_override/0 = SubResource("ShaderMaterial_kf3c8")
+
+[editable path="grass_small022"]

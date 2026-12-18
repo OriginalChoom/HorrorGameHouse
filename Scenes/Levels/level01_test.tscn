@@ -9,27 +9,30 @@
 [ext_resource type="PackedScene" uid="uid://3dsqu2n0msq0" path="res://Scenes/Keys/garden_door_key.tscn" id="6_bkqiw"]
 [ext_resource type="PackedScene" uid="uid://co2dsk7h6t6p4" path="res://Scenes/Doors/shack_door.tscn" id="7_yxqvc"]
 [ext_resource type="PackedScene" uid="uid://dnflfu7m5nme7" path="res://Scenes/Keys/shack_door_lock_key.tscn" id="8_1a12l"]
+[ext_resource type="Resource" uid="uid://bve3fntqn0vjf" path="res://Items/garden_door_key.tres" id="8_llq0u"]
 [ext_resource type="PackedScene" uid="uid://bkv2btq1d4q0m" path="res://Scenes/Safe/safe.tscn" id="9_ecyob"]
+[ext_resource type="Resource" uid="uid://cbvde0y0ixmhi" path="res://Items/shack_door_key.tres" id="9_u4to8"]
 [ext_resource type="PackedScene" uid="uid://bmqc4xft07hdu" path="res://Scenes/Safe/safe_code.tscn" id="10_88gq3"]
 [ext_resource type="PackedScene" uid="uid://dj18v6upmrpvc" path="res://Scenes/Assets/Walls/wall_cracked_interact.tscn" id="14_bkqiw"]
+[ext_resource type="Resource" uid="uid://bki4eq16w3wi" path="res://Items/crowbar.tres" id="14_u4to8"]
 [ext_resource type="PackedScene" uid="uid://5drkl5eo7ldb" path="res://Scenes/Assets/Walls/wall.tscn" id="15_1a12l"]
 [ext_resource type="PackedScene" uid="uid://bqnubilp8t0sj" path="res://Scenes/Assets/Items/crowbar.tscn" id="15_yxqvc"]
 [ext_resource type="PackedScene" uid="uid://dwgvmjdi3yyc0" path="res://Scenes/Mansion/mansion_floor_1.tscn" id="16_1a12l"]
 [ext_resource type="PackedScene" uid="uid://b1fs7heacl3sx" path="res://Scenes/Mansion/mansion_key.tscn" id="17_ecyob"]
 [ext_resource type="Texture2D" uid="uid://c44qghj7hikpm" path="res://Models/Textures/Terrain/Grass/Grass005_2K-JPG_Color.jpg" id="18_drpmx"]
 [ext_resource type="PackedScene" uid="uid://bx8qwmeluytfn" path="res://Scenes/Assets/Walls/wall_only.tscn" id="18_duvi7"]
+[ext_resource type="Resource" uid="uid://c1c7oap6et2ss" path="res://Items/mansion_key.tres" id="18_u4to8"]
 [ext_resource type="Texture2D" uid="uid://c1emy72sxboey" path="res://Models/Textures/Terrain/Grass/Grass005_2K-JPG_NormalGL.jpg" id="19_drpmx"]
 [ext_resource type="PackedScene" uid="uid://x2csmbxvr4hg" path="res://Scenes/Assets/Items/bolt_cutters.tscn" id="19_t2iin"]
 [ext_resource type="Texture2D" uid="uid://honfr71yptxa" path="res://Models/Textures/Terrain/Grass/Grass005_2K-JPG_Roughness.jpg" id="20_flk6o"]
 [ext_resource type="PackedScene" uid="uid://b7itx3e3aj4kc" path="res://Scenes/Point Of Interest/Celler Door/celler_door.tscn" id="20_ickyg"]
+[ext_resource type="Resource" uid="uid://bkcsstk8j70cv" path="res://Items/bolt_cutters.tres" id="20_u4to8"]
 [ext_resource type="PackedScene" uid="uid://c2v60n62al8wl" path="res://Scenes/Mansion/mansion_water_fountain.tscn" id="21_caiox"]
 [ext_resource type="Image" uid="uid://clpj7a2g6yqj3" path="res://Scenes/Levels/Root/Heightmap_0_0.res" id="21_drpmx"]
 [ext_resource type="Image" uid="uid://b2octogwgr34q" path="res://Scenes/Levels/Root/Splatmap_0_0_0.res" id="25_1hov7"]
 [ext_resource type="Texture2D" uid="uid://djjmqamee11qy" path="res://Models/Textures/Terrain/Grass 2/Grass006_2K-JPG_Color.jpg" id="25_eanpk"]
 [ext_resource type="ArrayMesh" uid="uid://dihegmrd216ox" path="res://Models/Meshes/Outside/Foliage/Trees/Trees .tres/spruceLOD0.tres" id="25_ghan2"]
-[ext_resource type="ArrayMesh" uid="uid://cjyebfm6keoxw" path="res://Models/Meshes/Outside/Foliage/Trees/Trees .tres/spruceLOD2.tres" id="26_qdfav"]
 [ext_resource type="Texture2D" uid="uid://qp05h8ur6c2u" path="res://Models/Textures/Terrain/Grass 2/Grass006_2K-JPG_NormalGL.jpg" id="26_ssl2o"]
-[ext_resource type="ArrayMesh" uid="uid://bviu06t38bci8" path="res://Models/Meshes/Outside/Foliage/Trees/Trees .tres/spruceLOD3.tres" id="27_ny580"]
 [ext_resource type="Image" uid="uid://b6nutqeecpilh" path="res://Scenes/Levels/Root/Heightmap_0_1.res" id="27_to388"]
 [ext_resource type="Texture2D" uid="uid://dtdwdu30wkchw" path="res://Models/Textures/Terrain/Grass 2/Grass006_2K-JPG_Roughness.jpg" id="27_u0can"]
 [ext_resource type="Image" uid="uid://dwlbltqy1qqu0" path="res://Scenes/Levels/Root/Splatmap_0_1_0.res" id="28_iaxxy"]
@@ -60,14 +63,59 @@
 [ext_resource type="Texture2D" uid="uid://coc8fq8brip7m" path="res://Models/Textures/Terrain/Dark Grass/Grass003_2K-JPG_Roughness.jpg" id="38_up2x0"]
 [ext_resource type="PackedScene" uid="uid://bnul1ypsj5iil" path="res://Scenes/Mansion/mansion_walkway_slab.tscn" id="39_1hgah"]
 [ext_resource type="Image" uid="uid://ctakjstjchqtr" path="res://Scenes/Levels/Root/Object_1_0_0.res" id="39_eanpk"]
+[ext_resource type="Texture2D" uid="uid://viwxswvllv21" path="res://Models/Textures/Terrain/Gravel Road/Gravel011_2K-JPG_Color.jpg" id="40_2mfbl"]
+[ext_resource type="Texture2D" uid="uid://bbviwhdfhkbyc" path="res://Models/Textures/Terrain/Gravel Road/Gravel011_2K-JPG_NormalGL.jpg" id="41_up2x0"]
+[ext_resource type="Texture2D" uid="uid://tfgghbh3vwxu" path="res://Models/Textures/Terrain/Gravel Road/Gravel011_2K-JPG_Roughness.jpg" id="42_nuqjq"]
 [ext_resource type="Image" uid="uid://dw34e84ljmymu" path="res://Scenes/Levels/Root/Object_0_-1_0.res" id="42_ssl2o"]
 [ext_resource type="Image" uid="uid://xmp4lqkrmipg" path="res://Scenes/Levels/Root/Object_1_-1_0.res" id="45_u0can"]
 [ext_resource type="Image" uid="uid://cxnfd6a26lj0u" path="res://Scenes/Levels/Root/Splatmap_0_0_1.res" id="47_2mfbl"]
+[ext_resource type="Image" uid="uid://b1oxy5t3gydhy" path="res://Scenes/Levels/Root/Object_0_0_1.res" id="51_u4to8"]
 [ext_resource type="Image" uid="uid://cfvf1jiojf1bo" path="res://Scenes/Levels/Root/Splatmap_0_1_1.res" id="51_up2x0"]
 [ext_resource type="Image" uid="uid://3i5e5b25j2cr" path="res://Scenes/Levels/Root/Splatmap_1_1_1.res" id="55_nuqjq"]
+[ext_resource type="Image" uid="uid://c3onxuf6x1lso" path="res://Scenes/Levels/Root/Object_0_1_1.res" id="56_llq0u"]
 [ext_resource type="Image" uid="uid://c57i6y7wugk4" path="res://Scenes/Levels/Root/Splatmap_1_0_1.res" id="59_lfv7j"]
+[ext_resource type="Image" uid="uid://bj1ijwfw0lydu" path="res://Scenes/Levels/Root/Object_1_1_1.res" id="61_758ye"]
 [ext_resource type="Image" uid="uid://qpmbuowlert2" path="res://Scenes/Levels/Root/Splatmap_0_-1_1.res" id="63_cbsv8"]
+[ext_resource type="Image" uid="uid://ct31dndemqbnr" path="res://Scenes/Levels/Root/Object_1_0_1.res" id="66_lqkum"]
 [ext_resource type="Image" uid="uid://v6w0k3111s04" path="res://Scenes/Levels/Root/Splatmap_1_-1_1.res" id="67_ra6ek"]
+[ext_resource type="Image" uid="uid://i3jj75cwr7ja" path="res://Scenes/Levels/Root/Heightmap_-1_1.res" id="69_vjmk1"]
+[ext_resource type="Image" uid="uid://cbmu3ukx2bs7v" path="res://Scenes/Levels/Root/Object_-1_1_0.res" id="70_63yjf"]
+[ext_resource type="Image" uid="uid://bafe3hb87p6ot" path="res://Scenes/Levels/Root/Object_0_-1_1.res" id="71_2keoy"]
+[ext_resource type="Image" uid="uid://uke16uenahf6" path="res://Scenes/Levels/Root/Splatmap_-1_1_0.res" id="71_woysv"]
+[ext_resource type="Image" uid="uid://bw0jb36s76cqb" path="res://Scenes/Levels/Root/Splatmap_-1_1_1.res" id="72_my05a"]
+[ext_resource type="Image" uid="uid://p12sfakj44r8" path="res://Scenes/Levels/Root/Heightmap_-1_0.res" id="73_r4mvv"]
+[ext_resource type="Image" uid="uid://dn68fikom5qxh" path="res://Scenes/Levels/Root/Object_-1_0_0.res" id="74_gsuxw"]
+[ext_resource type="Image" uid="uid://df1swsvfy82hs" path="res://Scenes/Levels/Root/Splatmap_-1_0_0.res" id="75_ovqve"]
+[ext_resource type="Image" uid="uid://dd56g4r866w5g" path="res://Scenes/Levels/Root/Splatmap_-1_0_1.res" id="76_8dod2"]
+[ext_resource type="Image" uid="uid://0txfjooerari" path="res://Scenes/Levels/Root/Object_1_-1_1.res" id="76_u0cdr"]
+[ext_resource type="Image" uid="uid://bmw3ef2jowdxr" path="res://Scenes/Levels/Root/Heightmap_0_4.res" id="77_ptl3f"]
+[ext_resource type="Image" uid="uid://clhp85imtq7u4" path="res://Scenes/Levels/Root/Object_0_4_0.res" id="78_dvm1b"]
+[ext_resource type="Image" uid="uid://b281hvxu8awwx" path="res://Scenes/Levels/Root/Splatmap_0_4_0.res" id="79_hei6j"]
+[ext_resource type="Image" uid="uid://cm16k1hqh6uet" path="res://Scenes/Levels/Root/Splatmap_0_4_1.res" id="80_xflaf"]
+[ext_resource type="Image" uid="uid://cxo25h7kon2mx" path="res://Scenes/Levels/Root/Object_-1_1_1.res" id="81_qdqln"]
+[ext_resource type="Script" uid="uid://unu8ovfren7n" path="res://addons/proton_scatter/src/scatter.gd" id="83_xflaf"]
+[ext_resource type="Script" uid="uid://bm1wsxts6wvub" path="res://addons/proton_scatter/src/stack/modifier_stack.gd" id="84_se0xy"]
+[ext_resource type="Script" uid="uid://bhph16ykypwyh" path="res://addons/proton_scatter/src/modifiers/base_modifier.gd" id="85_24ll8"]
+[ext_resource type="Image" uid="uid://c0phv2tomfjdk" path="res://Scenes/Levels/Root/Object_-1_0_1.res" id="86_8bcpe"]
+[ext_resource type="Script" uid="uid://bwbdqd2koob4u" path="res://addons/proton_scatter/src/modifiers/create_inside_random.gd" id="86_51m5v"]
+[ext_resource type="Script" uid="uid://ceuu8ot1c5vji" path="res://addons/proton_scatter/src/modifiers/randomize_transforms.gd" id="87_rn6v4"]
+[ext_resource type="Script" uid="uid://b0f1eoulyrexr" path="res://addons/proton_scatter/src/modifiers/relax.gd" id="88_12ny5"]
+[ext_resource type="Script" uid="uid://uq5hd48s3t1c" path="res://addons/proton_scatter/src/modifiers/project_on_geometry.gd" id="89_m3p3h"]
+[ext_resource type="Script" uid="uid://b6lcnr2wlgqrb" path="res://addons/proton_scatter/src/scatter_item.gd" id="90_opqas"]
+[ext_resource type="Script" uid="uid://c7xxfbh6jeekr" path="res://addons/proton_scatter/src/scatter_shape.gd" id="91_pbfli"]
+[ext_resource type="Image" uid="uid://dqgktf2qgdjhi" path="res://Scenes/Levels/Root/Object_0_4_1.res" id="91_r80ja"]
+[ext_resource type="Script" uid="uid://c5ttppd64ikat" path="res://addons/proton_scatter/src/shapes/path_shape.gd" id="93_24ll8"]
+[ext_resource type="Script" uid="uid://bvuoca8tro7bt" path="res://addons/proton_scatter/src/shapes/box_shape.gd" id="93_se0xy"]
+[ext_resource type="Script" uid="uid://dapc8t4y5gcq1" path="res://Scripts/Utility/ending_trigger.gd" id="94_24ll8"]
+[ext_resource type="PackedScene" uid="uid://chdu1h4cq6xsc" path="res://Scenes/Assets/Outside/city.tscn" id="96_llq0u"]
+[ext_resource type="PackedScene" uid="uid://x61cg4rh0h3s" path="res://Scenes/Assets/Items/Light Lamps Outside/yard_light_automatic.tscn" id="102_86na2"]
+[ext_resource type="PackedScene" uid="uid://bs1lr03fl71a2" path="res://Scenes/Assets/Items/basic_light_trigger.tscn" id="103_hqc71"]
+[ext_resource type="Script" uid="uid://cqr4duhp6pjd5" path="res://Scripts/Items/Light Triggers/basic_light_trigger_automatic.gd" id="103_s2nry"]
+[ext_resource type="PackedScene" uid="uid://n7vub41gaxot" path="res://Scenes/Assets/Items/Light Lamps Outside/garage_light_outside.tscn" id="104_knbis"]
+[ext_resource type="PackedScene" uid="uid://bfk5uvyqku8la" path="res://Scenes/Assets/Items/Light Lamps Outside/street_lamp.tscn" id="104_s2nry"]
+[ext_resource type="PackedScene" uid="uid://b07svui678y8d" path="res://Scenes/Assets/Items/Light Lamps Outside/ouside_small_lamp.tscn" id="105_knbis"]
+[ext_resource type="PackedScene" uid="uid://bs2veey4ojscy" path="res://Scenes/Assets/Items/Notes/note_pickup.tscn" id="115_758ye"]
+[ext_resource type="Resource" uid="uid://dvr2837ersr44" path="res://Items/Notes & Other Text/Note 01/note_01.tres" id="116_lqkum"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_to8t2"]
 shader = ExtResource("2_lyn8b")
@@ -77,38 +125,43 @@ shader_parameter/ground_color = Color(0.10980392, 0.09019608, 0.06666667, 1)
 shader_parameter/gradient_power = 0.4
 shader_parameter/star_scale = 90.48
 shader_parameter/star_amount = 0.0210000009975
-shader_parameter/star_size = 0.31400001328506
+shader_parameter/star_size = 0.40000001737006
 shader_parameter/star_brightness = 2.0
 shader_parameter/moon_texture = ExtResource("3_itrt6")
 shader_parameter/moon_color = Color(0.8185639, 0.8213616, 0.7870681, 1)
-shader_parameter/moon_radius = 0.04
+shader_parameter/moon_radius = 0.1
 shader_parameter/moon_brightness = 6.0
 shader_parameter/moon_rotation = 0.0
-shader_parameter/halo_size = 0.185
-shader_parameter/halo_strength = 0.25
+shader_parameter/halo_size = 0.12
+shader_parameter/halo_strength = 0.4
 
-[sub_resource type="Sky" id="Sky_to8t2"]
+[sub_resource type="Sky" id="Sky_12ny5"]
 sky_material = SubResource("ShaderMaterial_to8t2")
 
 [sub_resource type="Environment" id="Environment_ickyg"]
 background_mode = 2
-sky = SubResource("Sky_to8t2")
+sky = SubResource("Sky_12ny5")
 ambient_light_source = 1
 ambient_light_color = Color(0.80615675, 0.86671627, 0.8662399, 1)
 ambient_light_energy = 2.0
-tonemap_mode = 2
+tonemap_mode = 3
 ssao_enabled = true
 ssao_intensity = 4.0
 sdfgi_enabled = true
 glow_enabled = true
-fog_enabled = true
-fog_light_color = Color(0.20051634, 0.22125834, 0.25353256, 1)
-fog_light_energy = 0.1
+glow_strength = 1.2
+glow_bloom = 0.01
+glow_blend_mode = 0
+fog_light_color = Color(0.0893183, 0.1006482, 0.12104624, 1)
+fog_light_energy = 0.0
+fog_density = 0.001
 fog_sky_affect = 0.0
-volumetric_fog_enabled = true
 volumetric_fog_emission = Color(0.03529412, 0.0627451, 0.06666667, 1)
-volumetric_fog_emission_energy = 0.2
-adjustment_brightness = 3.0
+volumetric_fog_anisotropy = 0.1
+volumetric_fog_sky_affect = 0.9
+adjustment_brightness = 0.8
+adjustment_contrast = 1.02
+adjustment_saturation = 1.2
 
 [sub_resource type="BoxMesh" id="BoxMesh_caiox"]
 
@@ -134,6 +187,8 @@ name = "Dry Grass"
 albedoTexture = ExtResource("28_s8u66")
 normalTexture = ExtResource("29_31thn")
 roughnessTexture = ExtResource("30_v4g0x")
+textureDetail = 80
+specular = 0.082
 
 [sub_resource type="TextureSetResource" id="TextureSetResource_nuqjq"]
 name = "Dirt Path"
@@ -150,6 +205,7 @@ albedoTexture = ExtResource("33_m01oh")
 normalTexture = ExtResource("34_4ghte")
 roughnessTexture = ExtResource("35_xns2n")
 textureDetail = 100
+specular = 0.074
 
 [sub_resource type="TextureSetResource" id="TextureSetResource_cbsv8"]
 name = "Dark Grass"
@@ -157,9 +213,18 @@ albedoTexture = ExtResource("36_olbe7")
 normalTexture = ExtResource("37_2mfbl")
 roughnessTexture = ExtResource("38_up2x0")
 textureDetail = 100
+specular = 0.054
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_ra6ek"]
+name = "Gravel Road"
+albedoTexture = ExtResource("40_2mfbl")
+normalTexture = ExtResource("41_up2x0")
+roughnessTexture = ExtResource("42_nuqjq")
+textureDetail = 80
+specular = 0.13
 
 [sub_resource type="TextureSetsResource" id="TextureSetsResource_itrt6"]
-textureSets = Array[TextureSetResource]([SubResource("TextureSetResource_lyn8b"), SubResource("TextureSetResource_s8u66"), SubResource("TextureSetResource_sq7fo"), SubResource("TextureSetResource_nuqjq"), SubResource("TextureSetResource_lfv7j"), SubResource("TextureSetResource_cbsv8")])
+textureSets = Array[TextureSetResource]([SubResource("TextureSetResource_lyn8b"), SubResource("TextureSetResource_s8u66"), SubResource("TextureSetResource_sq7fo"), SubResource("TextureSetResource_nuqjq"), SubResource("TextureSetResource_lfv7j"), SubResource("TextureSetResource_cbsv8"), SubResource("TextureSetResource_ra6ek")])
 
 [sub_resource type="ObjectOctreeLODDefinitionResource" id="ObjectOctreeLODDefinitionResource_x5l4i"]
 maxDistance = 80.0
@@ -168,28 +233,16 @@ addCollision = true
 [sub_resource type="ObjectOctreeLODDefinitionResource" id="ObjectOctreeLODDefinitionResource_muulc"]
 maxDistance = 110.0
 
-[sub_resource type="ObjectOctreeLODDefinitionResource" id="ObjectOctreeLODDefinitionResource_223ev"]
-maxDistance = 130.0
-
-[sub_resource type="ObjectOctreeLODDefinitionResource" id="ObjectOctreeLODDefinitionResource_mn8vk"]
-maxDistance = 150.0
-
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_2mfbl"]
 
-[sub_resource type="ObjectOctreeLODMeshDefinitionResource" id="ObjectOctreeLODMeshDefinitionResource_x7pvi"]
+[sub_resource type="ObjectOctreeLODMeshDefinitionResource" id="ObjectOctreeLODMeshDefinitionResource_u0can"]
 mesh = ExtResource("25_ghan2")
 
-[sub_resource type="ObjectOctreeLODMeshDefinitionResource" id="ObjectOctreeLODMeshDefinitionResource_eanpk"]
-mesh = ExtResource("26_qdfav")
-
-[sub_resource type="ObjectOctreeLODMeshDefinitionResource" id="ObjectOctreeLODMeshDefinitionResource_ssl2o"]
-mesh = ExtResource("27_ny580")
-
-[sub_resource type="ObjectOctreeLODMeshDefinitionResource" id="ObjectOctreeLODMeshDefinitionResource_u0can"]
+[sub_resource type="ObjectOctreeLODMeshDefinitionResource" id="ObjectOctreeLODMeshDefinitionResource_nuqjq"]
 mesh = ExtResource("28_q81fv")
 
 [sub_resource type="ObjectOctreeLODMeshesDefinitionResource" id="ObjectOctreeLODMeshesDefinitionResource_s8u66"]
-meshes = Array[ObjectOctreeLODMeshDefinitionResource]([SubResource("ObjectOctreeLODMeshDefinitionResource_x7pvi"), SubResource("ObjectOctreeLODMeshDefinitionResource_eanpk"), SubResource("ObjectOctreeLODMeshDefinitionResource_ssl2o"), SubResource("ObjectOctreeLODMeshDefinitionResource_u0can")])
+meshes = Array[ObjectOctreeLODMeshDefinitionResource]([SubResource("ObjectOctreeLODMeshDefinitionResource_u0can"), SubResource("ObjectOctreeLODMeshDefinitionResource_nuqjq")])
 collisionShape = SubResource("CylinderShape3D_2mfbl")
 
 [sub_resource type="ObjectDefinitionResource" id="ObjectDefinitionResource_31thn"]
@@ -199,71 +252,1097 @@ randomRotation = true
 randomSize = true
 randomSizeFactorMin = 1.0
 randomSizeFactorMax = 1.35
-lodList = Array[ObjectOctreeLODDefinitionResource]([SubResource("ObjectOctreeLODDefinitionResource_x5l4i"), SubResource("ObjectOctreeLODDefinitionResource_muulc"), SubResource("ObjectOctreeLODDefinitionResource_223ev"), SubResource("ObjectOctreeLODDefinitionResource_mn8vk")])
+lodList = Array[ObjectOctreeLODDefinitionResource]([SubResource("ObjectOctreeLODDefinitionResource_x5l4i"), SubResource("ObjectOctreeLODDefinitionResource_muulc")])
 lodMeshes = Array[ObjectOctreeLODMeshesDefinitionResource]([SubResource("ObjectOctreeLODMeshesDefinitionResource_s8u66")])
 
 [sub_resource type="ObjectResource" id="ObjectResource_v4g0x"]
 definition = SubResource("ObjectDefinitionResource_31thn")
 
+[sub_resource type="ObjectOctreeLODDefinitionResource" id="ObjectOctreeLODDefinitionResource_s2nry"]
+maxDistance = 1000.0
+
+[sub_resource type="ObjectOctreeLODMeshDefinitionResource" id="ObjectOctreeLODMeshDefinitionResource_knbis"]
+mesh = ExtResource("28_q81fv")
+
+[sub_resource type="ObjectOctreeLODMeshesDefinitionResource" id="ObjectOctreeLODMeshesDefinitionResource_lha4t"]
+meshes = Array[ObjectOctreeLODMeshDefinitionResource]([SubResource("ObjectOctreeLODMeshDefinitionResource_knbis")])
+
+[sub_resource type="ObjectDefinitionResource" id="ObjectDefinitionResource_tmk2t"]
+strategy = 2
+randomRange = 5.0
+randomRotation = true
+randomSize = true
+randomSizeFactorMin = 1.0
+randomSizeFactorMax = 1.5
+lodList = Array[ObjectOctreeLODDefinitionResource]([SubResource("ObjectOctreeLODDefinitionResource_s2nry")])
+lodMeshes = Array[ObjectOctreeLODMeshesDefinitionResource]([SubResource("ObjectOctreeLODMeshesDefinitionResource_lha4t")])
+
+[sub_resource type="ObjectResource" id="ObjectResource_y3ocg"]
+definition = SubResource("ObjectDefinitionResource_tmk2t")
+
 [sub_resource type="ZoneResource" id="ZoneResource_7vw2v"]
 heightMapImage = ExtResource("21_drpmx")
 splatmapsImage = Array[Image]([ExtResource("25_1hov7"), ExtResource("47_2mfbl")])
-objectsImage = Array[Image]([ExtResource("30_223ev")])
+objectsImage = Array[Image]([ExtResource("30_223ev"), ExtResource("51_u4to8")])
 
 [sub_resource type="ZoneResource" id="ZoneResource_k5sis"]
 zonePosition = Vector2i(0, 1)
 heightMapImage = ExtResource("27_to388")
 splatmapsImage = Array[Image]([ExtResource("28_iaxxy"), ExtResource("51_up2x0")])
-objectsImage = Array[Image]([ExtResource("33_mn8vk")])
+objectsImage = Array[Image]([ExtResource("33_mn8vk"), ExtResource("56_llq0u")])
 
 [sub_resource type="ZoneResource" id="ZoneResource_w2urk"]
 zonePosition = Vector2i(1, 1)
 heightMapImage = ExtResource("29_2flua")
 splatmapsImage = Array[Image]([ExtResource("30_o3bn0"), ExtResource("55_nuqjq")])
-objectsImage = Array[Image]([ExtResource("36_x7pvi")])
+objectsImage = Array[Image]([ExtResource("36_x7pvi"), ExtResource("61_758ye")])
 
 [sub_resource type="ZoneResource" id="ZoneResource_lkdwi"]
 zonePosition = Vector2i(1, 0)
 heightMapImage = ExtResource("31_2flua")
 splatmapsImage = Array[Image]([ExtResource("32_o3bn0"), ExtResource("59_lfv7j")])
-objectsImage = Array[Image]([ExtResource("39_eanpk")])
+objectsImage = Array[Image]([ExtResource("39_eanpk"), ExtResource("66_lqkum")])
 
 [sub_resource type="ZoneResource" id="ZoneResource_ghan2"]
 zonePosition = Vector2i(0, -1)
 heightMapImage = ExtResource("33_lkdwi")
 splatmapsImage = Array[Image]([ExtResource("34_1hgah"), ExtResource("63_cbsv8")])
-objectsImage = Array[Image]([ExtResource("42_ssl2o")])
+objectsImage = Array[Image]([ExtResource("42_ssl2o"), ExtResource("71_2keoy")])
 
 [sub_resource type="ZoneResource" id="ZoneResource_qdfav"]
 zonePosition = Vector2i(1, -1)
 heightMapImage = ExtResource("35_duvi7")
 splatmapsImage = Array[Image]([ExtResource("36_ku6of"), ExtResource("67_ra6ek")])
-objectsImage = Array[Image]([ExtResource("45_u0can")])
+objectsImage = Array[Image]([ExtResource("45_u0can"), ExtResource("76_u0cdr")])
+
+[sub_resource type="ZoneResource" id="ZoneResource_se0xy"]
+zonePosition = Vector2i(-1, 1)
+heightMapImage = ExtResource("69_vjmk1")
+splatmapsImage = Array[Image]([ExtResource("71_woysv"), ExtResource("72_my05a")])
+objectsImage = Array[Image]([ExtResource("70_63yjf"), ExtResource("81_qdqln")])
+
+[sub_resource type="ZoneResource" id="ZoneResource_24ll8"]
+zonePosition = Vector2i(-1, 0)
+heightMapImage = ExtResource("73_r4mvv")
+splatmapsImage = Array[Image]([ExtResource("75_ovqve"), ExtResource("76_8dod2")])
+objectsImage = Array[Image]([ExtResource("74_gsuxw"), ExtResource("86_8bcpe")])
+
+[sub_resource type="ZoneResource" id="ZoneResource_51m5v"]
+zonePosition = Vector2i(0, 4)
+heightMapImage = ExtResource("77_ptl3f")
+splatmapsImage = Array[Image]([ExtResource("79_hei6j"), ExtResource("80_xflaf")])
+objectsImage = Array[Image]([ExtResource("78_dvm1b"), ExtResource("91_r80ja")])
 
 [sub_resource type="ZonesResource" id="ZonesResource_flk6o"]
-zones = Array[ZoneResource]([SubResource("ZoneResource_7vw2v"), SubResource("ZoneResource_k5sis"), SubResource("ZoneResource_w2urk"), SubResource("ZoneResource_lkdwi"), SubResource("ZoneResource_ghan2"), SubResource("ZoneResource_qdfav")])
+zones = Array[ZoneResource]([SubResource("ZoneResource_7vw2v"), SubResource("ZoneResource_k5sis"), SubResource("ZoneResource_w2urk"), SubResource("ZoneResource_lkdwi"), SubResource("ZoneResource_ghan2"), SubResource("ZoneResource_qdfav"), SubResource("ZoneResource_se0xy"), SubResource("ZoneResource_24ll8"), SubResource("ZoneResource_51m5v")])
+
+[sub_resource type="Resource" id="Resource_lqkum"]
+script = ExtResource("86_51m5v")
+amount = 50000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_2keoy"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_u0cdr"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_qdqln"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_8bcpe"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_lqkum"), SubResource("Resource_2keoy"), SubResource("Resource_u0cdr"), SubResource("Resource_qdqln")])
+
+[sub_resource type="Resource" id="Resource_12ny5"]
+script = ExtResource("93_se0xy")
+size = Vector3(416.9439, 10, 187.82411)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Curve3D" id="Curve3D_51m5v"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 123.33681, 0, 74.55781, 0, 0, 0, 0, 0, 0, 117.234055, 0, 50.263634, 0, 0, 0, 0, 0, 0, 112.16084, 0, 31.64193, 0, 0, 0, 0, 0, 0, 107.84593, 0, 18.050545, 0, 0, 0, 0, 0, 0, 104.85376, 0, 8.199448, 0, 0, 0, 0, 0, 0, 102.669464, 0, 0.5412445, 0, 0, 0, 0, 0, 0, 98.964355, 0, -9.884277, 0, 0, 0, 0, 0, 0, 95.253296, 1.9073486e-06, -19.598343, 0, 0, 0, 0, 0, 0, 89.96672, 0, -31.864632, 0, 0, 0, 0, 0, 0, 85.15314, 0, -42.257027, 0, 0, 0, 0, 0, 0, 82.969696, 0, -46.88233, 0, 0, 0, 0, 0, 0, 80.34883, 0, -51.61109, 0, 0, 0, 0, 0, 0, 77.60434, 0, -55.865406, 0, 0, 0, 0, 0, 0, 75.366516, 0, -59.745255, 0, 0, 0, 0, 0, 0, 72.825806, 0, -64.17169, 0, 0, 0, 0, 0, 0, 70.100235, 0, -67.2477, 0, 0, 0, 0, 0, 0, 67.311646, 0, -70.377525, 0, 0, 0, 0, 0, 0, 63.79215, 0, -73.93178, 0, 0, 0, 0, 0, 0, 59.338306, 0, -77.491516, 0, 0, 0, 0, 0, 0, 55.02566, 0, -80.07656, 0, 0, 0, 0, 0, 0, 50.951527, 0, -82.64211, 0, 0, 0, 0, 0, 0, 47.165173, 0, -84.97287, 0, 0, 0, 0, 0, 0, 42.844486, 0, -87.30931, 0, 0, 0, 0, 0, 0, 40.48276, 0, -87.16847, 0, 0, 0, 0, 0, 0, 34.335644, 0, -89.3496, 0, 0, 0, 0, 0, 0, 27.641289, 0, -92.0358, 0, 0, 0, 0, 0, 0, 21.652653, 0, -94.158936, 0, 0, 0, 0, 0, 0, 13.352974, 0, -95.934784, 0, 0, 0, 0, 0, 0, 5.4860497, 0, -97.601654, 0, 0, 0, 0, 0, 0, 0.28893661, 0, -97.02072, 0, 0, 0, 0, 0, 0, -5.3749866, 0, -97.093636, 0, 0, 0, 0, 0, 0, -18.209076, 0, -97.042885, 0, 0, 0, 0, 0, 0, -22.655964, 0, -96.42779, 0, 0, 0, 0, 0, 0, -32.416218, 0, -96.63401, 0, 0, 0, 0, 0, 0, -39.904076, 0, -96.38082, 0, 0, 0, 0, 0, 0, -45.970207, 0, -96.28557, 0, 0, 0, 0, 0, 0, -51.68792, 0, -96.11138, 0, 0, 0, 0, 0, 0, -63.19909, 0, -95.95121, 0, 0, 0, 0, 0, 0, -71.49428, 0, -95.691124, 0, 0, 0, 0, 0, 0, -80.6599, -1.9073486e-06, -95.32155, 0, 0, 0, 0, 0, 0, -89.78967, 0, -95.59213, 0, 0, 0, 0, 0, 0, -95.698395, -1.9073486e-06, -96.75853, 0, 0, 0, 0, 0, 0, -98.187775, 0, -97.176254, 0, 0, 0, 0, 0, 0, -102.295, 0, -98.85641, 0, 0, 0, 0, 0, 0, -104.35454, 0, -100.662674, 0, 0, 0, 0, 0, 0, -114.638565, 0, -99.868614, 0, 0, 0, 0, 0, 0, -112.99103, 0, -96.5784, 0, 0, 0, 0, 0, 0, -109.153625, 0, -91.93482, 0, 0, 0, 0, 0, 0, -103.126434, 0, -89.22672, 0, 0, 0, 0, 0, 0, -98.60478, 0, -88.178894, 0, 0, 0, 0, 0, 0, -94.681366, 0, -86.818245, 0, 0, 0, 0, 0, 0, -90.62755, 0, -86.12999, 0, 0, 0, 0, 0, 0, -79.27316, 0, -86.18171, 0, 0, 0, 0, 0, 0, -58.486153, 0, -86.88085, 0, 0, 0, 0, 0, 0, -25.085922, 0, -87.394745, 0, 0, 0, 0, 0, 0, -4.7801514, 0, -87.4955, 0, 0, 0, 0, 0, 0, 6.5885696, 0, -86.16549, 0, 0, 0, 0, 0, 0, 16.98663, 0, -83.98031, 0, 0, 0, 0, 0, 0, 26.167007, 0, -82.07068, 0, 0, 0, 0, 0, 0, 33.91605, 0, -79.54539, 0, 0, 0, 0, 0, 0, 39.872387, 0, -76.91725, 0, 0, 0, 0, 0, 0, 47.390896, 0, -73.806046, 0, 0, 0, 0, 0, 0, 52.965786, 0, -70.642876, 0, 0, 0, 0, 0, 0, 57.603115, 0, -66.75981, 0, 0, 0, 0, 0, 0, 60.31563, 0, -63.869072, 0, 0, 0, 0, 0, 0, 64.75067, 0, -59.00644, 0, 0, 0, 0, 0, 0, 67.783615, 0, -54.484463, 0, 0, 0, 0, 0, 0, 69.89772, 0, -50.86206, 0, 0, 0, 0, 0, 0, 72.1544, 0, -46.59275, 0, 0, 0, 0, 0, 0, 80.46446, 0, -30.670425, 0, 0, 0, 0, 0, 0, 87.02928, 0, -14.804146, 0, 0, 0, 0, 0, 0, 90.03381, 0, -8.0346985, 0, 0, 0, 0, 0, 0, 94.05879, 0, 2.1279678, 0, 0, 0, 0, 0, 0, 99.27432, 0, 16.846169, 0, 0, 0, 0, 0, 0, 103.414215, 0, 31.569084, 0, 0, 0, 0, 0, 0, 109.20723, 0, 52.579216, 0, 0, 0, 0, 0, 0, 113.365585, -7.6293945e-06, 69.410194, 0, 0, 0, 0, 0, 0, 114.784, 7.6293945e-06, 75.82337, 0, 0, 0, 0, 0, 0, 122.73543, 0, 74.966774),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 79
+
+[sub_resource type="Resource" id="Resource_r21g3"]
+script = ExtResource("93_24ll8")
+thickness = 4.0
+curve = SubResource("Curve3D_51m5v")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Resource" id="Resource_5ee7i"]
+script = ExtResource("93_se0xy")
+size = Vector3(62.700256, 5, 30.566864)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Curve3D" id="Curve3D_24ll8"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -6.8990173, 0, 6.2071533, 0, 0, 0, 0, 0, 0, 1.0153198, 0, 3.5228386, 0, 0, 0, 0, 0, 0, 3.8171387, 0, 1.2243118, 0, 0, 0, 0, 0, 0, 6.1870575, 0, -1.5347366, 0, 0, 0, 0, 0, 0, 8.994362, 0, -6.133602, 0, 0, 0, 0, 0, 0, 11.545944, 0, -10.216003, 0, 0, 0, 0, 0, 0, 13.5624695, 0, -9.837254, 0, 0, 0, 0, 0, 0, 17.028656, 0, -9.512188, 0, 0, 0, 0, 0, 0, 21.367645, 0, -7.9590034, 0, 0, 0, 0, 0, 0, 25.721558, 0, -9.104084, 0, 0, 0, 0, 0, 0, 27.791306, 0, -11.792072, 0, 0, 0, 0, 0, 0, 41.58017, 0, -35.994476, 0, 0, 0, 0, 0, 0, 2.990097, 0, -38.24523, 0, 0, 0, 0, 0, 0, -7.590393, 0, -35.38768, 0, 0, 0, 0, 0, 0, -4.264488, 0, -29.936497, 0, 0, 0, 0, 0, 0, -1.8806305, 0, -28.112984, 0, 0, 0, 0, 0, 0, 1.2326965, 0, -28.521545, 0, 0, 0, 0, 0, 0, 2.6515198, 0, -28.303333, 0, 0, 0, 0, 0, 0, 3.892189, 0, -27.52848, 0, 0, 0, 0, 0, 0, 4.934021, 0, -27.241102, 0, 0, 0, 0, 0, 0, 6.024132, 0, -25.206583, 0, 0, 0, 0, 0, 0, 8.355988, 0, -20.527828, 0, 0, 0, 0, 0, 0, 8.8869705, 0, -15.415607, 0, 0, 0, 0, 0, 0, 6.6699524, 0, -11.979973, 0, 0, 0, 0, 0, 0, 4.2595825, 0, -7.6802254, 0, 0, 0, 0, 0, 0, 1.9337692, 0, -3.9029655, 0, 0, 0, 0, 0, 0, -0.84887695, 0, -2.0869293, 0, 0, 0, 0, 0, 0, -9.114929, 0, 2.0160217, 0, 0, 0, 0, 0, 0, -6.8769684, 0, 6.2199593),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 29
+
+[sub_resource type="Resource" id="Resource_rnows"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_24ll8")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_rn6v4"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -52.018814, 0, -7.1195526, 0, 0, 0, 0, 0, 0, -42.929245, 0, -3.2643547, 0, 0, 0, 0, 0, 0, -36.686966, 0, -2.6667366, 0, 0, 0, 0, 0, 0, -30.245758, 0, -2.3161736, 0, 0, 0, 0, 0, 0, -25.551453, 0, -2.1429443, 0, 0, 0, 0, 0, 0, -21.675217, 0, -2.4470062, 0, 0, 0, 0, 0, 0, -18.390259, 0, -4.380104, 0, 0, 0, 0, 0, 0, -14.444168, 0, -5.0979424, 0, 0, 0, 0, 0, 0, -11.964554, 0, -4.432976, 0, 0, 0, 0, 0, 0, -6.065674, 0, -4.71846, 0, 0, 0, 0, 0, 0, -1.2110138, 0, -3.507061, 0, 0, 0, 0, 0, 0, 3.2094116, 1.9073486e-06, -2.137474, 0, 0, 0, 0, 0, 0, 7.8426514, -1.9073486e-06, -1.381794, 0, 0, 0, 0, 0, 0, 12.856094, 0, 0.06697464, 0, 0, 0, 0, 0, 0, 19.453873, 0, 0.33975983, 0, 0, 0, 0, 0, 0, 25.8042, 1.9073486e-06, 0.33491898, 0, 0, 0, 0, 0, 0, 33.37616, 0, -2.821064, 0, 0, 0, 0, 0, 0, 44.23758, 0, -1.9762306, 0, 0, 0, 0, 0, 0, 45.786102, 0, -9.440247, 0, 0, 0, 0, 0, 0, 45.855057, 0, -23.365685, 0, 0, 0, 0, 0, 0, 35.86975, 0, -25.890568, 0, 0, 0, 0, 0, 0, -47.53636, 0, -24.79345, 0, 0, 0, 0, 0, 0, -51.238953, 0, -12.386356, 0, 0, 0, 0, 0, 0, -52.020218, 0, -7.1089897),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 24
+
+[sub_resource type="Resource" id="Resource_llq0u"]
+script = ExtResource("93_24ll8")
+thickness = 1.0
+curve = SubResource("Curve3D_rn6v4")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_12ny5"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 86.04748, 0, 46.92372, 0, 0, 0, 0, 0, 0, 77.83189, 0, 21.302475, 0, 0, 0, 0, 0, 0, 65.125946, 0, -3.1117706, 0, 0, 0, 0, 0, 0, 43.78832, 0, -28.975632, 0, 0, 0, 0, 0, 0, 19.607973, 0, -33.352493, 0, 0, 0, 0, 0, 0, -11.723072, 0, -27.182785, 0, 0, 0, 0, 0, 0, -35.04239, 0, -26.543854, 0, 0, 0, 0, 0, 0, -59.308563, 0, -36.292297, 0, 0, 0, 0, 0, 0, -82.088196, -3.8146973e-06, -68.19292, 0, 0, 0, 0, 0, 0, -92.69944, 0, -86.40961, 0, 0, 0, 0, 0, 0, -111.87144, 0, -133.09354, 0, 0, 0, 0, 0, 0, -129.14969, 3.8146973e-06, -155.85371, 0, 0, 0, 0, 0, 0, -144.68372, 0, -143.67589, 0, 0, 0, 0, 0, 0, -144.01178, 0, -16.718704, 0, 0, 0, 0, 0, 0, -142.6835, -3.8146973e-06, 46.946274, 0, 0, 0, 0, 0, 0, 86.18266, 0, 46.651596),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 16
+
+[sub_resource type="Resource" id="Resource_u4to8"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_12ny5")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_llq0u"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 20.698364, 0, -40.541187, 0, 0, 0, 0, 0, 0, -2.8673096, 3.8146973e-06, -40.34313, 0, 0, 0, 0, 0, 0, -16.399857, -3.8146973e-06, -25.183014, 0, 0, 0, 0, 0, 0, -16.88115, 3.8146973e-06, -18.20956, 0, 0, 0, 0, 0, 0, -9.85141, 0, -13.263229, 0, 0, 0, 0, 0, 0, -15.548264, 0, 0.08431244, 0, 0, 0, 0, 0, 0, -13.707672, 0, 8.246582, 0, 0, 0, 0, 0, 0, -6.8894806, 0, 29.77021, 0, 0, 0, 0, 0, 0, 21.701706, 0, 62.02797, 0, 0, 0, 0, 0, 0, 25.760895, 0, -35.98285),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 10
+
+[sub_resource type="Resource" id="Resource_758ye"]
+script = ExtResource("93_24ll8")
+thickness = 5.0
+curve = SubResource("Curve3D_llq0u")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Resource" id="Resource_yxon1"]
+script = ExtResource("86_51m5v")
+amount = 25000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_cwqpl"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_6ssgs"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_yd7jc"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_4lrwa"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_yxon1"), SubResource("Resource_cwqpl"), SubResource("Resource_6ssgs"), SubResource("Resource_yd7jc")])
+
+[sub_resource type="Resource" id="Resource_r80ja"]
+script = ExtResource("93_se0xy")
+size = Vector3(416.9439, 10, 187.82411)
+
+[sub_resource type="Curve3D" id="Curve3D_yxon1"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 123.33681, 0, 74.55781, 0, 0, 0, 0, 0, 0, 117.234055, 0, 50.263634, 0, 0, 0, 0, 0, 0, 112.16084, 0, 31.64193, 0, 0, 0, 0, 0, 0, 107.84593, 0, 18.050545, 0, 0, 0, 0, 0, 0, 104.85376, 0, 8.199448, 0, 0, 0, 0, 0, 0, 102.669464, 0, 0.5412445, 0, 0, 0, 0, 0, 0, 98.964355, 0, -9.884277, 0, 0, 0, 0, 0, 0, 95.253296, 1.9073486e-06, -19.598343, 0, 0, 0, 0, 0, 0, 89.96672, 0, -31.864632, 0, 0, 0, 0, 0, 0, 85.15314, 0, -42.257027, 0, 0, 0, 0, 0, 0, 82.969696, 0, -46.88233, 0, 0, 0, 0, 0, 0, 80.34883, 0, -51.61109, 0, 0, 0, 0, 0, 0, 77.60434, 0, -55.865406, 0, 0, 0, 0, 0, 0, 75.366516, 0, -59.745255, 0, 0, 0, 0, 0, 0, 72.825806, 0, -64.17169, 0, 0, 0, 0, 0, 0, 70.100235, 0, -67.2477, 0, 0, 0, 0, 0, 0, 67.311646, 0, -70.377525, 0, 0, 0, 0, 0, 0, 63.79215, 0, -73.93178, 0, 0, 0, 0, 0, 0, 59.338306, 0, -77.491516, 0, 0, 0, 0, 0, 0, 55.02566, 0, -80.07656, 0, 0, 0, 0, 0, 0, 50.951527, 0, -82.64211, 0, 0, 0, 0, 0, 0, 47.165173, 0, -84.97287, 0, 0, 0, 0, 0, 0, 42.844486, 0, -87.30931, 0, 0, 0, 0, 0, 0, 40.48276, 0, -87.16847, 0, 0, 0, 0, 0, 0, 34.335644, 0, -89.3496, 0, 0, 0, 0, 0, 0, 27.641289, 0, -92.0358, 0, 0, 0, 0, 0, 0, 21.652653, 0, -94.158936, 0, 0, 0, 0, 0, 0, 13.352974, 0, -95.934784, 0, 0, 0, 0, 0, 0, 5.4860497, 0, -97.601654, 0, 0, 0, 0, 0, 0, 0.28893661, 0, -97.02072, 0, 0, 0, 0, 0, 0, -5.3749866, 0, -97.093636, 0, 0, 0, 0, 0, 0, -18.209076, 0, -97.042885, 0, 0, 0, 0, 0, 0, -22.655964, 0, -96.42779, 0, 0, 0, 0, 0, 0, -32.416218, 0, -96.63401, 0, 0, 0, 0, 0, 0, -39.904076, 0, -96.38082, 0, 0, 0, 0, 0, 0, -45.970207, 0, -96.28557, 0, 0, 0, 0, 0, 0, -51.68792, 0, -96.11138, 0, 0, 0, 0, 0, 0, -63.19909, 0, -95.95121, 0, 0, 0, 0, 0, 0, -71.49428, 0, -95.691124, 0, 0, 0, 0, 0, 0, -80.6599, -1.9073486e-06, -95.32155, 0, 0, 0, 0, 0, 0, -89.78967, 0, -95.59213, 0, 0, 0, 0, 0, 0, -95.698395, -1.9073486e-06, -96.75853, 0, 0, 0, 0, 0, 0, -98.187775, 0, -97.176254, 0, 0, 0, 0, 0, 0, -102.295, 0, -98.85641, 0, 0, 0, 0, 0, 0, -104.35454, 0, -100.662674, 0, 0, 0, 0, 0, 0, -114.638565, 0, -99.868614, 0, 0, 0, 0, 0, 0, -112.99103, 0, -96.5784, 0, 0, 0, 0, 0, 0, -109.153625, 0, -91.93482, 0, 0, 0, 0, 0, 0, -103.126434, 0, -89.22672, 0, 0, 0, 0, 0, 0, -98.60478, 0, -88.178894, 0, 0, 0, 0, 0, 0, -94.681366, 0, -86.818245, 0, 0, 0, 0, 0, 0, -90.62755, 0, -86.12999, 0, 0, 0, 0, 0, 0, -79.27316, 0, -86.18171, 0, 0, 0, 0, 0, 0, -58.486153, 0, -86.88085, 0, 0, 0, 0, 0, 0, -25.085922, 0, -87.394745, 0, 0, 0, 0, 0, 0, -4.7801514, 0, -87.4955, 0, 0, 0, 0, 0, 0, 6.5885696, 0, -86.16549, 0, 0, 0, 0, 0, 0, 16.98663, 0, -83.98031, 0, 0, 0, 0, 0, 0, 26.167007, 0, -82.07068, 0, 0, 0, 0, 0, 0, 33.91605, 0, -79.54539, 0, 0, 0, 0, 0, 0, 39.872387, 0, -76.91725, 0, 0, 0, 0, 0, 0, 47.390896, 0, -73.806046, 0, 0, 0, 0, 0, 0, 52.965786, 0, -70.642876, 0, 0, 0, 0, 0, 0, 57.603115, 0, -66.75981, 0, 0, 0, 0, 0, 0, 60.31563, 0, -63.869072, 0, 0, 0, 0, 0, 0, 64.75067, 0, -59.00644, 0, 0, 0, 0, 0, 0, 67.783615, 0, -54.484463, 0, 0, 0, 0, 0, 0, 69.89772, 0, -50.86206, 0, 0, 0, 0, 0, 0, 72.1544, 0, -46.59275, 0, 0, 0, 0, 0, 0, 80.46446, 0, -30.670425, 0, 0, 0, 0, 0, 0, 87.02928, 0, -14.804146, 0, 0, 0, 0, 0, 0, 90.03381, 0, -8.0346985, 0, 0, 0, 0, 0, 0, 94.05879, 0, 2.1279678, 0, 0, 0, 0, 0, 0, 99.27432, 0, 16.846169, 0, 0, 0, 0, 0, 0, 103.414215, 0, 31.569084, 0, 0, 0, 0, 0, 0, 109.20723, 0, 52.579216, 0, 0, 0, 0, 0, 0, 113.365585, -7.6293945e-06, 69.410194, 0, 0, 0, 0, 0, 0, 114.784, 7.6293945e-06, 75.82337, 0, 0, 0, 0, 0, 0, 122.73543, 0, 74.966774),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 79
+
+[sub_resource type="Resource" id="Resource_e4oxx"]
+script = ExtResource("93_24ll8")
+thickness = 4.0
+curve = SubResource("Curve3D_yxon1")
+
+[sub_resource type="Resource" id="Resource_oxmya"]
+script = ExtResource("93_se0xy")
+size = Vector3(62.700256, 5, 30.566864)
+
+[sub_resource type="Curve3D" id="Curve3D_cwqpl"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -6.8990173, 0, 6.2071533, 0, 0, 0, 0, 0, 0, 1.0153198, 0, 3.5228386, 0, 0, 0, 0, 0, 0, 3.8171387, 0, 1.2243118, 0, 0, 0, 0, 0, 0, 6.1870575, 0, -1.5347366, 0, 0, 0, 0, 0, 0, 8.994362, 0, -6.133602, 0, 0, 0, 0, 0, 0, 11.545944, 0, -10.216003, 0, 0, 0, 0, 0, 0, 13.5624695, 0, -9.837254, 0, 0, 0, 0, 0, 0, 17.028656, 0, -9.512188, 0, 0, 0, 0, 0, 0, 21.367645, 0, -7.9590034, 0, 0, 0, 0, 0, 0, 25.721558, 0, -9.104084, 0, 0, 0, 0, 0, 0, 27.791306, 0, -11.792072, 0, 0, 0, 0, 0, 0, 41.58017, 0, -35.994476, 0, 0, 0, 0, 0, 0, 2.990097, 0, -38.24523, 0, 0, 0, 0, 0, 0, -7.590393, 0, -35.38768, 0, 0, 0, 0, 0, 0, -4.264488, 0, -29.936497, 0, 0, 0, 0, 0, 0, -1.8806305, 0, -28.112984, 0, 0, 0, 0, 0, 0, 1.2326965, 0, -28.521545, 0, 0, 0, 0, 0, 0, 2.6515198, 0, -28.303333, 0, 0, 0, 0, 0, 0, 3.892189, 0, -27.52848, 0, 0, 0, 0, 0, 0, 4.934021, 0, -27.241102, 0, 0, 0, 0, 0, 0, 6.024132, 0, -25.206583, 0, 0, 0, 0, 0, 0, 8.355988, 0, -20.527828, 0, 0, 0, 0, 0, 0, 8.8869705, 0, -15.415607, 0, 0, 0, 0, 0, 0, 6.6699524, 0, -11.979973, 0, 0, 0, 0, 0, 0, 4.2595825, 0, -7.6802254, 0, 0, 0, 0, 0, 0, 1.9337692, 0, -3.9029655, 0, 0, 0, 0, 0, 0, -0.84887695, 0, -2.0869293, 0, 0, 0, 0, 0, 0, -9.114929, 0, 2.0160217, 0, 0, 0, 0, 0, 0, -6.8769684, 0, 6.2199593),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 29
+
+[sub_resource type="Resource" id="Resource_owx7l"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_cwqpl")
+
+[sub_resource type="Curve3D" id="Curve3D_6ssgs"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -52.018814, 0, -7.1195526, 0, 0, 0, 0, 0, 0, -42.929245, 0, -3.2643547, 0, 0, 0, 0, 0, 0, -36.686966, 0, -2.6667366, 0, 0, 0, 0, 0, 0, -30.245758, 0, -2.3161736, 0, 0, 0, 0, 0, 0, -25.551453, 0, -2.1429443, 0, 0, 0, 0, 0, 0, -21.675217, 0, -2.4470062, 0, 0, 0, 0, 0, 0, -18.390259, 0, -4.380104, 0, 0, 0, 0, 0, 0, -14.444168, 0, -5.0979424, 0, 0, 0, 0, 0, 0, -11.964554, 0, -4.432976, 0, 0, 0, 0, 0, 0, -6.065674, 0, -4.71846, 0, 0, 0, 0, 0, 0, -1.2110138, 0, -3.507061, 0, 0, 0, 0, 0, 0, 3.2094116, 1.9073486e-06, -2.137474, 0, 0, 0, 0, 0, 0, 7.8426514, -1.9073486e-06, -1.381794, 0, 0, 0, 0, 0, 0, 12.856094, 0, 0.06697464, 0, 0, 0, 0, 0, 0, 19.453873, 0, 0.33975983, 0, 0, 0, 0, 0, 0, 25.8042, 1.9073486e-06, 0.33491898, 0, 0, 0, 0, 0, 0, 33.37616, 0, -2.821064, 0, 0, 0, 0, 0, 0, 44.23758, 0, -1.9762306, 0, 0, 0, 0, 0, 0, 45.786102, 0, -9.440247, 0, 0, 0, 0, 0, 0, 45.855057, 0, -23.365685, 0, 0, 0, 0, 0, 0, 35.86975, 0, -25.890568, 0, 0, 0, 0, 0, 0, -47.53636, 0, -24.79345, 0, 0, 0, 0, 0, 0, -51.238953, 0, -12.386356, 0, 0, 0, 0, 0, 0, -52.020218, 0, -7.1089897),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 24
+
+[sub_resource type="Resource" id="Resource_rly8f"]
+script = ExtResource("93_24ll8")
+thickness = 1.0
+curve = SubResource("Curve3D_6ssgs")
+
+[sub_resource type="Curve3D" id="Curve3D_yd7jc"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 86.04748, 0, 46.92372, 0, 0, 0, 0, 0, 0, 77.83189, 0, 21.302475, 0, 0, 0, 0, 0, 0, 65.125946, 0, -3.1117706, 0, 0, 0, 0, 0, 0, 43.78832, 0, -28.975632, 0, 0, 0, 0, 0, 0, 19.607973, 0, -33.352493, 0, 0, 0, 0, 0, 0, -11.723072, 0, -27.182785, 0, 0, 0, 0, 0, 0, -35.04239, 0, -26.543854, 0, 0, 0, 0, 0, 0, -59.308563, 0, -36.292297, 0, 0, 0, 0, 0, 0, -82.088196, -3.8146973e-06, -68.19292, 0, 0, 0, 0, 0, 0, -92.69944, 0, -86.40961, 0, 0, 0, 0, 0, 0, -111.87144, 0, -133.09354, 0, 0, 0, 0, 0, 0, -129.14969, 3.8146973e-06, -155.85371, 0, 0, 0, 0, 0, 0, -144.68372, 0, -143.67589, 0, 0, 0, 0, 0, 0, -144.01178, 0, -16.718704, 0, 0, 0, 0, 0, 0, -142.6835, -3.8146973e-06, 46.946274, 0, 0, 0, 0, 0, 0, 86.18266, 0, 46.651596),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 16
+
+[sub_resource type="Resource" id="Resource_ybyt7"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_yd7jc")
+
+[sub_resource type="Curve3D" id="Curve3D_4lrwa"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 20.698364, 0, -40.541187, 0, 0, 0, 0, 0, 0, -2.8673096, 3.8146973e-06, -40.34313, 0, 0, 0, 0, 0, 0, -16.399857, -3.8146973e-06, -25.183014, 0, 0, 0, 0, 0, 0, -16.88115, 3.8146973e-06, -18.20956, 0, 0, 0, 0, 0, 0, -9.85141, 0, -13.263229, 0, 0, 0, 0, 0, 0, -15.548264, 0, 0.08431244, 0, 0, 0, 0, 0, 0, -13.707672, 0, 8.246582, 0, 0, 0, 0, 0, 0, -6.8894806, 0, 29.77021, 0, 0, 0, 0, 0, 0, 21.701706, 0, 62.02797, 0, 0, 0, 0, 0, 0, 25.760895, 0, -35.98285),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 10
+
+[sub_resource type="Resource" id="Resource_n7gs6"]
+script = ExtResource("93_24ll8")
+thickness = 5.0
+curve = SubResource("Curve3D_4lrwa")
+
+[sub_resource type="Resource" id="Resource_i55ao"]
+script = ExtResource("86_51m5v")
+amount = 50000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_bk71x"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_pgsea"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_87inc"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_f7nhs"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_i55ao"), SubResource("Resource_bk71x"), SubResource("Resource_pgsea"), SubResource("Resource_87inc")])
+
+[sub_resource type="Resource" id="Resource_d5fei"]
+script = ExtResource("93_se0xy")
+size = Vector3(416.9439, 10, 187.82411)
+
+[sub_resource type="Curve3D" id="Curve3D_dsj6c"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 123.33681, 0, 74.55781, 0, 0, 0, 0, 0, 0, 117.234055, 0, 50.263634, 0, 0, 0, 0, 0, 0, 112.16084, 0, 31.64193, 0, 0, 0, 0, 0, 0, 107.84593, 0, 18.050545, 0, 0, 0, 0, 0, 0, 104.85376, 0, 8.199448, 0, 0, 0, 0, 0, 0, 102.669464, 0, 0.5412445, 0, 0, 0, 0, 0, 0, 98.964355, 0, -9.884277, 0, 0, 0, 0, 0, 0, 95.253296, 1.9073486e-06, -19.598343, 0, 0, 0, 0, 0, 0, 89.96672, 0, -31.864632, 0, 0, 0, 0, 0, 0, 85.15314, 0, -42.257027, 0, 0, 0, 0, 0, 0, 82.969696, 0, -46.88233, 0, 0, 0, 0, 0, 0, 80.34883, 0, -51.61109, 0, 0, 0, 0, 0, 0, 77.60434, 0, -55.865406, 0, 0, 0, 0, 0, 0, 75.366516, 0, -59.745255, 0, 0, 0, 0, 0, 0, 72.825806, 0, -64.17169, 0, 0, 0, 0, 0, 0, 70.100235, 0, -67.2477, 0, 0, 0, 0, 0, 0, 67.311646, 0, -70.377525, 0, 0, 0, 0, 0, 0, 63.79215, 0, -73.93178, 0, 0, 0, 0, 0, 0, 59.338306, 0, -77.491516, 0, 0, 0, 0, 0, 0, 55.02566, 0, -80.07656, 0, 0, 0, 0, 0, 0, 50.951527, 0, -82.64211, 0, 0, 0, 0, 0, 0, 47.165173, 0, -84.97287, 0, 0, 0, 0, 0, 0, 42.844486, 0, -87.30931, 0, 0, 0, 0, 0, 0, 40.48276, 0, -87.16847, 0, 0, 0, 0, 0, 0, 34.335644, 0, -89.3496, 0, 0, 0, 0, 0, 0, 27.641289, 0, -92.0358, 0, 0, 0, 0, 0, 0, 21.652653, 0, -94.158936, 0, 0, 0, 0, 0, 0, 13.352974, 0, -95.934784, 0, 0, 0, 0, 0, 0, 5.4860497, 0, -97.601654, 0, 0, 0, 0, 0, 0, 0.28893661, 0, -97.02072, 0, 0, 0, 0, 0, 0, -5.3749866, 0, -97.093636, 0, 0, 0, 0, 0, 0, -18.209076, 0, -97.042885, 0, 0, 0, 0, 0, 0, -22.655964, 0, -96.42779, 0, 0, 0, 0, 0, 0, -32.416218, 0, -96.63401, 0, 0, 0, 0, 0, 0, -39.904076, 0, -96.38082, 0, 0, 0, 0, 0, 0, -45.970207, 0, -96.28557, 0, 0, 0, 0, 0, 0, -51.68792, 0, -96.11138, 0, 0, 0, 0, 0, 0, -63.19909, 0, -95.95121, 0, 0, 0, 0, 0, 0, -71.49428, 0, -95.691124, 0, 0, 0, 0, 0, 0, -80.6599, -1.9073486e-06, -95.32155, 0, 0, 0, 0, 0, 0, -89.78967, 0, -95.59213, 0, 0, 0, 0, 0, 0, -95.698395, -1.9073486e-06, -96.75853, 0, 0, 0, 0, 0, 0, -98.187775, 0, -97.176254, 0, 0, 0, 0, 0, 0, -102.295, 0, -98.85641, 0, 0, 0, 0, 0, 0, -104.35454, 0, -100.662674, 0, 0, 0, 0, 0, 0, -114.638565, 0, -99.868614, 0, 0, 0, 0, 0, 0, -112.99103, 0, -96.5784, 0, 0, 0, 0, 0, 0, -109.153625, 0, -91.93482, 0, 0, 0, 0, 0, 0, -103.126434, 0, -89.22672, 0, 0, 0, 0, 0, 0, -98.60478, 0, -88.178894, 0, 0, 0, 0, 0, 0, -94.681366, 0, -86.818245, 0, 0, 0, 0, 0, 0, -90.62755, 0, -86.12999, 0, 0, 0, 0, 0, 0, -79.27316, 0, -86.18171, 0, 0, 0, 0, 0, 0, -58.486153, 0, -86.88085, 0, 0, 0, 0, 0, 0, -25.085922, 0, -87.394745, 0, 0, 0, 0, 0, 0, -4.7801514, 0, -87.4955, 0, 0, 0, 0, 0, 0, 6.5885696, 0, -86.16549, 0, 0, 0, 0, 0, 0, 16.98663, 0, -83.98031, 0, 0, 0, 0, 0, 0, 26.167007, 0, -82.07068, 0, 0, 0, 0, 0, 0, 33.91605, 0, -79.54539, 0, 0, 0, 0, 0, 0, 39.872387, 0, -76.91725, 0, 0, 0, 0, 0, 0, 47.390896, 0, -73.806046, 0, 0, 0, 0, 0, 0, 52.965786, 0, -70.642876, 0, 0, 0, 0, 0, 0, 57.603115, 0, -66.75981, 0, 0, 0, 0, 0, 0, 60.31563, 0, -63.869072, 0, 0, 0, 0, 0, 0, 64.75067, 0, -59.00644, 0, 0, 0, 0, 0, 0, 67.783615, 0, -54.484463, 0, 0, 0, 0, 0, 0, 69.89772, 0, -50.86206, 0, 0, 0, 0, 0, 0, 72.1544, 0, -46.59275, 0, 0, 0, 0, 0, 0, 80.46446, 0, -30.670425, 0, 0, 0, 0, 0, 0, 87.02928, 0, -14.804146, 0, 0, 0, 0, 0, 0, 90.03381, 0, -8.0346985, 0, 0, 0, 0, 0, 0, 94.05879, 0, 2.1279678, 0, 0, 0, 0, 0, 0, 99.27432, 0, 16.846169, 0, 0, 0, 0, 0, 0, 103.414215, 0, 31.569084, 0, 0, 0, 0, 0, 0, 109.20723, 0, 52.579216, 0, 0, 0, 0, 0, 0, 113.365585, -7.6293945e-06, 69.410194, 0, 0, 0, 0, 0, 0, 114.784, 7.6293945e-06, 75.82337, 0, 0, 0, 0, 0, 0, 122.73543, 0, 74.966774),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 79
+
+[sub_resource type="Resource" id="Resource_q3p7u"]
+script = ExtResource("93_24ll8")
+thickness = 4.0
+curve = SubResource("Curve3D_dsj6c")
+
+[sub_resource type="Resource" id="Resource_t30mr"]
+script = ExtResource("93_se0xy")
+size = Vector3(62.700256, 5, 30.566864)
+
+[sub_resource type="Curve3D" id="Curve3D_6mqud"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -6.8990173, 0, 6.2071533, 0, 0, 0, 0, 0, 0, 1.0153198, 0, 3.5228386, 0, 0, 0, 0, 0, 0, 3.8171387, 0, 1.2243118, 0, 0, 0, 0, 0, 0, 6.1870575, 0, -1.5347366, 0, 0, 0, 0, 0, 0, 8.994362, 0, -6.133602, 0, 0, 0, 0, 0, 0, 11.545944, 0, -10.216003, 0, 0, 0, 0, 0, 0, 13.5624695, 0, -9.837254, 0, 0, 0, 0, 0, 0, 17.028656, 0, -9.512188, 0, 0, 0, 0, 0, 0, 21.367645, 0, -7.9590034, 0, 0, 0, 0, 0, 0, 25.721558, 0, -9.104084, 0, 0, 0, 0, 0, 0, 27.791306, 0, -11.792072, 0, 0, 0, 0, 0, 0, 41.58017, 0, -35.994476, 0, 0, 0, 0, 0, 0, 2.990097, 0, -38.24523, 0, 0, 0, 0, 0, 0, -7.590393, 0, -35.38768, 0, 0, 0, 0, 0, 0, -4.264488, 0, -29.936497, 0, 0, 0, 0, 0, 0, -1.8806305, 0, -28.112984, 0, 0, 0, 0, 0, 0, 1.2326965, 0, -28.521545, 0, 0, 0, 0, 0, 0, 2.6515198, 0, -28.303333, 0, 0, 0, 0, 0, 0, 3.892189, 0, -27.52848, 0, 0, 0, 0, 0, 0, 4.934021, 0, -27.241102, 0, 0, 0, 0, 0, 0, 6.024132, 0, -25.206583, 0, 0, 0, 0, 0, 0, 8.355988, 0, -20.527828, 0, 0, 0, 0, 0, 0, 8.8869705, 0, -15.415607, 0, 0, 0, 0, 0, 0, 6.6699524, 0, -11.979973, 0, 0, 0, 0, 0, 0, 4.2595825, 0, -7.6802254, 0, 0, 0, 0, 0, 0, 1.9337692, 0, -3.9029655, 0, 0, 0, 0, 0, 0, -0.84887695, 0, -2.0869293, 0, 0, 0, 0, 0, 0, -9.114929, 0, 2.0160217, 0, 0, 0, 0, 0, 0, -6.8769684, 0, 6.2199593),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 29
+
+[sub_resource type="Resource" id="Resource_1wwha"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_6mqud")
+
+[sub_resource type="Curve3D" id="Curve3D_i55ao"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -52.018814, 0, -7.1195526, 0, 0, 0, 0, 0, 0, -42.929245, 0, -3.2643547, 0, 0, 0, 0, 0, 0, -36.686966, 0, -2.6667366, 0, 0, 0, 0, 0, 0, -30.245758, 0, -2.3161736, 0, 0, 0, 0, 0, 0, -25.551453, 0, -2.1429443, 0, 0, 0, 0, 0, 0, -21.675217, 0, -2.4470062, 0, 0, 0, 0, 0, 0, -18.390259, 0, -4.380104, 0, 0, 0, 0, 0, 0, -14.444168, 0, -5.0979424, 0, 0, 0, 0, 0, 0, -11.964554, 0, -4.432976, 0, 0, 0, 0, 0, 0, -6.065674, 0, -4.71846, 0, 0, 0, 0, 0, 0, -1.2110138, 0, -3.507061, 0, 0, 0, 0, 0, 0, 3.2094116, 1.9073486e-06, -2.137474, 0, 0, 0, 0, 0, 0, 7.8426514, -1.9073486e-06, -1.381794, 0, 0, 0, 0, 0, 0, 12.856094, 0, 0.06697464, 0, 0, 0, 0, 0, 0, 19.453873, 0, 0.33975983, 0, 0, 0, 0, 0, 0, 25.8042, 1.9073486e-06, 0.33491898, 0, 0, 0, 0, 0, 0, 33.37616, 0, -2.821064, 0, 0, 0, 0, 0, 0, 44.23758, 0, -1.9762306, 0, 0, 0, 0, 0, 0, 45.786102, 0, -9.440247, 0, 0, 0, 0, 0, 0, 45.855057, 0, -23.365685, 0, 0, 0, 0, 0, 0, 35.86975, 0, -25.890568, 0, 0, 0, 0, 0, 0, -47.53636, 0, -24.79345, 0, 0, 0, 0, 0, 0, -51.238953, 0, -12.386356, 0, 0, 0, 0, 0, 0, -52.020218, 0, -7.1089897),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 24
+
+[sub_resource type="Resource" id="Resource_ujbt2"]
+script = ExtResource("93_24ll8")
+thickness = 1.0
+curve = SubResource("Curve3D_i55ao")
+
+[sub_resource type="Curve3D" id="Curve3D_bk71x"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 86.04748, 0, 46.92372, 0, 0, 0, 0, 0, 0, 77.83189, 0, 21.302475, 0, 0, 0, 0, 0, 0, 65.125946, 0, -3.1117706, 0, 0, 0, 0, 0, 0, 43.78832, 0, -28.975632, 0, 0, 0, 0, 0, 0, 19.607973, 0, -33.352493, 0, 0, 0, 0, 0, 0, -11.723072, 0, -27.182785, 0, 0, 0, 0, 0, 0, -35.04239, 0, -26.543854, 0, 0, 0, 0, 0, 0, -59.308563, 0, -36.292297, 0, 0, 0, 0, 0, 0, -82.088196, -3.8146973e-06, -68.19292, 0, 0, 0, 0, 0, 0, -92.69944, 0, -86.40961, 0, 0, 0, 0, 0, 0, -111.87144, 0, -133.09354, 0, 0, 0, 0, 0, 0, -129.14969, 3.8146973e-06, -155.85371, 0, 0, 0, 0, 0, 0, -144.68372, 0, -143.67589, 0, 0, 0, 0, 0, 0, -144.01178, 0, -16.718704, 0, 0, 0, 0, 0, 0, -142.6835, -3.8146973e-06, 46.946274, 0, 0, 0, 0, 0, 0, 86.18266, 0, 46.651596),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 16
+
+[sub_resource type="Resource" id="Resource_lkx4x"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_bk71x")
+
+[sub_resource type="Curve3D" id="Curve3D_pgsea"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 20.698364, 0, -40.541187, 0, 0, 0, 0, 0, 0, -2.8673096, 3.8146973e-06, -40.34313, 0, 0, 0, 0, 0, 0, -16.399857, -3.8146973e-06, -25.183014, 0, 0, 0, 0, 0, 0, -16.88115, 3.8146973e-06, -18.20956, 0, 0, 0, 0, 0, 0, -9.85141, 0, -13.263229, 0, 0, 0, 0, 0, 0, -15.548264, 0, 0.08431244, 0, 0, 0, 0, 0, 0, -13.707672, 0, 8.246582, 0, 0, 0, 0, 0, 0, -6.8894806, 0, 29.77021, 0, 0, 0, 0, 0, 0, 21.701706, 0, 62.02797, 0, 0, 0, 0, 0, 0, 25.760895, 0, -35.98285),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 10
+
+[sub_resource type="Resource" id="Resource_tqyfk"]
+script = ExtResource("93_24ll8")
+thickness = 5.0
+curve = SubResource("Curve3D_pgsea")
+
+[sub_resource type="Resource" id="Resource_1mw40"]
+script = ExtResource("86_51m5v")
+amount = 15000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_enfbq"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+custom_seed = 5454
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_dqw7e"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_24xpg"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_4y6i2"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_1mw40"), SubResource("Resource_enfbq"), SubResource("Resource_dqw7e"), SubResource("Resource_24xpg")])
+
+[sub_resource type="Resource" id="Resource_p16w1"]
+script = ExtResource("93_se0xy")
+size = Vector3(86.71369, 1, 106.71874)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Curve3D" id="Curve3D_se0xy"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 2.7782784, -9.536743e-07, 44.755127, 0, 0, 0, 0, 0, 0, -0.16095924, -9.536743e-07, 52.68424, 0, 0, 0, 0, 0, 0, -7.6849422, -9.536743e-07, 53.2077, 0, 0, 0, 0, 0, 0, -19.69618, -9.536743e-07, 53.618004, 0, 0, 0, 0, 0, 0, -29.334257, -9.536743e-07, 53.459255, 0, 0, 0, 0, 0, 0, -35.09442, -9.536743e-07, 52.78686, 0, 0, 0, 0, 0, 0, -39.900528, -9.536743e-07, 51.794266, 0, 0, 0, 0, 0, 0, -43.228867, -9.536743e-07, 50.509438, 0, 0, 0, 0, 0, 0, -44.9946, -9.536743e-07, 49.276474, 0, 0, 0, 0, 0, 0, -53.2061, -9.536743e-07, 55.015686, 0, 0, 0, 0, 0, 0, -44.691216, -9.536743e-07, 57.890144, 0, 0, 0, 0, 0, 0, -20.825235, -9.536743e-07, 59.436874, 0, 0, 0, 0, 0, 0, 1.8748226, -9.536743e-07, 58.10749, 0, 0, 0, 0, 0, 0, 17.521214, -9.536743e-07, 57.94776, 0, 0, 0, 0, 0, 0, 47.633423, -9.536743e-07, 57.874214, 0, 0, 0, 0, 0, 0, 52.495644, -9.536743e-07, 57.444622, 0, 0, 0, 0, 0, 0, 52.40599, -9.536743e-07, 51.79652, 0, 0, 0, 0, 0, 0, 48.50611, -9.536743e-07, 51.77411, 0, 0, 0, 0, 0, 0, 41.659485, -9.536743e-07, 51.82981, 0, 0, 0, 0, 0, 0, 36.818256, -9.536743e-07, 51.919464, 0, 0, 0, 0, 0, 0, 32.42529, -9.536743e-07, 51.94188, 0, 0, 0, 0, 0, 0, 26.420765, -9.536743e-07, 52.00087, 0, 0, 0, 0, 0, 0, 20.727839, -9.536743e-07, 52.112938, 0, 0, 0, 0, 0, 0, 11.6565695, -9.536743e-07, 52.49168, 0, 0, 0, 0, 0, 0, 9.146611, -9.536743e-07, 49.07451, 0, 0, 0, 0, 0, 0, 8.3906, -9.536743e-07, 44.719883, 0, 0, 0, 0, 0, 0, 2.77063, -9.536743e-07, 44.760536),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 27
+
+[sub_resource type="Resource" id="Resource_m3p3h"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_se0xy")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_m3p3h"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -0.3141899, -9.536743e-07, 43.28857, 0, 0, 0, 0, 0, 0, -2.1311378, -9.536743e-07, 41.96801, 0, 0, 0, 0, 0, 0, -3.7691612, -9.536743e-07, 40.19087, 0, 0, 0, 0, 0, 0, -5.2943172, -9.536743e-07, 37.190254, 0, 0, 0, 0, 0, 0, -5.747925, -9.536743e-07, 33.53116, 0, 0, 0, 0, 0, 0, -5.4519863, -9.536743e-07, 30.805643, 0, 0, 0, 0, 0, 0, -4.242365, -9.536743e-07, 27.811838, 0, 0, 0, 0, 0, 0, -2.4485226, -9.536743e-07, 25.019018, 0, 0, 0, 0, 0, 0, 0.30336, -9.536743e-07, 21.78329, 0, 0, 0, 0, 0, 0, -0.3209133, -9.536743e-07, 21.019672, 0, 0, 0, 0, 0, 0, -0.47211647, -9.536743e-07, 19.47741, 0, 0, 0, 0, 0, 0, -0.41163445, -9.536743e-07, 16.755768, 0, 0, 0, 0, 0, 0, 11.382145, -9.536743e-07, 16.695286, 0, 0, 0, 0, 0, 0, 11.382145, -9.536743e-07, 20.656788, 0, 0, 0, 0, 0, 0, 11.109982, -9.536743e-07, 21.110394, 0, 0, 0, 0, 0, 0, 12.7158985, -9.536743e-07, 21.322638, 0, 0, 0, 0, 0, 0, 14.621047, -9.536743e-07, 21.292397, 0, 0, 0, 0, 0, 0, 16.616919, -9.536743e-07, 20.959751, 0, 0, 0, 0, 0, 0, 18.915194, -9.536743e-07, 20.415424, 0, 0, 0, 0, 0, 0, 20.874422, -9.536743e-07, 19.798088, 0, 0, 0, 0, 0, 0, 22.809813, -9.536743e-07, 19.163038, 0, 0, 0, 0, 0, 0, 24.593998, -9.536743e-07, 18.407028, 0, 0, 0, 0, 0, 0, 26.468908, -9.536743e-07, 17.409092, 0, 0, 0, 0, 0, 0, 28.329472, -9.536743e-07, 16.448284, 0, 0, 0, 0, 0, 0, 30.264858, -9.536743e-07, 15.450348, 0, 0, 0, 0, 0, 0, 31.716404, -9.536743e-07, 14.573376, 0, 0, 0, 0, 0, 0, 33.077225, -9.536743e-07, 13.5452, 0, 0, 0, 0, 0, 0, 33.923958, -9.536743e-07, 12.698467, 0, 0, 0, 0, 0, 0, 35.110573, -9.536743e-07, 10.867199, 0, 0, 0, 0, 0, 0, 35.464348, -9.536743e-07, 9.325531, 0, 0, 0, 0, 0, 0, 35.61994, -9.536743e-07, 8.014101, 0, 0, 0, 0, 0, 0, 35.37544, -9.536743e-07, 6.4137115, 0, 0, 0, 0, 0, 0, 34.753063, -9.536743e-07, 4.9911423, 0, 0, 0, 0, 0, 0, 33.483986, 0, 3.503315, 0, 0, 0, 0, 0, 0, 32.99801, 0, 3.302309, 0, 0, 0, 0, 0, 0, 32.999207, 0, -10.357594, 0, 0, 0, 0, 0, 0, 36.746758, 0, -10.384266, 0, 0, 0, 0, 0, 0, 38.475407, -9.536743e-07, -10.416096, 0, 0, 0, 0, 0, 0, 40.12025, -9.536743e-07, -10.28273, 0, 0, 0, 0, 0, 0, 41.653957, -9.536743e-07, -10.149364, 0, 0, 0, 0, 0, 0, 42.87648, -9.536743e-07, -9.971546, 0, 0, 0, 0, 0, 0, 43.921177, -9.536743e-07, -9.727039, 0, 0, 0, 0, 0, 0, 45.077015, -9.536743e-07, -9.282486, 0, 0, 0, 0, 0, 0, 45.921665, -9.536743e-07, -8.726795, 0, 0, 0, 0, 0, 0, 46.521812, -9.536743e-07, -8.037739, 0, 0, 0, 0, 0, 0, 46.764973, -9.536743e-07, -7.378948, 0, 0, 0, 0, 0, 0, 47.089214, -9.536743e-07, -6.2981453, 0, 0, 0, 0, 0, 0, 47.3414, -9.536743e-07, -5.2053375, 0, 0, 0, 0, 0, 0, 47.485508, -9.536743e-07, -4.0885086, 0, 0, 0, 0, 0, 0, 47.599403, -9.536743e-07, -2.8599434, 0, 0, 0, 0, 0, 0, 47.61574, -9.536743e-07, -1.7489624, 0, 0, 0, 0, 0, 0, 47.68109, -9.536743e-07, -0.44192123, 0, 0, 0, 0, 0, 0, 47.716583, -9.536743e-07, 1.2473812, 0, 0, 0, 0, 0, 0, 47.683907, -9.536743e-07, 2.848503, 0, 0, 0, 0, 0, 0, 47.602215, -9.536743e-07, 4.6130047, 0, 0, 0, 0, 0, 0, 47.45517, -9.536743e-07, 5.920044, 0, 0, 0, 0, 0, 0, 47.25009, -9.536743e-07, 7.577383, 0, 0, 0, 0, 0, 0, 46.93967, -9.536743e-07, 8.819069, 0, 0, 0, 0, 0, 0, 46.48221, -9.536743e-07, 10.093431, 0, 0, 0, 0, 0, 0, 45.796013, -9.536743e-07, 11.56385, 0, 0, 0, 0, 0, 0, 44.63227, -9.536743e-07, 13.634972, 0, 0, 0, 0, 0, 0, 43.341576, -9.536743e-07, 15.219757, 0, 0, 0, 0, 0, 0, 41.801376, -9.536743e-07, 16.895206, 0, 0, 0, 0, 0, 0, 40.347298, -9.536743e-07, 18.120556, 0, 0, 0, 0, 0, 0, 38.688343, -9.536743e-07, 19.315945, 0, 0, 0, 0, 0, 0, 36.923843, -9.536743e-07, 20.590307, 0, 0, 0, 0, 0, 0, 35.339058, -9.536743e-07, 21.603262, 0, 0, 0, 0, 0, 0, 33.236855, -9.536743e-07, 22.878315, 0, 0, 0, 0, 0, 0, 30.98221, -9.536743e-07, 24.021973, 0, 0, 0, 0, 0, 0, 29.70785, -9.536743e-07, 24.724506, 0, 0, 0, 0, 0, 0, 28.580528, -9.536743e-07, 25.214645, 0, 0, 0, 0, 0, 0, 27.177074, -9.536743e-07, 25.77356, 0, 0, 0, 0, 0, 0, 26.033415, -9.536743e-07, 26.116657, 0, 0, 0, 0, 0, 0, 24.432293, -9.536743e-07, 26.606796, 0, 0, 0, 0, 0, 0, 22.52075, -9.536743e-07, 27.292992, 0, 0, 0, 0, 0, 0, 21.279062, -9.536743e-07, 27.881159, 0, 0, 0, 0, 0, 0, 20.487938, -9.536743e-07, 28.257523, 0, 0, 0, 0, 0, 0, 19.622025, -9.536743e-07, 28.829353, 0, 0, 0, 0, 0, 0, 18.968504, -9.536743e-07, 29.352169, 0, 0, 0, 0, 0, 0, 18.380337, -9.536743e-07, 29.809631, 0, 0, 0, 0, 0, 0, 17.87386, -9.536743e-07, 30.348785, 0, 0, 0, 0, 0, 0, 17.38372, -9.536743e-07, 31.231035, 0, 0, 0, 0, 0, 0, 17.07124, -9.536743e-07, 32.06019, 0, 0, 0, 0, 0, 0, 16.924196, -9.536743e-07, 33.024128, 0, 0, 0, 0, 0, 0, 16.827753, -9.536743e-07, 34.390427, 0, 0, 0, 0, 0, 0, 16.582684, -9.536743e-07, 36.22028, 0, 0, 0, 0, 0, 0, 16.43564, -9.536743e-07, 37.069855, 0, 0, 0, 0, 0, 0, 16.174234, -9.536743e-07, 37.952103, 0, 0, 0, 0, 0, 0, 15.88015, -9.536743e-07, 38.670975, 0, 0, 0, 0, 0, 0, 15.346738, -9.536743e-07, 39.62697, 0, 0, 0, 0, 0, 0, 14.872937, -9.536743e-07, 40.34584, 0, 0, 0, 0, 0, 0, 14.28477, -9.536743e-07, 41.06471, 0, 0, 0, 0, 0, 0, 13.565899, -9.536743e-07, 41.685555, 0, 0, 0, 0, 0, 0, 12.683648, -9.536743e-07, 42.453438, 0, 0, 0, 0, 0, 0, 11.834073, -9.536743e-07, 43.02527, 0, 0, 0, 0, 0, 0, 10.772104, -9.536743e-07, 43.69512, 0, 0, 0, 0, 0, 0, 9.530418, -9.536743e-07, 44.266953, 0, 0, 0, 0, 0, 0, 8.5742035, -9.536743e-07, 44.601913, 0, 0, 0, 0, 0, 0, 2.7379246, -9.536743e-07, 44.58709, 0, 0, 0, 0, 0, 0, 1.1015205, -9.536743e-07, 44.048473, 0, 0, 0, 0, 0, 0, 0.09178734, -9.536743e-07, 43.527992, 0, 0, 0, 0, 0, 0, -0.1476345, -9.536743e-07, 43.392666),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 102
+
+[sub_resource type="Resource" id="Resource_opqas"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_m3p3h")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_pbfli"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 26.239603, -9.536743e-07, -35.50224, 0, 0, 0, 0, 0, 0, 26.220175, -9.536743e-07, -36.182217, 0, 0, 0, 0, 0, 0, 25.453264, -9.536743e-07, -36.47324, 0, 0, 0, 0, 0, 0, 24.625364, -9.536743e-07, -36.7792, 0, 0, 0, 0, 0, 0, 24.148422, -9.536743e-07, -37.22015, 0, 0, 0, 0, 0, 0, 24.013344, 0, -37.41164, 0, 0, 0, 0, 0, 0, 20.989801, -9.536743e-07, -37.40913, 0, 0, 0, 0, 0, 0, 14.11859, -9.536743e-07, -37.411617, 0, 0, 0, 0, 0, 0, -26.484957, -9.536743e-07, -37.409046, 0, 0, 0, 0, 0, 0, -25.995, -9.536743e-07, -16.924606, 0, 0, 0, 0, 0, 0, -14.598948, -9.536743e-07, -16.918892, 0, 0, 0, 0, 0, 0, -13.807043, -9.536743e-07, -16.873898, 0, 0, 0, 0, 0, 0, -12.970144, -9.536743e-07, -16.69392, 0, 0, 0, 0, 0, 0, -11.93527, -9.536743e-07, -16.315964, 0, 0, 0, 0, 0, 0, -9.476133, -9.536743e-07, -16.215885, 0, 0, 0, 0, 0, 0, -9.287153, -9.536743e-07, -16.458858, 0, 0, 0, 0, 0, 0, -8.954195, -9.536743e-07, -16.503853, 0, 0, 0, 0, 0, 0, -8.59424, -9.536743e-07, -16.503853, 0, 0, 0, 0, 0, 0, -8.144293, -9.536743e-07, -16.386864, 0, 0, 0, 0, 0, 0, -7.496372, -9.536743e-07, -16.125896, 0, 0, 0, 0, 0, 0, -6.490425, -9.536743e-07, -15.606071, 0, 0, 0, 0, 0, 0, -5.7075195, -9.536743e-07, -15.210117, 0, 0, 0, 0, 0, 0, -4.996605, -9.536743e-07, -14.86816, 0, 0, 0, 0, 0, 0, -4.1327095, -9.536743e-07, -14.616188, 0, 0, 0, 0, 0, 0, -3.3947983, -9.536743e-07, -14.436211, 0, 0, 0, 0, 0, 0, -2.5129032, -9.536743e-07, -14.310226, 0, 0, 0, 0, 0, 0, -1.9795761, -9.536743e-07, -14.268631, 0, 0, 0, 0, 0, 0, -1.1786709, -9.536743e-07, -14.241634, 0, 0, 0, 0, 0, 0, -0.2697811, -9.536743e-07, -14.214638, 0, 0, 0, 0, 0, 0, 0.83992195, -9.536743e-07, -14.309792, 0, 0, 0, 0, 0, 0, 1.5508366, -9.536743e-07, -14.390781, 0, 0, 0, 0, 0, 0, 2.3967342, -9.536743e-07, -14.588757, 0, 0, 0, 0, 0, 0, 2.9996624, -9.536743e-07, -14.840729, 0, 0, 0, 0, 0, 0, 3.5395966, -9.536743e-07, -15.1376915, 0, 0, 0, 0, 0, 0, 4.0255394, -9.536743e-07, -15.515648, 0, 0, 0, 0, 0, 0, 4.412491, -9.536743e-07, -15.902599, 0, 0, 0, 0, 0, 0, 4.799446, -9.536743e-07, -16.469532, 0, 0, 0, 0, 0, 0, 5.1941547, -9.536743e-07, -17.22372, 0, 0, 0, 0, 0, 0, 5.581108, -9.536743e-07, -18.150608, 0, 0, 0, 0, 0, 0, 5.9161854, -9.536743e-07, -19.102043, 0, 0, 0, 0, 0, 0, 6.366131, -9.536743e-07, -20.793839, 0, 0, 0, 0, 0, 0, 6.628357, -9.536743e-07, -21.974056, 0, 0, 0, 0, 0, 0, 6.7903385, -9.536743e-07, -23.062927, 0, 0, 0, 0, 0, 0, 6.961319, -9.536743e-07, -24.322777, 0, 0, 0, 0, 0, 0, 7.1337624, -9.536743e-07, -25.114208, 0, 0, 0, 0, 0, 0, 7.439726, -9.536743e-07, -25.897114, 0, 0, 0, 0, 0, 0, 7.8176804, -9.536743e-07, -26.59903, 0, 0, 0, 0, 0, 0, 8.222631, -9.536743e-07, -27.057976, 0, 0, 0, 0, 0, 0, 8.315237, -9.536743e-07, -29.56697, 0, 0, 0, 0, 0, 0, 8.319342, -9.536743e-07, -31.928295, 0, 0, 0, 0, 0, 0, 8.329559, -9.536743e-07, -34.817753, 0, 0, 0, 0, 0, 0, 14.650296, -9.536743e-07, -34.822933, 0, 0, 0, 0, 0, 0, 23.801466, -9.536743e-07, -34.819363, 0, 0, 0, 0, 0, 0, 26.245485, -9.536743e-07, -34.880627, 0, 0, 0, 0, 0, 0, 26.236486, -9.536743e-07, -35.51955),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 55
+
+[sub_resource type="Resource" id="Resource_wt0h8"]
+script = ExtResource("93_24ll8")
+thickness = 1.5
+curve = SubResource("Curve3D_pbfli")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_opqas"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -42.475204, 0, -0.49418926, 0, 0, 0, 0, 0, 0, -42.42292, 0, 0.52537155, 0, 0, 0, 0, 0, 0, 46.747868, 0, 0.57380486, 0, 0, 0, 0, 0, 0, 46.50019, 0, -0.5732765),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="Resource" id="Resource_pbfli"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_opqas")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_wt0h8"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 19.643791, 0, -26.184471, 0, 0, 0, 0, 0, 0, 11.348168, 0, -26.252998, 0, 0, 0, 0, 0, 0, 11.309867, 0, -25.488537, 0, 0, 0, 0, 0, 0, 2.6052427, 0, -25.504509, 0, 0, 0, 0, 0, 0, 2.6383495, 0, -22.860016, 0, 0, 0, 0, 0, 0, -6.956465, 0, -22.972897, 0, 0, 0, 0, 0, 0, -6.949646, 0, -25.77383, 0, 0, 0, 0, 0, 0, -15.540066, 0, -25.752766, 0, 0, 0, 0, 0, 0, -15.564678, 0, -26.210052, 0, 0, 0, 0, 0, 0, -21.553333, 0, -26.306377, 0, 0, 0, 0, 0, 0, -21.662804, 0, -22.343258, 0, 0, 0, 0, 0, 0, -22.33757, 0, -22.359943, 0, 0, 0, 0, 0, 0, -22.33714, 0, -21.303843, 0, 0, 0, 0, 0, 0, -29.446434, 0, -21.309929, 0, 0, 0, 0, 0, 0, -29.421593, 0, -22.548225, 0, 0, 0, 0, 0, 0, -30.27415, 0, -22.579826, 0, 0, 0, 0, 0, 0, -30.175106, 0, -31.263367, 0, 0, 0, 0, 0, 0, -33.712013, 0, -31.228584, 0, 0, 0, 0, 0, 0, -33.765823, 2.3841858e-07, -35.106915, 0, 0, 0, 0, 0, 0, -32.97708, 0, -36.06976, 0, 0, 0, 0, 0, 0, -33.056866, 0, -41.09065, 0, 0, 0, 0, 0, 0, -33.682842, 2.3841858e-07, -46.03515, 0, 0, 0, 0, 0, 0, -31.32124, 0, -45.993004, 0, 0, 0, 0, 0, 0, -31.323788, 0, -50.5763, 0, 0, 0, 0, 0, 0, -20.768295, 0, -50.560745, 0, 0, 0, 0, 0, 0, -20.35284, 0, -51.96554, 0, 0, 0, 0, 0, 0, -18.773056, 0, -52.429485, 0, 0, 0, 0, 0, 0, -17.236515, -2.3841858e-07, -52.408638, 0, 0, 0, 0, 0, 0, -15.3646965, 0, -51.63961, 0, 0, 0, 0, 0, 0, -15.364754, 2.3841858e-07, -50.372543, 0, 0, 0, 0, 0, 0, -12.088264, 0, -50.36655, 0, 0, 0, 0, 0, 0, -12.06888, -2.3841858e-07, -51.43081, 0, 0, 0, 0, 0, 0, -10.229858, 2.3841858e-07, -52.063946, 0, 0, 0, 0, 0, 0, -8.640366, 2.3841858e-07, -52.056652, 0, 0, 0, 0, 0, 0, -6.9435596, 0, -51.385563, 0, 0, 0, 0, 0, 0, -6.902769, 0, -50.52363, 0, 0, 0, 0, 0, 0, -6.516926, 0, -50.5049, 0, 0, 0, 0, 0, 0, -6.505083, 0, -49.44184, 0, 0, 0, 0, 0, 0, 1.812294, 0, -49.49183, 0, 0, 0, 0, 0, 0, 1.844141, -2.3841858e-07, -74.14869, 0, 0, 0, 0, 0, 0, 15.949037, 0, -74.183464, 0, 0, 0, 0, 0, 0, 21.003376, 0, -74.19529, 0, 0, 0, 0, 0, 0, 34.520218, 0, -60.791832, 0, 0, 0, 0, 0, 0, 25.052986, 0, -51.202427, 0, 0, 0, 0, 0, 0, 25.70561, 2.3841858e-07, -30.618973, 0, 0, 0, 0, 0, 0, 19.597443, 0, -30.874409, 0, 0, 0, 0, 0, 0, 19.765385, 0, -26.190628),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 47
+
+[sub_resource type="Resource" id="Resource_86na2"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_wt0h8")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_86na2"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -36.26475, 0, -48.57967, 0, 0, 0, 0, 0, 0, -33.864155, 0, -48.557236, 0, 0, 0, 0, 0, 0, -33.859573, 0, -45.821995, 0, 0, 0, 0, 0, 0, -39.160034, 0, -45.696033, 0, 0, 0, 0, 0, 0, -39.42405, 0, -42.81216, 0, 0, 0, 0, 0, 0, -47.471508, 2.3841858e-07, -42.96668, 0, 0, 0, 0, 0, 0, -47.45372, 0, -46.43821, 0, 0, 0, 0, 0, 0, -47.368786, 0, -47.292824, 0, 0, 0, 0, 0, 0, -46.445614, 0, -47.837543, 0, 0, 0, 0, 0, 0, -45.56361, 0, -48.269558, 0, 0, 0, 0, 0, 0, -44.52084, 4.7683716e-07, -48.420513, 0, 0, 0, 0, 0, 0, -43.12771, 0, -48.45412, 0, 0, 0, 0, 0, 0, -41.89857, 4.7683716e-07, -48.41654, 0, 0, 0, 0, 0, 0, -40.61936, 0, -48.301224, 0, 0, 0, 0, 0, 0, -36.207066, 0, -48.13568, 0, 0, 0, 0, 0, 0, -36.25405, 0, -48.423748),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 16
+
+[sub_resource type="Resource" id="Resource_hqc71"]
+script = ExtResource("93_24ll8")
+thickness = 1.0
+curve = SubResource("Curve3D_86na2")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_hqc71"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -4.061899, 0, -94.47992, 0, 0, 0, 0, 0, 0, -3.9050446, 0, -92.15321, 0, 0, 0, 0, 0, 0, -3.6697578, 0, -90.45394, 0, 0, 0, 0, 0, 0, -4.1664696, 0, -88.38867, 0, 0, 0, 0, 0, 0, -4.061899, 0, -86.3234, 0, 0, 0, 0, 0, 0, -4.356661, 0, -82.957596, 0, 0, 0, 0, 0, 0, -4.2782326, 0, -80.60476, 0, 0, 0, 0, 0, 0, -4.8272285, 0, -77.49378),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 8
+
+[sub_resource type="Resource" id="Resource_dsj6c"]
+script = ExtResource("93_24ll8")
+thickness = 3.0
+curve = SubResource("Curve3D_hqc71")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_q3p7u"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -33.751816, 0, -59.45835, 0, 0, 0, 0, 0, 0, -39.007126, 0, -59.441875, 0, 0, 0, 0, 0, 0, -38.9376, 0, -16.838902, 0, 0, 0, 0, 0, 0, -18.588764, 0, -16.876335, 0, 0, 0, 0, 0, 0, -18.656002, 0, -19.745216, 0, 0, 0, 0, 0, 0, -8.144241, 0, -19.83487, 0, 0, 0, 0, 0, 0, -8.233894, 0, -21.896877, 0, 0, 0, 0, 0, 0, -20.516293, 0, -21.807226, 0, 0, 0, 0, 0, 0, -20.605946, 0, -18.960758, 0, 0, 0, 0, 0, 0, -36.95904, 0, -18.856789, 0, 0, 0, 0, 0, 0, -36.96885, 0, -57.404724, 0, 0, 0, 0, 0, 0, -33.786182, 0, -57.42714, 0, 0, 0, 0, 0, 0, -33.76377, 0, -59.08571),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 13
+
+[sub_resource type="Resource" id="Resource_6mqud"]
+script = ExtResource("93_24ll8")
+thickness = 1.0
+curve = SubResource("Curve3D_q3p7u")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Resource" id="Resource_pupw0"]
+script = ExtResource("86_51m5v")
+amount = 5000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_grnjy"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 1, 0.1)
+custom_seed = 5454
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_ou4fl"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_pvqmh"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_28wya"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_pupw0"), SubResource("Resource_grnjy"), SubResource("Resource_ou4fl"), SubResource("Resource_pvqmh")])
+
+[sub_resource type="Resource" id="Resource_qos6n"]
+script = ExtResource("93_se0xy")
+size = Vector3(86.71369, 1, 106.71874)
+
+[sub_resource type="Curve3D" id="Curve3D_1mw40"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 2.7782784, -9.536743e-07, 44.755127, 0, 0, 0, 0, 0, 0, -0.16095924, -9.536743e-07, 52.68424, 0, 0, 0, 0, 0, 0, -7.6849422, -9.536743e-07, 53.2077, 0, 0, 0, 0, 0, 0, -19.69618, -9.536743e-07, 53.618004, 0, 0, 0, 0, 0, 0, -29.334257, -9.536743e-07, 53.459255, 0, 0, 0, 0, 0, 0, -35.09442, -9.536743e-07, 52.78686, 0, 0, 0, 0, 0, 0, -39.900528, -9.536743e-07, 51.794266, 0, 0, 0, 0, 0, 0, -43.228867, -9.536743e-07, 50.509438, 0, 0, 0, 0, 0, 0, -44.9946, -9.536743e-07, 49.276474, 0, 0, 0, 0, 0, 0, -53.2061, -9.536743e-07, 55.015686, 0, 0, 0, 0, 0, 0, -44.691216, -9.536743e-07, 57.890144, 0, 0, 0, 0, 0, 0, -20.825235, -9.536743e-07, 59.436874, 0, 0, 0, 0, 0, 0, 1.8748226, -9.536743e-07, 58.10749, 0, 0, 0, 0, 0, 0, 17.521214, -9.536743e-07, 57.94776, 0, 0, 0, 0, 0, 0, 47.633423, -9.536743e-07, 57.874214, 0, 0, 0, 0, 0, 0, 52.495644, -9.536743e-07, 57.444622, 0, 0, 0, 0, 0, 0, 52.40599, -9.536743e-07, 51.79652, 0, 0, 0, 0, 0, 0, 48.50611, -9.536743e-07, 51.77411, 0, 0, 0, 0, 0, 0, 41.659485, -9.536743e-07, 51.82981, 0, 0, 0, 0, 0, 0, 36.818256, -9.536743e-07, 51.919464, 0, 0, 0, 0, 0, 0, 32.42529, -9.536743e-07, 51.94188, 0, 0, 0, 0, 0, 0, 26.420765, -9.536743e-07, 52.00087, 0, 0, 0, 0, 0, 0, 20.727839, -9.536743e-07, 52.112938, 0, 0, 0, 0, 0, 0, 11.6565695, -9.536743e-07, 52.49168, 0, 0, 0, 0, 0, 0, 9.146611, -9.536743e-07, 49.07451, 0, 0, 0, 0, 0, 0, 8.3906, -9.536743e-07, 44.719883, 0, 0, 0, 0, 0, 0, 2.77063, -9.536743e-07, 44.760536),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 27
+
+[sub_resource type="Resource" id="Resource_m70m2"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_1mw40")
+
+[sub_resource type="Curve3D" id="Curve3D_enfbq"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -0.3141899, -9.536743e-07, 43.28857, 0, 0, 0, 0, 0, 0, -2.1311378, -9.536743e-07, 41.96801, 0, 0, 0, 0, 0, 0, -3.7691612, -9.536743e-07, 40.19087, 0, 0, 0, 0, 0, 0, -5.2943172, -9.536743e-07, 37.190254, 0, 0, 0, 0, 0, 0, -5.747925, -9.536743e-07, 33.53116, 0, 0, 0, 0, 0, 0, -5.4519863, -9.536743e-07, 30.805643, 0, 0, 0, 0, 0, 0, -4.242365, -9.536743e-07, 27.811838, 0, 0, 0, 0, 0, 0, -2.4485226, -9.536743e-07, 25.019018, 0, 0, 0, 0, 0, 0, 0.30336, -9.536743e-07, 21.78329, 0, 0, 0, 0, 0, 0, -0.3209133, -9.536743e-07, 21.019672, 0, 0, 0, 0, 0, 0, -0.47211647, -9.536743e-07, 19.47741, 0, 0, 0, 0, 0, 0, -0.41163445, -9.536743e-07, 16.755768, 0, 0, 0, 0, 0, 0, 11.382145, -9.536743e-07, 16.695286, 0, 0, 0, 0, 0, 0, 11.382145, -9.536743e-07, 20.656788, 0, 0, 0, 0, 0, 0, 11.109982, -9.536743e-07, 21.110394, 0, 0, 0, 0, 0, 0, 12.7158985, -9.536743e-07, 21.322638, 0, 0, 0, 0, 0, 0, 14.621047, -9.536743e-07, 21.292397, 0, 0, 0, 0, 0, 0, 16.616919, -9.536743e-07, 20.959751, 0, 0, 0, 0, 0, 0, 18.915194, -9.536743e-07, 20.415424, 0, 0, 0, 0, 0, 0, 20.874422, -9.536743e-07, 19.798088, 0, 0, 0, 0, 0, 0, 22.809813, -9.536743e-07, 19.163038, 0, 0, 0, 0, 0, 0, 24.593998, -9.536743e-07, 18.407028, 0, 0, 0, 0, 0, 0, 26.468908, -9.536743e-07, 17.409092, 0, 0, 0, 0, 0, 0, 28.329472, -9.536743e-07, 16.448284, 0, 0, 0, 0, 0, 0, 30.264858, -9.536743e-07, 15.450348, 0, 0, 0, 0, 0, 0, 31.716404, -9.536743e-07, 14.573376, 0, 0, 0, 0, 0, 0, 33.077225, -9.536743e-07, 13.5452, 0, 0, 0, 0, 0, 0, 33.923958, -9.536743e-07, 12.698467, 0, 0, 0, 0, 0, 0, 35.110573, -9.536743e-07, 10.867199, 0, 0, 0, 0, 0, 0, 35.464348, -9.536743e-07, 9.325531, 0, 0, 0, 0, 0, 0, 35.61994, -9.536743e-07, 8.014101, 0, 0, 0, 0, 0, 0, 35.37544, -9.536743e-07, 6.4137115, 0, 0, 0, 0, 0, 0, 34.753063, -9.536743e-07, 4.9911423, 0, 0, 0, 0, 0, 0, 33.483986, 0, 3.503315, 0, 0, 0, 0, 0, 0, 32.99801, 0, 3.302309, 0, 0, 0, 0, 0, 0, 32.999207, 0, -10.357594, 0, 0, 0, 0, 0, 0, 36.746758, 0, -10.384266, 0, 0, 0, 0, 0, 0, 38.475407, -9.536743e-07, -10.416096, 0, 0, 0, 0, 0, 0, 40.12025, -9.536743e-07, -10.28273, 0, 0, 0, 0, 0, 0, 41.653957, -9.536743e-07, -10.149364, 0, 0, 0, 0, 0, 0, 42.87648, -9.536743e-07, -9.971546, 0, 0, 0, 0, 0, 0, 43.921177, -9.536743e-07, -9.727039, 0, 0, 0, 0, 0, 0, 45.077015, -9.536743e-07, -9.282486, 0, 0, 0, 0, 0, 0, 45.921665, -9.536743e-07, -8.726795, 0, 0, 0, 0, 0, 0, 46.521812, -9.536743e-07, -8.037739, 0, 0, 0, 0, 0, 0, 46.764973, -9.536743e-07, -7.378948, 0, 0, 0, 0, 0, 0, 47.089214, -9.536743e-07, -6.2981453, 0, 0, 0, 0, 0, 0, 47.3414, -9.536743e-07, -5.2053375, 0, 0, 0, 0, 0, 0, 47.485508, -9.536743e-07, -4.0885086, 0, 0, 0, 0, 0, 0, 47.599403, -9.536743e-07, -2.8599434, 0, 0, 0, 0, 0, 0, 47.61574, -9.536743e-07, -1.7489624, 0, 0, 0, 0, 0, 0, 47.68109, -9.536743e-07, -0.44192123, 0, 0, 0, 0, 0, 0, 47.716583, -9.536743e-07, 1.2473812, 0, 0, 0, 0, 0, 0, 47.683907, -9.536743e-07, 2.848503, 0, 0, 0, 0, 0, 0, 47.602215, -9.536743e-07, 4.6130047, 0, 0, 0, 0, 0, 0, 47.45517, -9.536743e-07, 5.920044, 0, 0, 0, 0, 0, 0, 47.25009, -9.536743e-07, 7.577383, 0, 0, 0, 0, 0, 0, 46.93967, -9.536743e-07, 8.819069, 0, 0, 0, 0, 0, 0, 46.48221, -9.536743e-07, 10.093431, 0, 0, 0, 0, 0, 0, 45.796013, -9.536743e-07, 11.56385, 0, 0, 0, 0, 0, 0, 44.63227, -9.536743e-07, 13.634972, 0, 0, 0, 0, 0, 0, 43.341576, -9.536743e-07, 15.219757, 0, 0, 0, 0, 0, 0, 41.801376, -9.536743e-07, 16.895206, 0, 0, 0, 0, 0, 0, 40.347298, -9.536743e-07, 18.120556, 0, 0, 0, 0, 0, 0, 38.688343, -9.536743e-07, 19.315945, 0, 0, 0, 0, 0, 0, 36.923843, -9.536743e-07, 20.590307, 0, 0, 0, 0, 0, 0, 35.339058, -9.536743e-07, 21.603262, 0, 0, 0, 0, 0, 0, 33.236855, -9.536743e-07, 22.878315, 0, 0, 0, 0, 0, 0, 30.98221, -9.536743e-07, 24.021973, 0, 0, 0, 0, 0, 0, 29.70785, -9.536743e-07, 24.724506, 0, 0, 0, 0, 0, 0, 28.580528, -9.536743e-07, 25.214645, 0, 0, 0, 0, 0, 0, 27.177074, -9.536743e-07, 25.77356, 0, 0, 0, 0, 0, 0, 26.033415, -9.536743e-07, 26.116657, 0, 0, 0, 0, 0, 0, 24.432293, -9.536743e-07, 26.606796, 0, 0, 0, 0, 0, 0, 22.52075, -9.536743e-07, 27.292992, 0, 0, 0, 0, 0, 0, 21.279062, -9.536743e-07, 27.881159, 0, 0, 0, 0, 0, 0, 20.487938, -9.536743e-07, 28.257523, 0, 0, 0, 0, 0, 0, 19.622025, -9.536743e-07, 28.829353, 0, 0, 0, 0, 0, 0, 18.968504, -9.536743e-07, 29.352169, 0, 0, 0, 0, 0, 0, 18.380337, -9.536743e-07, 29.809631, 0, 0, 0, 0, 0, 0, 17.87386, -9.536743e-07, 30.348785, 0, 0, 0, 0, 0, 0, 17.38372, -9.536743e-07, 31.231035, 0, 0, 0, 0, 0, 0, 17.07124, -9.536743e-07, 32.06019, 0, 0, 0, 0, 0, 0, 16.924196, -9.536743e-07, 33.024128, 0, 0, 0, 0, 0, 0, 16.827753, -9.536743e-07, 34.390427, 0, 0, 0, 0, 0, 0, 16.582684, -9.536743e-07, 36.22028, 0, 0, 0, 0, 0, 0, 16.43564, -9.536743e-07, 37.069855, 0, 0, 0, 0, 0, 0, 16.174234, -9.536743e-07, 37.952103, 0, 0, 0, 0, 0, 0, 15.88015, -9.536743e-07, 38.670975, 0, 0, 0, 0, 0, 0, 15.346738, -9.536743e-07, 39.62697, 0, 0, 0, 0, 0, 0, 14.872937, -9.536743e-07, 40.34584, 0, 0, 0, 0, 0, 0, 14.28477, -9.536743e-07, 41.06471, 0, 0, 0, 0, 0, 0, 13.565899, -9.536743e-07, 41.685555, 0, 0, 0, 0, 0, 0, 12.683648, -9.536743e-07, 42.453438, 0, 0, 0, 0, 0, 0, 11.834073, -9.536743e-07, 43.02527, 0, 0, 0, 0, 0, 0, 10.772104, -9.536743e-07, 43.69512, 0, 0, 0, 0, 0, 0, 9.530418, -9.536743e-07, 44.266953, 0, 0, 0, 0, 0, 0, 8.5742035, -9.536743e-07, 44.601913, 0, 0, 0, 0, 0, 0, 2.7379246, -9.536743e-07, 44.58709, 0, 0, 0, 0, 0, 0, 1.1015205, -9.536743e-07, 44.048473, 0, 0, 0, 0, 0, 0, 0.09178734, -9.536743e-07, 43.527992, 0, 0, 0, 0, 0, 0, -0.1476345, -9.536743e-07, 43.392666),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 102
+
+[sub_resource type="Resource" id="Resource_yr6a8"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_enfbq")
+
+[sub_resource type="Curve3D" id="Curve3D_dqw7e"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 26.239603, -9.536743e-07, -35.50224, 0, 0, 0, 0, 0, 0, 26.220175, -9.536743e-07, -36.182217, 0, 0, 0, 0, 0, 0, 25.453264, -9.536743e-07, -36.47324, 0, 0, 0, 0, 0, 0, 24.625364, -9.536743e-07, -36.7792, 0, 0, 0, 0, 0, 0, 24.148422, -9.536743e-07, -37.22015, 0, 0, 0, 0, 0, 0, 24.013344, 0, -37.41164, 0, 0, 0, 0, 0, 0, 20.989801, -9.536743e-07, -37.40913, 0, 0, 0, 0, 0, 0, 14.11859, -9.536743e-07, -37.411617, 0, 0, 0, 0, 0, 0, -26.484957, -9.536743e-07, -37.409046, 0, 0, 0, 0, 0, 0, -25.995, -9.536743e-07, -16.924606, 0, 0, 0, 0, 0, 0, -14.598948, -9.536743e-07, -16.918892, 0, 0, 0, 0, 0, 0, -13.807043, -9.536743e-07, -16.873898, 0, 0, 0, 0, 0, 0, -12.970144, -9.536743e-07, -16.69392, 0, 0, 0, 0, 0, 0, -11.93527, -9.536743e-07, -16.315964, 0, 0, 0, 0, 0, 0, -9.476133, -9.536743e-07, -16.215885, 0, 0, 0, 0, 0, 0, -9.287153, -9.536743e-07, -16.458858, 0, 0, 0, 0, 0, 0, -8.954195, -9.536743e-07, -16.503853, 0, 0, 0, 0, 0, 0, -8.59424, -9.536743e-07, -16.503853, 0, 0, 0, 0, 0, 0, -8.144293, -9.536743e-07, -16.386864, 0, 0, 0, 0, 0, 0, -7.496372, -9.536743e-07, -16.125896, 0, 0, 0, 0, 0, 0, -6.490425, -9.536743e-07, -15.606071, 0, 0, 0, 0, 0, 0, -5.7075195, -9.536743e-07, -15.210117, 0, 0, 0, 0, 0, 0, -4.996605, -9.536743e-07, -14.86816, 0, 0, 0, 0, 0, 0, -4.1327095, -9.536743e-07, -14.616188, 0, 0, 0, 0, 0, 0, -3.3947983, -9.536743e-07, -14.436211, 0, 0, 0, 0, 0, 0, -2.5129032, -9.536743e-07, -14.310226, 0, 0, 0, 0, 0, 0, -1.9795761, -9.536743e-07, -14.268631, 0, 0, 0, 0, 0, 0, -1.1786709, -9.536743e-07, -14.241634, 0, 0, 0, 0, 0, 0, -0.2697811, -9.536743e-07, -14.214638, 0, 0, 0, 0, 0, 0, 0.83992195, -9.536743e-07, -14.309792, 0, 0, 0, 0, 0, 0, 1.5508366, -9.536743e-07, -14.390781, 0, 0, 0, 0, 0, 0, 2.3967342, -9.536743e-07, -14.588757, 0, 0, 0, 0, 0, 0, 2.9996624, -9.536743e-07, -14.840729, 0, 0, 0, 0, 0, 0, 3.5395966, -9.536743e-07, -15.1376915, 0, 0, 0, 0, 0, 0, 4.0255394, -9.536743e-07, -15.515648, 0, 0, 0, 0, 0, 0, 4.412491, -9.536743e-07, -15.902599, 0, 0, 0, 0, 0, 0, 4.799446, -9.536743e-07, -16.469532, 0, 0, 0, 0, 0, 0, 5.1941547, -9.536743e-07, -17.22372, 0, 0, 0, 0, 0, 0, 5.581108, -9.536743e-07, -18.150608, 0, 0, 0, 0, 0, 0, 5.9161854, -9.536743e-07, -19.102043, 0, 0, 0, 0, 0, 0, 6.366131, -9.536743e-07, -20.793839, 0, 0, 0, 0, 0, 0, 6.628357, -9.536743e-07, -21.974056, 0, 0, 0, 0, 0, 0, 6.7903385, -9.536743e-07, -23.062927, 0, 0, 0, 0, 0, 0, 6.961319, -9.536743e-07, -24.322777, 0, 0, 0, 0, 0, 0, 7.1337624, -9.536743e-07, -25.114208, 0, 0, 0, 0, 0, 0, 7.439726, -9.536743e-07, -25.897114, 0, 0, 0, 0, 0, 0, 7.8176804, -9.536743e-07, -26.59903, 0, 0, 0, 0, 0, 0, 8.222631, -9.536743e-07, -27.057976, 0, 0, 0, 0, 0, 0, 8.315237, -9.536743e-07, -29.56697, 0, 0, 0, 0, 0, 0, 8.319342, -9.536743e-07, -31.928295, 0, 0, 0, 0, 0, 0, 8.329559, -9.536743e-07, -34.817753, 0, 0, 0, 0, 0, 0, 14.650296, -9.536743e-07, -34.822933, 0, 0, 0, 0, 0, 0, 23.801466, -9.536743e-07, -34.819363, 0, 0, 0, 0, 0, 0, 26.245485, -9.536743e-07, -34.880627, 0, 0, 0, 0, 0, 0, 26.236486, -9.536743e-07, -35.51955),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 55
+
+[sub_resource type="Resource" id="Resource_ro1ho"]
+script = ExtResource("93_24ll8")
+thickness = 1.5
+curve = SubResource("Curve3D_dqw7e")
+
+[sub_resource type="Curve3D" id="Curve3D_24xpg"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -42.475204, 0, -0.49418926, 0, 0, 0, 0, 0, 0, -42.42292, 0, 0.52537155, 0, 0, 0, 0, 0, 0, 46.747868, 0, 0.57380486, 0, 0, 0, 0, 0, 0, 46.50019, 0, -0.5732765),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[sub_resource type="Resource" id="Resource_y7mf2"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_24xpg")
+
+[sub_resource type="Curve3D" id="Curve3D_4y6i2"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 19.643791, 0, -26.184471, 0, 0, 0, 0, 0, 0, 11.348168, 0, -26.252998, 0, 0, 0, 0, 0, 0, 11.309867, 0, -25.488537, 0, 0, 0, 0, 0, 0, 2.6052427, 0, -25.504509, 0, 0, 0, 0, 0, 0, 2.6383495, 0, -22.860016, 0, 0, 0, 0, 0, 0, -6.956465, 0, -22.972897, 0, 0, 0, 0, 0, 0, -6.949646, 0, -25.77383, 0, 0, 0, 0, 0, 0, -15.540066, 0, -25.752766, 0, 0, 0, 0, 0, 0, -15.564678, 0, -26.210052, 0, 0, 0, 0, 0, 0, -21.553333, 0, -26.306377, 0, 0, 0, 0, 0, 0, -21.662804, 0, -22.343258, 0, 0, 0, 0, 0, 0, -22.33757, 0, -22.359943, 0, 0, 0, 0, 0, 0, -22.33714, 0, -21.303843, 0, 0, 0, 0, 0, 0, -29.446434, 0, -21.309929, 0, 0, 0, 0, 0, 0, -29.421593, 0, -22.548225, 0, 0, 0, 0, 0, 0, -30.27415, 0, -22.579826, 0, 0, 0, 0, 0, 0, -30.175106, 0, -31.263367, 0, 0, 0, 0, 0, 0, -33.712013, 0, -31.228584, 0, 0, 0, 0, 0, 0, -33.765823, 2.3841858e-07, -35.106915, 0, 0, 0, 0, 0, 0, -32.97708, 0, -36.06976, 0, 0, 0, 0, 0, 0, -33.056866, 0, -41.09065, 0, 0, 0, 0, 0, 0, -33.682842, 2.3841858e-07, -46.03515, 0, 0, 0, 0, 0, 0, -31.32124, 0, -45.993004, 0, 0, 0, 0, 0, 0, -31.323788, 0, -50.5763, 0, 0, 0, 0, 0, 0, -20.768295, 0, -50.560745, 0, 0, 0, 0, 0, 0, -20.35284, 0, -51.96554, 0, 0, 0, 0, 0, 0, -18.773056, 0, -52.429485, 0, 0, 0, 0, 0, 0, -17.236515, -2.3841858e-07, -52.408638, 0, 0, 0, 0, 0, 0, -15.3646965, 0, -51.63961, 0, 0, 0, 0, 0, 0, -15.364754, 2.3841858e-07, -50.372543, 0, 0, 0, 0, 0, 0, -12.088264, 0, -50.36655, 0, 0, 0, 0, 0, 0, -12.06888, -2.3841858e-07, -51.43081, 0, 0, 0, 0, 0, 0, -10.229858, 2.3841858e-07, -52.063946, 0, 0, 0, 0, 0, 0, -8.640366, 2.3841858e-07, -52.056652, 0, 0, 0, 0, 0, 0, -6.9435596, 0, -51.385563, 0, 0, 0, 0, 0, 0, -6.902769, 0, -50.52363, 0, 0, 0, 0, 0, 0, -6.516926, 0, -50.5049, 0, 0, 0, 0, 0, 0, -6.505083, 0, -49.44184, 0, 0, 0, 0, 0, 0, 1.812294, 0, -49.49183, 0, 0, 0, 0, 0, 0, 1.844141, -2.3841858e-07, -74.14869, 0, 0, 0, 0, 0, 0, 15.949037, 0, -74.183464, 0, 0, 0, 0, 0, 0, 21.003376, 0, -74.19529, 0, 0, 0, 0, 0, 0, 34.520218, 0, -60.791832, 0, 0, 0, 0, 0, 0, 25.052986, 0, -51.202427, 0, 0, 0, 0, 0, 0, 25.70561, 2.3841858e-07, -30.618973, 0, 0, 0, 0, 0, 0, 19.597443, 0, -30.874409, 0, 0, 0, 0, 0, 0, 19.765385, 0, -26.190628),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 47
+
+[sub_resource type="Resource" id="Resource_p3bg1"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_4y6i2")
+
+[sub_resource type="Curve3D" id="Curve3D_w6131"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -36.26475, 0, -48.57967, 0, 0, 0, 0, 0, 0, -33.864155, 0, -48.557236, 0, 0, 0, 0, 0, 0, -33.859573, 0, -45.821995, 0, 0, 0, 0, 0, 0, -39.160034, 0, -45.696033, 0, 0, 0, 0, 0, 0, -39.42405, 0, -42.81216, 0, 0, 0, 0, 0, 0, -47.471508, 2.3841858e-07, -42.96668, 0, 0, 0, 0, 0, 0, -47.45372, 0, -46.43821, 0, 0, 0, 0, 0, 0, -47.368786, 0, -47.292824, 0, 0, 0, 0, 0, 0, -46.445614, 0, -47.837543, 0, 0, 0, 0, 0, 0, -45.56361, 0, -48.269558, 0, 0, 0, 0, 0, 0, -44.52084, 4.7683716e-07, -48.420513, 0, 0, 0, 0, 0, 0, -43.12771, 0, -48.45412, 0, 0, 0, 0, 0, 0, -41.89857, 4.7683716e-07, -48.41654, 0, 0, 0, 0, 0, 0, -40.61936, 0, -48.301224, 0, 0, 0, 0, 0, 0, -36.207066, 0, -48.13568, 0, 0, 0, 0, 0, 0, -36.25405, 0, -48.423748),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 16
+
+[sub_resource type="Resource" id="Resource_rhicm"]
+script = ExtResource("93_24ll8")
+thickness = 1.0
+curve = SubResource("Curve3D_w6131")
+
+[sub_resource type="Curve3D" id="Curve3D_uh1ii"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -4.061899, 0, -94.47992, 0, 0, 0, 0, 0, 0, -3.9050446, 0, -92.15321, 0, 0, 0, 0, 0, 0, -3.6697578, 0, -90.45394, 0, 0, 0, 0, 0, 0, -4.1664696, 0, -88.38867, 0, 0, 0, 0, 0, 0, -4.061899, 0, -86.3234, 0, 0, 0, 0, 0, 0, -4.356661, 0, -82.957596, 0, 0, 0, 0, 0, 0, -4.2782326, 0, -80.60476, 0, 0, 0, 0, 0, 0, -4.8272285, 0, -77.49378),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 8
+
+[sub_resource type="Resource" id="Resource_mf4t7"]
+script = ExtResource("93_24ll8")
+thickness = 3.0
+curve = SubResource("Curve3D_uh1ii")
+
+[sub_resource type="Curve3D" id="Curve3D_llcw2"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -33.751816, 0, -59.45835, 0, 0, 0, 0, 0, 0, -39.007126, 0, -59.441875, 0, 0, 0, 0, 0, 0, -38.9376, 0, -16.838902, 0, 0, 0, 0, 0, 0, -18.588764, 0, -16.876335, 0, 0, 0, 0, 0, 0, -18.656002, 0, -19.745216, 0, 0, 0, 0, 0, 0, -8.144241, 0, -19.83487, 0, 0, 0, 0, 0, 0, -8.233894, 0, -21.896877, 0, 0, 0, 0, 0, 0, -20.516293, 0, -21.807226, 0, 0, 0, 0, 0, 0, -20.605946, 0, -18.960758, 0, 0, 0, 0, 0, 0, -36.95904, 0, -18.856789, 0, 0, 0, 0, 0, 0, -36.96885, 0, -57.404724, 0, 0, 0, 0, 0, 0, -33.786182, 0, -57.42714, 0, 0, 0, 0, 0, 0, -33.76377, 0, -59.08571),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 13
+
+[sub_resource type="Resource" id="Resource_ytvcq"]
+script = ExtResource("93_24ll8")
+thickness = 1.0
+curve = SubResource("Curve3D_llcw2")
+
+[sub_resource type="Resource" id="Resource_hxjew"]
+script = ExtResource("86_51m5v")
+amount = 5000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_pleq1"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_equgw"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_ovo4k"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_6er0u"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_hxjew"), SubResource("Resource_pleq1"), SubResource("Resource_equgw"), SubResource("Resource_ovo4k")])
+
+[sub_resource type="Resource" id="Resource_w6131"]
+script = ExtResource("93_se0xy")
+size = Vector3(57.643143, 1, 162.02383)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Curve3D" id="Curve3D_rhicm"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -29.021835, 0, 29.443932, 0, 0, 0, 0, 0, 0, -19.621346, 0, 29.936481, 0, 0, 0, 0, 0, 0, -9.291527, 0, 32.010742, 0, 0, 0, 0, 0, 0, 1.3348999, 0, 34.56815, 0, 0, 0, 0, 0, 0, 10.475136, 0, 38.14893, 0, 0, 0, 0, 0, 0, 8.276413, 0, 42.04854, 0, 0, 0, 0, 0, 0, -29.87354, 0, 34.12067, 0, 0, 0, 0, 0, 0, -29.87354, 0, 30.104927),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 8
+
+[sub_resource type="Resource" id="Resource_uh1ii"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_rhicm")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Curve3D" id="Curve3D_s2nry"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -15.451691, 0, -34.770622, 0, 0, 0, 0, 0, 0, -10.119308, 0, -28.845753, 0, 0, 0, 0, 0, 0, -4.260269, 0, -16.996021, 0, 0, 0, 0, 0, 0, -2.7461395, 0, -9.557017, 0, 0, 0, 0, 0, 0, 1.2422714, 0, -2.989583, 0, 0, 0, 0, 0, 0, 7.0518646, 0, 2.9957066, 0, 0, 0, 0, 0, 0, 12.902176, 0, 8.323595, 0, 0, 0, 0, 0, 0, 16.140656, 0, 13.442476, 0, 0, 0, 0, 0, 0, 22.513138, 0, 18.561354, 0, 0, 0, 0, 0, 0, 29.82582, 0, 25.456173, 0, 0, 0, 0, 0, 0, 33.27323, 0, 24.724903, 0, 0, 0, 0, 0, 0, 30.133667, 0, -135.08672, 0, 0, 0, 0, 0, 0, -21.897717, 0, -134.13116, 0, 0, 0, 0, 0, 0, -17.589764, 0, -125.16422, 0, 0, 0, 0, 0, 0, -11.586216, 0, -111.72752, 0, 0, 0, 0, 0, 0, -10.639248, 0, -101.007645, 0, 0, 0, 0, 0, 0, -9.961781, 0, -85.90814, 0, 0, 0, 0, 0, 0, -10.141453, 0, -64.429245, 0, 0, 0, 0, 0, 0, -12.566643, 0, -42.30007, 0, 0, 0, 0, 0, 0, -14.976074, 0, -37.15996),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 20
+
+[sub_resource type="Resource" id="Resource_llcw2"]
+script = ExtResource("93_24ll8")
+thickness = 3.0
+curve = SubResource("Curve3D_s2nry")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Resource" id="Resource_x1w61"]
+script = ExtResource("86_51m5v")
+amount = 5000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_klnmj"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_ap4k1"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_n46cc"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_e735o"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_x1w61"), SubResource("Resource_klnmj"), SubResource("Resource_ap4k1"), SubResource("Resource_n46cc")])
+
+[sub_resource type="Resource" id="Resource_xnbwg"]
+script = ExtResource("93_se0xy")
+size = Vector3(57.643143, 1, 162.02383)
+
+[sub_resource type="Curve3D" id="Curve3D_hxjew"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -29.021835, 0, 29.443932, 0, 0, 0, 0, 0, 0, -19.621346, 0, 29.936481, 0, 0, 0, 0, 0, 0, -9.291527, 0, 32.010742, 0, 0, 0, 0, 0, 0, 1.3348999, 0, 34.56815, 0, 0, 0, 0, 0, 0, 10.475136, 0, 38.14893, 0, 0, 0, 0, 0, 0, 8.276413, 0, 42.04854, 0, 0, 0, 0, 0, 0, -29.87354, 0, 34.12067, 0, 0, 0, 0, 0, 0, -29.87354, 0, 30.104927),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 8
+
+[sub_resource type="Resource" id="Resource_4rj1k"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_hxjew")
+
+[sub_resource type="Curve3D" id="Curve3D_pleq1"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -15.451691, 0, -34.770622, 0, 0, 0, 0, 0, 0, -10.119308, 0, -28.845753, 0, 0, 0, 0, 0, 0, -4.260269, 0, -16.996021, 0, 0, 0, 0, 0, 0, -2.7461395, 0, -9.557017, 0, 0, 0, 0, 0, 0, 1.2422714, 0, -2.989583, 0, 0, 0, 0, 0, 0, 7.0518646, 0, 2.9957066, 0, 0, 0, 0, 0, 0, 12.902176, 0, 8.323595, 0, 0, 0, 0, 0, 0, 16.140656, 0, 13.442476, 0, 0, 0, 0, 0, 0, 22.513138, 0, 18.561354, 0, 0, 0, 0, 0, 0, 29.82582, 0, 25.456173, 0, 0, 0, 0, 0, 0, 33.27323, 0, 24.724903, 0, 0, 0, 0, 0, 0, 30.133667, 0, -135.08672, 0, 0, 0, 0, 0, 0, -21.897717, 0, -134.13116, 0, 0, 0, 0, 0, 0, -17.589764, 0, -125.16422, 0, 0, 0, 0, 0, 0, -11.586216, 0, -111.72752, 0, 0, 0, 0, 0, 0, -10.639248, 0, -101.007645, 0, 0, 0, 0, 0, 0, -9.961781, 0, -85.90814, 0, 0, 0, 0, 0, 0, -10.141453, 0, -64.429245, 0, 0, 0, 0, 0, 0, -12.566643, 0, -42.30007, 0, 0, 0, 0, 0, 0, -14.976074, 0, -37.15996),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 20
+
+[sub_resource type="Resource" id="Resource_6xffq"]
+script = ExtResource("93_24ll8")
+thickness = 3.0
+curve = SubResource("Curve3D_pleq1")
+
+[sub_resource type="Resource" id="Resource_rp167"]
+script = ExtResource("86_51m5v")
+amount = 8000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_w1wh3"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_e0pi5"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_gbjv1"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_j0bsw"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_rp167"), SubResource("Resource_w1wh3"), SubResource("Resource_e0pi5"), SubResource("Resource_gbjv1")])
+
+[sub_resource type="Resource" id="Resource_xkh07"]
+script = ExtResource("93_se0xy")
+size = Vector3(66.62004, 1, 116.95659)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Resource" id="Resource_432lq"]
+script = ExtResource("86_51m5v")
+amount = 5000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_irgmd"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_2r7ly"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_niirl"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_qdjsk"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_432lq"), SubResource("Resource_irgmd"), SubResource("Resource_2r7ly"), SubResource("Resource_niirl")])
+
+[sub_resource type="Resource" id="Resource_p3tka"]
+script = ExtResource("93_se0xy")
+size = Vector3(65.38429, 1, 116.95659)
+
+[sub_resource type="Resource" id="Resource_vye3r"]
+script = ExtResource("86_51m5v")
+amount = 8000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_ad4yx"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_gj8mw"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_t7fli"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_6qlf1"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_vye3r"), SubResource("Resource_ad4yx"), SubResource("Resource_gj8mw"), SubResource("Resource_t7fli")])
+
+[sub_resource type="Resource" id="Resource_a7juv"]
+script = ExtResource("93_se0xy")
+size = Vector3(60.10196, 1, 116.95659)
+
+[sub_resource type="Resource" id="Resource_pga1g"]
+script = ExtResource("86_51m5v")
+amount = 5000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_vsr1v"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_xbsp1"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_h6uuh"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+
+[sub_resource type="Resource" id="Resource_kn063"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_pga1g"), SubResource("Resource_vsr1v"), SubResource("Resource_xbsp1"), SubResource("Resource_h6uuh")])
+
+[sub_resource type="Resource" id="Resource_ddmhg"]
+script = ExtResource("93_se0xy")
+size = Vector3(31.46643, 1, 109.87166)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Curve3D" id="Curve3D_vye3r"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 16.302177, 0, 54.441795, 0, 0, 0, 0, 0, 0, 16.503159, 0, 56.612442, 0, 0, 0, 0, 0, 0, -0.74139404, 0, 55.929092, 0, 0, 0, 0, 0, 0, -4.8816986, 0, 50.502483, 0, 0, 0, 0, 0, 0, -6.1625595, 0, 43.55173, 0, 0, 0, 0, 0, 0, -7.014366, 0, 34.573925, 0, 0, 0, 0, 0, 0, -7.2555466, 0, 26.17273, 0, 0, 0, 0, 0, 0, -7.197342, 0, 18.429714, 0, 0, 0, 0, 0, 0, -7.1290207, 0, 10.305328, 0, 0, 0, 0, 0, 0, -6.91243, 0, 0.16182327, 0, 0, 0, 0, 0, 0, -7.03302, 0, -8.4805565, 0, 0, 0, 0, 0, 0, -6.938301, 0, -16.207748, 0, 0, 0, 0, 0, 0, -6.5155487, 0, -51.48103, 0, 0, 0, 0, 0, 0, -6.2928925, 0, -55.49191, 0, 0, 0, 0, 0, 0, 0.6219177, 0, -55.379444, 0, 0, 0, 0, 0, 0, 0.5923691, 0, -49.470226, 0, 0, 0, 0, 0, 0, 0.7346802, 0, -38.636684, 0, 0, 0, 0, 0, 0, 1.0992584, 0, -32.8673, 0, 0, 0, 0, 0, 0, 0.87734985, 0, -22.427414, 0, 0, 0, 0, 0, 0, 1.0085373, 0, -15.711708, 0, 0, 0, 0, 0, 0, 1.2000046, 0, -7.9156494, 0, 0, 0, 0, 0, 0, 1.3477325, 0, -2.8041801, 0, 0, 0, 0, 0, 0, 1.3245392, 0, 0.618927, 0, 0, 0, 0, 0, 0, 1.4722748, 0, 6.3213177, 0, 0, 0, 0, 0, 0, 1.2898026, 0, 16.06259, 0, 0, 0, 0, 0, 0, 1.4773483, 0, 19.860352, 0, 0, 0, 0, 0, 0, 1.6648865, 0, 26.18995, 0, 0, 0, 0, 0, 0, 1.3366852, 0, 30.269028, 0, 0, 0, 0, 0, 0, 1.2267532, 0, 36.721718, 0, 0, 0, 0, 0, 0, 1.9300385, 0, 41.832283, 0, 0, 0, 0, 0, 0, 3.4443665, 0, 47.105522, 0, 0, 0, 0, 0, 0, 5.6948853, 0, 49.824905, 0, 0, 0, 0, 0, 0, 10.806801, 0, 53.481064, 0, 0, 0, 0, 0, 0, 15.39122, 0, 54.710403),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 34
+
+[sub_resource type="Resource" id="Resource_87r7q"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_vye3r")
+metadata/_custom_type_script = "uid://c5ttppd64ikat"
+
+[sub_resource type="Resource" id="Resource_m4hvt"]
+script = ExtResource("86_51m5v")
+amount = 1000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_pvaf1"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_8ffpx"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_2fg56"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+
+[sub_resource type="Resource" id="Resource_t5jmr"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_m4hvt"), SubResource("Resource_pvaf1"), SubResource("Resource_8ffpx"), SubResource("Resource_2fg56")])
+
+[sub_resource type="Resource" id="Resource_gnrva"]
+script = ExtResource("93_se0xy")
+size = Vector3(31.46643, 1, 109.87166)
+
+[sub_resource type="Curve3D" id="Curve3D_pga1g"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 16.302177, 0, 54.441795, 0, 0, 0, 0, 0, 0, 16.503159, 0, 56.612442, 0, 0, 0, 0, 0, 0, -0.74139404, 0, 55.929092, 0, 0, 0, 0, 0, 0, -4.8816986, 0, 50.502483, 0, 0, 0, 0, 0, 0, -6.1625595, 0, 43.55173, 0, 0, 0, 0, 0, 0, -7.014366, 0, 34.573925, 0, 0, 0, 0, 0, 0, -7.2555466, 0, 26.17273, 0, 0, 0, 0, 0, 0, -7.197342, 0, 18.429714, 0, 0, 0, 0, 0, 0, -7.1290207, 0, 10.305328, 0, 0, 0, 0, 0, 0, -6.91243, 0, 0.16182327, 0, 0, 0, 0, 0, 0, -7.03302, 0, -8.4805565, 0, 0, 0, 0, 0, 0, -6.938301, 0, -16.207748, 0, 0, 0, 0, 0, 0, -6.5155487, 0, -51.48103, 0, 0, 0, 0, 0, 0, -6.2928925, 0, -55.49191, 0, 0, 0, 0, 0, 0, 0.6219177, 0, -55.379444, 0, 0, 0, 0, 0, 0, 0.5923691, 0, -49.470226, 0, 0, 0, 0, 0, 0, 0.7346802, 0, -38.636684, 0, 0, 0, 0, 0, 0, 1.0992584, 0, -32.8673, 0, 0, 0, 0, 0, 0, 0.87734985, 0, -22.427414, 0, 0, 0, 0, 0, 0, 1.0085373, 0, -15.711708, 0, 0, 0, 0, 0, 0, 1.2000046, 0, -7.9156494, 0, 0, 0, 0, 0, 0, 1.3477325, 0, -2.8041801, 0, 0, 0, 0, 0, 0, 1.3245392, 0, 0.618927, 0, 0, 0, 0, 0, 0, 1.4722748, 0, 6.3213177, 0, 0, 0, 0, 0, 0, 1.2898026, 0, 16.06259, 0, 0, 0, 0, 0, 0, 1.4773483, 0, 19.860352, 0, 0, 0, 0, 0, 0, 1.6648865, 0, 26.18995, 0, 0, 0, 0, 0, 0, 1.3366852, 0, 30.269028, 0, 0, 0, 0, 0, 0, 1.2267532, 0, 36.721718, 0, 0, 0, 0, 0, 0, 1.9300385, 0, 41.832283, 0, 0, 0, 0, 0, 0, 3.4443665, 0, 47.105522, 0, 0, 0, 0, 0, 0, 5.6948853, 0, 49.824905, 0, 0, 0, 0, 0, 0, 10.806801, 0, 53.481064, 0, 0, 0, 0, 0, 0, 15.39122, 0, 54.710403),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 34
+
+[sub_resource type="Resource" id="Resource_a4t7v"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_pga1g")
+
+[sub_resource type="Resource" id="Resource_ktkq8"]
+script = ExtResource("86_51m5v")
+amount = 3000
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_k00o3"]
+script = ExtResource("87_rn6v4")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_p2fmx"]
+script = ExtResource("88_12ny5")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_dso2q"]
+script = ExtResource("89_m3p3h")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+
+[sub_resource type="Resource" id="Resource_plint"]
+script = ExtResource("84_se0xy")
+stack = Array[ExtResource("85_24ll8")]([SubResource("Resource_ktkq8"), SubResource("Resource_k00o3"), SubResource("Resource_p2fmx"), SubResource("Resource_dso2q")])
+
+[sub_resource type="Resource" id="Resource_1o0a7"]
+script = ExtResource("93_se0xy")
+size = Vector3(31.46643, 1, 109.87166)
+
+[sub_resource type="Curve3D" id="Curve3D_pvaf1"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 16.302177, 0, 54.441795, 0, 0, 0, 0, 0, 0, 16.503159, 0, 56.612442, 0, 0, 0, 0, 0, 0, -0.74139404, 0, 55.929092, 0, 0, 0, 0, 0, 0, -4.8816986, 0, 50.502483, 0, 0, 0, 0, 0, 0, -6.1625595, 0, 43.55173, 0, 0, 0, 0, 0, 0, -7.014366, 0, 34.573925, 0, 0, 0, 0, 0, 0, -7.2555466, 0, 26.17273, 0, 0, 0, 0, 0, 0, -7.197342, 0, 18.429714, 0, 0, 0, 0, 0, 0, -7.1290207, 0, 10.305328, 0, 0, 0, 0, 0, 0, -6.91243, 0, 0.16182327, 0, 0, 0, 0, 0, 0, -7.03302, 0, -8.4805565, 0, 0, 0, 0, 0, 0, -6.938301, 0, -16.207748, 0, 0, 0, 0, 0, 0, -6.5155487, 0, -51.48103, 0, 0, 0, 0, 0, 0, -6.2928925, 0, -55.49191, 0, 0, 0, 0, 0, 0, 0.6219177, 0, -55.379444, 0, 0, 0, 0, 0, 0, 0.5923691, 0, -49.470226, 0, 0, 0, 0, 0, 0, 0.7346802, 0, -38.636684, 0, 0, 0, 0, 0, 0, 1.0992584, 0, -32.8673, 0, 0, 0, 0, 0, 0, 0.87734985, 0, -22.427414, 0, 0, 0, 0, 0, 0, 1.0085373, 0, -15.711708, 0, 0, 0, 0, 0, 0, 1.2000046, 0, -7.9156494, 0, 0, 0, 0, 0, 0, 1.3477325, 0, -2.8041801, 0, 0, 0, 0, 0, 0, 1.3245392, 0, 0.618927, 0, 0, 0, 0, 0, 0, 1.4722748, 0, 6.3213177, 0, 0, 0, 0, 0, 0, 1.2898026, 0, 16.06259, 0, 0, 0, 0, 0, 0, 1.4773483, 0, 19.860352, 0, 0, 0, 0, 0, 0, 1.6648865, 0, 26.18995, 0, 0, 0, 0, 0, 0, 1.3366852, 0, 30.269028, 0, 0, 0, 0, 0, 0, 1.2267532, 0, 36.721718, 0, 0, 0, 0, 0, 0, 1.9300385, 0, 41.832283, 0, 0, 0, 0, 0, 0, 3.4443665, 0, 47.105522, 0, 0, 0, 0, 0, 0, 5.6948853, 0, 49.824905, 0, 0, 0, 0, 0, 0, 10.806801, 0, 53.481064, 0, 0, 0, 0, 0, 0, 15.39122, 0, 54.710403),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 34
+
+[sub_resource type="Resource" id="Resource_2nclb"]
+script = ExtResource("93_24ll8")
+thickness = 2.0
+curve = SubResource("Curve3D_pvaf1")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2nclb"]
+size = Vector3(91.958755, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_knbis"]
+size = Vector3(45.283695, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lha4t"]
+size = Vector3(14.179933, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tmk2t"]
+size = Vector3(28.120605, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y3ocg"]
+size = Vector3(84.94006, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p16w1"]
+size = Vector3(38.80625, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r21g3"]
+size = Vector3(78.64348, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ee7i"]
+size = Vector3(80.25531, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rnows"]
+size = Vector3(57.56575, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0rjfc"]
+size = Vector3(5.0411625, 9.534607, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_86na2"]
+size = Vector3(5.0947266, 2.5150757, 7.0994263)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hqc71"]
+size = Vector3(5.0947266, 2.5150757, 7.2367935)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_hqc71"]
+radius = 3.601212
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_tmk2t"]
+radius = 4.2273374
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_knbis"]
+radius = 3.601212
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lha4t"]
+radius = 3.601212
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_s2nry"]
+radius = 3.601212
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s2nry"]
+size = Vector3(10.633713, 3.1816406, 12.554382)
+
+[sub_resource type="FogMaterial" id="FogMaterial_s2nry"]
+density = -0.47
+
+[sub_resource type="FogMaterial" id="FogMaterial_lqkum"]
+density = -8.0
 
 [node name="Root" type="Node3D" unique_id=620356271]
 
-[node name="player_node" type="Node3D" parent="." unique_id=467981358]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -93.871216, 4.0413055, -101.12335)
-
-[node name="player" parent="player_node" unique_id=1227680599 instance=ExtResource("1_fdk3r")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9535955, 34.65735)
+[node name="player" parent="." unique_id=1227680599 instance=ExtResource("1_fdk3r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.299627, 2.0791183, -37.057583)
 sensitivity = -0.055
 
 [node name="Moon" type="DirectionalLight3D" parent="." unique_id=839730846]
 transform = Transform3D(0.99960977, 0.017947687, -0.021389214, 0, 0.7660446, 0.6427875, 0.02792163, -0.6425372, 0.7657457, 0, 0, 0)
-light_color = Color(0.6627451, 0.7372549, 1, 1)
+light_color = Color(0.46866047, 0.5577785, 0.943956, 1)
 light_energy = 0.1
 shadow_enabled = true
-shadow_opacity = 0.65
+shadow_opacity = 0.8
 shadow_blur = 1.3
 directional_shadow_max_distance = 150.0
 
 [node name="Moon2" type="DirectionalLight3D" parent="." unique_id=709637429]
 transform = Transform3D(0.48697302, 0.82053363, -0.29930365, 0.8717237, -0.43527448, 0.22501886, 0.054356553, -0.37048846, -0.92724514, 0, 0, 0)
-visible = false
 light_color = Color(0.78319913, 0.8336343, 0.9999979, 1)
 light_energy = 0.15
 light_specular = 1.5
@@ -275,14 +1354,14 @@ directional_shadow_max_distance = 150.0
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=218532438]
 environment = SubResource("Environment_ickyg")
 
-[node name="crowbar2" type="StaticBody3D" parent="." unique_id=1231817325]
+[node name="crowbar_box" type="StaticBody3D" parent="." unique_id=1231817325]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.116628, 0.48566532, -200.57602)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="crowbar2" unique_id=411669175]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="crowbar_box" unique_id=411669175]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 34.65735)
 mesh = SubResource("BoxMesh_caiox")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="crowbar2" unique_id=1659316540]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="crowbar_box" unique_id=1659316540]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 34.65735)
 shape = SubResource("BoxShape3D_drpmx")
 
@@ -291,7 +1370,7 @@ transform = Transform3D(0.020087397, 0, 0.99979824, 0, 1, 0, -0.99979824, 0, 0.0
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="bolt cutters" unique_id=647602125]
 mesh = SubResource("BoxMesh_caiox")
-skeleton = NodePath("../../crowbar2")
+skeleton = NodePath("../../crowbar_box")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="bolt cutters" unique_id=383138520]
 shape = SubResource("BoxShape3D_drpmx")
@@ -301,13 +1380,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.616956, 0.4856677, -15.85
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="mansion" unique_id=832835210]
 mesh = SubResource("BoxMesh_caiox")
-skeleton = NodePath("../../crowbar2")
+skeleton = NodePath("../../crowbar_box")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="mansion" unique_id=50164812]
 shape = SubResource("BoxShape3D_drpmx")
 
 [node name="flashlight" type="StaticBody3D" parent="." unique_id=297584693]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.691444, 0.39313436, -67.76348)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.915184, 1.2856193, -174.72118)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="flashlight" unique_id=1367426831]
 mesh = SubResource("BoxMesh_caiox")
@@ -334,7 +1413,7 @@ mesh = SubResource("BoxMesh_caiox")
 shape = SubResource("BoxShape3D_drpmx")
 
 [node name="flashlight_pickup" parent="." unique_id=1186400810 instance=ExtResource("2_ofssk")]
-transform = Transform3D(-0.98405606, 0, -0.1778577, 0, 1, 0, 0.1778577, 0, -0.98405606, -27.801453, 0.95063007, -68.08274)
+transform = Transform3D(-0.98405606, 0, -0.1778577, 0, 1, 0, 0.1778577, 0, -0.98405606, 5.805176, 1.843115, -175.04044)
 
 [node name="front_gate_door" parent="." unique_id=1086623563 instance=ExtResource("4_vnnb1")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -18.693642, 1.3730428, 12.179851)
@@ -345,10 +1424,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.388657, 1.019256, -86.410
 [node name="garden_door_key" parent="." unique_id=1366417019 node_paths=PackedStringArray("garden_door_key_positions") instance=ExtResource("6_bkqiw")]
 transform = Transform3D(0.991273, 0.124114, -0.0444291, 0.04742968, -0.021324992, 0.99864703, 0.12299861, -0.99203897, -0.027025953, -16.667929, 0.9249729, -84.38889)
 garden_door_key_positions = [NodePath("../random_garden_door_key_position/random_pos01"), NodePath("../random_garden_door_key_position/random_pos02"), NodePath("../random_garden_door_key_position/random_pos03")]
+item_data = ExtResource("8_llq0u")
 
 [node name="shack_door_lock_key" parent="." unique_id=1292554084 node_paths=PackedStringArray("shack_door_key_position") instance=ExtResource("8_1a12l")]
 transform = Transform3D(1, 0, 0, 0, 0.024187904, 0.9997074, 0, -0.9997074, 0.024187904, -37.62197, 0.9383614, -77.86628)
 shack_door_key_position = [NodePath("../random_shack_door_key_position/random_pos01"), NodePath("../random_shack_door_key_position/random_pos02"), NodePath("../random_shack_door_key_position/random_pos03")]
+item_data = ExtResource("9_u4to8")
 
 [node name="safe" parent="." unique_id=1594312048 instance=ExtResource("9_ecyob")]
 transform = Transform3D(-0.99009484, 0, -0.14040007, 0, 1, 0, 0.14040007, 0, -0.99009484, -46.59049, 1.1310302, -72.685135)
@@ -385,19 +1466,20 @@ transform = Transform3D(0.4619034, 0, -0.8869302, 0, 1, 0, 0.8869302, 0, 0.46190
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.80947375, 0)
 
 [node name="random_pos01" type="Node3D" parent="random_shack_door_key_position" unique_id=1667048938]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.53311, 1.7479794, -1.3352864)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.28195, 1.7479794, -78.170815)
 
 [node name="random_pos02" type="Node3D" parent="random_shack_door_key_position" unique_id=1328214527]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.309248, 1.7479794, -1.298916)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.238403, 1.7479794, -77.67373)
 
 [node name="random_pos03" type="Node3D" parent="random_shack_door_key_position" unique_id=1310137133]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.066391, 1.7479794, -1.2781022)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.96757, 1.7479794, -77.48922)
 
 [node name="shack_door" parent="." unique_id=1096175511 instance=ExtResource("7_yxqvc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.225998, 1.1859618, -78.43522)
 
 [node name="crowbar" parent="." unique_id=427159886 instance=ExtResource("15_yxqvc")]
 transform = Transform3D(-7.2144584e-09, -0.16504757, 0.9862856, 1, -4.371139e-08, 0, 4.3111914e-08, 0.9862856, 0.16504757, 12.313783, 1.0629985, -165.76031)
+item_data = ExtResource("14_u4to8")
 
 [node name="wall" parent="." unique_id=163494492 instance=ExtResource("15_1a12l")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.121508, 1.0582695, 12.147773)
@@ -410,9 +1492,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.45784, 0.95854634, -34.39
 
 [node name="mansion_key" parent="." unique_id=830799734 instance=ExtResource("17_ecyob")]
 transform = Transform3D(1, 0, 0, 0, 0.0004363656, 0.99999994, 0, -0.99999994, 0.0004363656, -11.920246, 1.0328748, -15.700979)
+item_data = ExtResource("18_u4to8")
 
 [node name="bolt_cutters" parent="." unique_id=1356323472 instance=ExtResource("19_t2iin")]
 transform = Transform3D(0.020087397, -0.99890363, 0.042285584, 0, 0.04229412, 0.9991052, -0.99979824, -0.020069422, 0.00084957876, -5.0516405, 1.075349, -91.620476)
+item_data = ExtResource("20_u4to8")
 
 [node name="celler_door" parent="." unique_id=2124066634 instance=ExtResource("20_ickyg")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.4202058, 0.05003479, -91.2212)
@@ -421,7 +1505,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.693693, 1.0481246, 0.856369)
 
 [node name="wall_cracked_interact" parent="." unique_id=1687299609 instance=ExtResource("14_bkqiw")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 27.766489, -1.4990627, -165.98007)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 27.766489, -2.8855486, -165.98007)
 
 [node name="outer_walls_rightside" type="Node3D" parent="." unique_id=83350898]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.4166832)
@@ -538,13 +1622,13 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.01
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -24.111115)
 
 [node name="wall30" parent="outer_walls_left_of_house" unique_id=1526137376 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -28.369537)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.014119244, 0.99990034, 6.1717176e-10, 0.99990034, 0.014119244, -4.3707033e-08, 0.013893127, 0.9535575, -28.369537)
 
 [node name="wall31" parent="outer_walls_left_of_house" unique_id=1779438233 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -32.548737)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.021675292, 0.99976504, -9.474571e-10, 0.99976504, -0.021675292, -4.3701117e-08, 0.013893127, 1.1311462, -32.548737)
 
 [node name="wall32" parent="outer_walls_left_of_house" unique_id=1409043852 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -36.80716)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.020384034, 0.9997922, -8.9101443e-10, 0.9997922, -0.020384034, -4.3702308e-08, 0.013893127, 1.0885265, -36.80716)
 
 [node name="wall33" parent="outer_walls_left_of_house" unique_id=1722639393 instance=ExtResource("15_1a12l")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -41.13508)
@@ -568,7 +1652,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.01
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 36.05372)
 
 [node name="wall16" parent="outer_walls_backyard" unique_id=510627297 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 31.7953)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0334733, 31.795303)
 
 [node name="wall17" parent="outer_walls_backyard" unique_id=389490010 instance=ExtResource("15_1a12l")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 27.467377)
@@ -577,25 +1661,25 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.01
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 23.208956)
 
 [node name="wall19" parent="outer_walls_backyard" unique_id=919167442 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 18.83481)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.019441742, 0.999811, -8.4982554e-10, 0.999811, -0.019441742, -4.370313e-08, 0.013893127, 0.9822695, 18.834808)
 
 [node name="wall20" parent="outer_walls_backyard" unique_id=1876900594 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 14.576387)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.018604137, 0.9998269, -8.1321266e-10, 0.9998269, -0.018604137, -4.370382e-08, 0.013893127, 0.9281566, 14.5763855)
 
 [node name="wall21" parent="outer_walls_backyard" unique_id=2104406200 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 10.248465)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.910069, 10.2484665)
 
 [node name="wall22" parent="outer_walls_backyard" unique_id=1517216196 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 5.9900475)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.010105284, 0.9999489, 4.41716e-10, 0.9999489, 0.010105284, -4.3709157e-08, 0.013893127, 0.95049953, 5.9900513)
 
 [node name="wall26" parent="outer_walls_backyard" unique_id=1740697791 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 1.8757629)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.9750097, 1.8757629)
 
 [node name="wall32" parent="outer_walls_backyard" unique_id=1942702744 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -2.1498108)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.93252087, -2.1498108)
 
 [node name="wall33" parent="outer_walls_backyard" unique_id=852273518 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -6.477722)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.034882054, 0.99939144, 1.524743e-09, 0.99939144, 0.034882054, -4.3684786e-08, 0.013893127, 0.9878323, -6.477722)
 
 [node name="wall34" parent="outer_walls_backyard" unique_id=573327527 instance=ExtResource("15_1a12l")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -10.736145)
@@ -625,13 +1709,13 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.01
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -44.658173)
 
 [node name="wall43" parent="outer_walls_backyard" unique_id=940944920 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -49.04303)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0329938, -49.04303)
 
 [node name="wall44" parent="outer_walls_backyard" unique_id=771553624 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -53.395584)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.0070859776, 0.9999749, -3.0973793e-10, 0.9999749, -0.0070859776, -4.371029e-08, 0.013893127, 0.9759903, -53.395584)
 
 [node name="wall46" parent="outer_walls_backyard" unique_id=968397503 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -57.718628)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0139732, -57.718628)
 
 [node name="outer_walls_backyard2" type="Node3D" parent="." unique_id=1593583523]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.781, 0, -138.09)
@@ -640,82 +1724,82 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.781, 0, -138.09)
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 48.96549)
 
 [node name="wall13" parent="outer_walls_backyard2" unique_id=1268312170 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 44.637566)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.020610878, 0.99978757, -9.009301e-10, 0.99978757, -0.020610878, -4.37021e-08, 0.013893127, 0.91630745, 44.637566)
 
 [node name="wall14" parent="outer_walls_backyard2" unique_id=798928480 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 40.379143)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.020226985, 0.99979544, -8.841496e-10, 0.99979544, -0.020226985, -4.3702446e-08, 0.013893127, 0.8304136, 40.379143)
 
 [node name="wall15" parent="outer_walls_backyard2" unique_id=1286520076 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 36.05372)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.8637533, 36.05372)
 
 [node name="wall16" parent="outer_walls_backyard2" unique_id=1128856069 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 31.7953)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.8819523, 31.795303)
 
 [node name="wall17" parent="outer_walls_backyard2" unique_id=833631358 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 27.467377)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.010541593, 0.99994445, -4.6078766e-10, 0.99994445, -0.010541593, -4.3708962e-08, 0.013893127, 0.9440677, 27.467377)
 
 [node name="wall18" parent="outer_walls_backyard2" unique_id=493943716 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 23.208956)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.9776449, 23.208954)
 
 [node name="wall19" parent="outer_walls_backyard2" unique_id=1862304932 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 18.83481)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.9658296, 18.834808)
 
 [node name="wall20" parent="outer_walls_backyard2" unique_id=342018936 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 14.433395)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.016475163, 0.9998643, -7.2015227e-10, 0.9998643, -0.016475163, -4.3705455e-08, 0.013893127, 0.9225755, 14.433395)
 
 [node name="wall21" parent="outer_walls_backyard2" unique_id=18068122 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 10.063187)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.89788675, 10.014725)
 
 [node name="wall22" parent="outer_walls_backyard2" unique_id=523423994 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 5.7350616)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.005375588, 0.9999856, 2.349744e-10, 0.9999856, 0.005375588, -4.371076e-08, 0.013893127, 0.97364044, 5.5971375)
 
 [node name="wall26" parent="outer_walls_backyard2" unique_id=1130521624 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, 1.3421936)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0013375, 1.175415)
 
 [node name="wall32" parent="outer_walls_backyard2" unique_id=585823630 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -3.0519714)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.9748399, -3.2496948)
 
 [node name="wall33" parent="outer_walls_backyard2" unique_id=1318682578 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.8327074, -7.287796)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.1546759, 0.9879653, -6.7610983e-09, 0.9879653, -0.1546759, -4.3185334e-08, 0.013893127, 0.59266746, -7.287796)
 
 [node name="wall34" parent="outer_walls_backyard2" unique_id=1193234419 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0.13280997, 0.9911415, -5.8053082e-09, 0.9911415, -0.13280997, -4.332417e-08, 0.013893127, 0.5057553, -11.297272)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.22790907, 0.97368246, -9.962221e-09, 0.97368246, -0.22790907, -4.256101e-08, 0.013893127, -0.16697693, -11.297272)
 
 [node name="wall35" parent="outer_walls_backyard2" unique_id=1038331418 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.3711392e-08, -5.1709072e-17, -1, 0.18832417, 0.98210704, -8.231911e-09, 0.98210704, -0.18832417, -4.292926e-08, 0.013893127, -0.30698562, -15.3502655)
+transform = Transform3D(-4.3711395e-08, -1.4813418e-15, -1, 0.25409555, 0.96717924, -1.1106867e-08, 0.96717924, -0.25409555, -4.2276735e-08, 0.013893127, -1.2574152, -15.3502655)
 
 [node name="wall36" parent="outer_walls_backyard2" unique_id=1136228783 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0.12893406, 0.99165314, -5.6358864e-09, 0.99165314, -0.12893406, -4.3346535e-08, 0.013893127, -1.1362994, -19.362244)
+transform = Transform3D(-4.3711392e-08, 4.580658e-16, -1, 0.22671932, 0.9739602, -9.910217e-09, 0.9739602, -0.22671932, -4.2573156e-08, 0.013893127, -2.2613564, -19.362244)
 
 [node name="wall37" parent="outer_walls_backyard2" unique_id=104466316 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0.051290166, 0.9986838, -2.2419644e-09, 0.9986838, -0.051290166, -4.3653856e-08, 0.013893127, -1.5440674, -23.620667)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.051290166, 0.9986838, -2.2419644e-09, 0.9986838, -0.051290166, -4.3653856e-08, 0.013893127, -2.9128642, -23.620667)
 
 [node name="wall39" parent="outer_walls_backyard2" unique_id=1875985315 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, -1.4322706, -32.207016)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.041300192, 0.99914676, 1.8052887e-09, 0.99914676, 0.041300192, -4.3674092e-08, 0.013893127, -2.720757, -32.207016)
 
 [node name="wall40" parent="outer_walls_backyard2" unique_id=590007982 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, -0.042503413, 0.99909633, 1.8578832e-09, 0.99909633, 0.042503413, -4.367189e-08, 0.013893127, -1.5560956, -36.386215)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.08691232, 0.996216, 3.799058e-09, 0.996216, 0.08691232, -4.354598e-08, 0.013893127, -2.36542, -36.386215)
 
 [node name="wall41" parent="outer_walls_backyard2" unique_id=924280323 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.3711385e-08, 1.0047694e-15, -1, -0.11658408, 0.99318075, 5.0960534e-09, 0.99318075, 0.11658408, -4.3413312e-08, 0.013893127, -0.7581957, -40.740906)
+transform = Transform3D(-4.3711385e-08, 1.0047694e-15, -1, -0.15622762, 0.98772115, 6.8289276e-09, 0.98772115, 0.15622762, -4.3174662e-08, 0.013893127, -1.5412035, -40.740906)
 
 [node name="wall42" parent="outer_walls_backyard2" unique_id=431218333 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, -0.1238093, 0.99230605, 5.4118763e-09, 0.99230605, 0.1238093, -4.3375074e-08, 0.013893127, 0.18106759, -44.958633)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.21521258, 0.97656727, 9.40724e-09, 0.97656727, 0.21521258, -4.268711e-08, 0.013893127, -0.31384277, -44.958633)
 
 [node name="wall43" parent="outer_walls_backyard2" unique_id=15999044 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.79991627, -49.008545)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.06885108, 0.99762696, 3.0095764e-09, 0.99762696, 0.06885108, -4.360766e-08, 0.013893127, 0.51676726, -49.008545)
 
 [node name="wall44" parent="outer_walls_backyard2" unique_id=381271966 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -53.487137)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 0.66382384, -53.245193)
 
 [node name="wall45" parent="outer_walls_backyard2" unique_id=1559981432 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.013893127, 1.0582695, -57.74556)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.017958473, 0.99983877, 7.8498974e-10, 0.99983877, 0.017958473, -4.3704343e-08, 0.013893127, 0.7896004, -57.64879)
 
 [node name="outer_walls_backyard3" type="Node3D" parent="." unique_id=581193019]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -23.689, 0, -232.174)
 
 [node name="wall12" parent="outer_walls_backyard3" unique_id=1021441400 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643448, 1.0582695, 48.96549)
+transform = Transform3D(-0.025252273, -1.8174848e-09, -0.9996811, -0.041565947, 0.9991352, 0.0010499677, 0.9988166, 0.041579206, -0.025230436, -34.703796, 0.9764055, 48.96549)
 
 [node name="wall13" parent="outer_walls_backyard3" unique_id=1134653742 instance=ExtResource("15_1a12l")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643448, 1.0582695, 44.637566)
@@ -739,16 +1823,16 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643448, 1.0582695, 18.834808)
 
 [node name="wall20" parent="outer_walls_backyard3" unique_id=636790803 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643448, 1.0582695, 14.576388)
+transform = Transform3D(-4.370254e-08, 8.7957314e-10, -1, 0.020122288, 0.9997975, 0, 0.9997975, -0.020122288, -4.371139e-08, -34.643448, 0.9313965, 14.57639)
 
 [node name="wall21" parent="outer_walls_backyard3" unique_id=1806760181 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643448, 1.0582695, 10.248466)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643448, 0.8591943, 10.2484665)
 
 [node name="wall22" parent="outer_walls_backyard3" unique_id=2088072795 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643448, 1.0582695, 5.9900475)
+transform = Transform3D(-4.3701217e-08, -9.428808e-10, -1, -0.021570597, 0.9997673, 0, 0.9997673, 0.021570597, -4.371139e-08, -34.643448, 0.8386152, 5.9900513)
 
 [node name="wall23" parent="outer_walls_backyard3" unique_id=1846709221 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643448, 1.0582695, 1.6518402)
+transform = Transform3D(-4.3701768e-08, -9.169477e-10, -1, -0.020977318, 0.99977994, 0, 0.99977994, 0.020977318, -4.371139e-08, -34.643448, 0.9685035, 1.651844)
 
 [node name="wall24" parent="outer_walls_backyard3" unique_id=1215146658 instance=ExtResource("15_1a12l")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 1.0582695, -2.6065826)
@@ -757,25 +1841,25 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 1.0582695, -6.9345093)
 
 [node name="wall26" parent="outer_walls_backyard3" unique_id=1369652653 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 1.0582695, -11.192926)
+transform = Transform3D(-4.3681553e-08, 1.614708e-09, -1, 0.036940213, 0.99931747, 0, 0.99931747, -0.036940213, -4.371139e-08, -34.643463, 0.8283498, -11.192926)
 
 [node name="wall27" parent="outer_walls_backyard3" unique_id=2032826893 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 1.0582695, -15.524771)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 0.75497746, -15.472921)
 
 [node name="wall28" parent="outer_walls_backyard3" unique_id=1474280386 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 1.0582695, -19.783194)
+transform = Transform3D(-4.369552e-08, -1.1777869e-09, -1, -0.026944622, 0.99963695, 0, 0.99963695, 0.026944622, -4.371139e-08, -34.643463, 0.770761, -19.783194)
 
 [node name="wall29" parent="outer_walls_backyard3" unique_id=986926831 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 1.0582695, -24.11112)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 0.8123412, -24.11112)
 
 [node name="wall30" parent="outer_walls_backyard3" unique_id=498992471 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 1.0582695, -28.369543)
+transform = Transform3D(-4.370318e-08, -8.467746e-10, -1, -0.019371945, 0.9998123, -6.2450045e-17, 0.9998123, 0.019371945, -4.3711385e-08, -34.643463, 0.9040773, -28.308336)
 
 [node name="wall31" parent="outer_walls_backyard3" unique_id=2138961639 instance=ExtResource("15_1a12l")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.643463, 1.0582695, -32.548737)
 
 [node name="wall_only" parent="outer_walls_backyard3" unique_id=365962443 instance=ExtResource("18_duvi7")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -34.652283, 1.0944188, -36.700394)
+transform = Transform3D(-4.3706887e-08, 6.2708855e-10, -1, 0.014346114, 0.99989706, 0, 0.99989706, -0.014346114, -4.371139e-08, -34.652283, 0.960448, -36.700394)
 
 [node name="outer_walls_right_of_house" type="Node3D" parent="." unique_id=775153888]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.794, 0, -0.72)
@@ -841,10 +1925,10 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -60.
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -60.012665, 1.0582695, -71.25453)
 
 [node name="wall32" parent="outer_walls_right_of_house" unique_id=221974498 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -60.012665, 1.0582695, -75.512955)
+transform = Transform3D(-4.371139e-08, 0, -1, -0.014852206, 0.9998897, 6.492106e-10, 0.9998897, 0.014852206, -4.3706567e-08, -60.012665, 1.1103008, -75.512955)
 
 [node name="wall33" parent="outer_walls_right_of_house" unique_id=1973046994 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -60.012665, 1.0582695, -79.84087)
+transform = Transform3D(-4.371139e-08, 0, -1, 0.025845448, 0.999666, -1.1297404e-09, 0.999666, -0.025845448, -4.3696787e-08, -60.012665, 1.0700777, -79.84087)
 
 [node name="wall34" parent="outer_walls_right_of_house" unique_id=110239375 instance=ExtResource("15_1a12l")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -60.012665, 1.0582695, -84.19641)
@@ -892,16 +1976,16 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.6
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -13.046701, 1.0582695, -0.38412476)
 
 [node name="wall48" parent="outer_walls_behind_house" unique_id=380484255 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -17.383892, 1.0582695, -0.38412476)
+transform = Transform3D(-0.9997639, -0.02172764, -8.7402135e-08, -0.02172764, 0.9997639, -1.8994906e-09, 8.742278e-08, 0, -1, -17.38389, 0.954797, -0.38412476)
 
 [node name="wall49" parent="outer_walls_behind_house" unique_id=861000706 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -21.75422, 1.0582695, -0.38412476)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -21.754221, 0.9540043, -0.38412476)
 
 [node name="wall50" parent="outer_walls_behind_house" unique_id=149606429 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -26.086308, 1.0582695, -0.38412476)
+transform = Transform3D(-0.9998237, 0.018778639, -8.7407365e-08, 0.018778639, 0.9998237, 1.6416808e-09, 8.742278e-08, 0, -1, -26.086306, 0.87736344, -0.38412476)
 
 [node name="wall51" parent="outer_walls_behind_house" unique_id=1934235531 instance=ExtResource("15_1a12l")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -30.45663, 1.0582695, -0.38412476)
+transform = Transform3D(-0.99988633, 0.015079073, -8.7412836e-08, 0.015079073, 0.99988633, 1.3182544e-09, 8.742278e-08, 0, -1, -30.456629, 1.0278122, -0.38412476)
 
 [node name="wall52" parent="outer_walls_behind_house" unique_id=2142747716 instance=ExtResource("15_1a12l")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -34.802593, 1.0582695, -0.3835678)
@@ -925,37 +2009,852 @@ shape = SubResource("BoxShape3D_drpmx")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.683874, 0, -77.41255)
 
 [node name="mansion_walkway_slab" parent="mansion_slabs" unique_id=486914565 instance=ExtResource("39_1hgah")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10763359, -0.01776065, -7.7637024)
+transform = Transform3D(0.99300057, 0, -0.11810934, 0, 1, 0, 0.11810934, 0, 0.99300057, -0.039892197, -0.01776065, -7.7637024)
 
 [node name="mansion_walkway_slab2" parent="mansion_slabs" unique_id=963874553 instance=ExtResource("39_1hgah")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36559296, -0.031320944, -5.8062363)
+transform = Transform3D(0.9961962, 0, 0.087138355, 0, 1, 0, -0.087138355, 0, 0.9961962, 0.11994362, -0.031320944, -5.8062363)
 
 [node name="mansion_walkway_slab3" parent="mansion_slabs" unique_id=239312410 instance=ExtResource("39_1hgah")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3438263, -0.031320944, -3.7173767)
+transform = Transform3D(0.9973387, -0.0027173779, 0.07285681, 0, 0.9993052, 0.037271596, -0.07290747, -0.037172407, 0.99664575, -0.3438263, 0.043680772, -3.7173767)
 
 [node name="mansion_walkway_slab4" parent="mansion_slabs" unique_id=471636617 instance=ExtResource("39_1hgah")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.067798615, -0.031320944, -1.733696)
+transform = Transform3D(0.9996393, 0, 0.026857387, 0, 1, 0, -0.026857387, 0, 0.9996393, 0.067798615, -0.031320944, -1.733696)
 
 [node name="mansion_walkway_slab5" parent="mansion_slabs" unique_id=1151843349 instance=ExtResource("39_1hgah")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023029327, -0.031320944, 0.25811005)
+transform = Transform3D(0.9972747, 0, -0.07377779, 0, 1, 0, 0.07377779, 0, 0.9972747, -0.023029327, -0.031320944, 0.25811005)
 
 [node name="mansion_walkway_slab6" parent="mansion_slabs" unique_id=1447299914 instance=ExtResource("39_1hgah")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36285782, -0.031320944, 2.166092)
+transform = Transform3D(0.99721646, 0, 0.074561015, 0, 1, 0, -0.074561015, 0, 0.99721646, -0.36285782, -0.031320944, 2.166092)
 
 [node name="mansion_walkway_slab7" parent="mansion_slabs" unique_id=755175076 instance=ExtResource("39_1hgah")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029598236, -0.031320944, 4.3675537)
+transform = Transform3D(0.98864913, 0, -0.15024285, 0, 1, 0, 0.15024285, 0, 0.98864913, -0.029598236, -0.031320944, 4.3675537)
 
 [node name="mansion_walkway_slab8" parent="mansion_slabs" unique_id=472279516 instance=ExtResource("39_1hgah")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5519657, -0.031320944, 6.496567)
+transform = Transform3D(-0.99891764, 0, 0.04651361, 0, 1, 0, -0.04651361, 0, -0.99891764, -0.5519657, -0.031320944, 6.496567)
 
 [node name="TerraBrush" type="TerraBrush" parent="." unique_id=454899087]
 dataPath = "res://Scenes/Levels/Root"
 textureSets = SubResource("TextureSetsResource_itrt6")
-objects = Array[ObjectResource]([SubResource("ObjectResource_v4g0x")])
+objects = Array[ObjectResource]([SubResource("ObjectResource_v4g0x"), SubResource("ObjectResource_y3ocg")])
 terrainZones = SubResource("ZonesResource_flk6o")
 physics_interpolation_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -85)
 metadata/_edit_lock_ = false
 
 [node name="road" parent="." unique_id=53173670 instance=ExtResource("28_to8t2")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 23.534733)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5140308, 23.534733)
+
+[node name="City" parent="." unique_id=526730868 instance=ExtResource("96_llq0u")]
+transform = Transform3D(0.16647409, 0, 0.11084397, 0, 0.19999996, 0, -0.11084397, 0, 0.16647409, 565.49884, -167.52744, -382.3158)
+
+[node name="grass01_outside_walls" type="Node3D" parent="." unique_id=307692868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1439195, 0, 108.88653)
+visible = false
+script = ExtResource("83_xflaf")
+modifier_stack = SubResource("Resource_8bcpe")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass01_outside_walls" unique_id=2078549588]
+script = ExtResource("90_opqas")
+path = "uid://ttihcotq6f6g"
+
+[node name="ScatterShape" type="Node3D" parent="grass01_outside_walls" unique_id=1068362102]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 33.875496, 0, 6.8023987)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_12ny5")
+
+[node name="ScatterShape2" type="Node3D" parent="grass01_outside_walls" unique_id=308593692]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 33.875496, 0, 6.8023987)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_r21g3")
+
+[node name="ScatterShape3" type="Node3D" parent="grass01_outside_walls" unique_id=1766969209]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 212.9219, 7.6293945e-06, 91.09733)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_5ee7i")
+
+[node name="ScatterShape4" type="Node3D" parent="grass01_outside_walls" unique_id=1714359604]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 118.80377, 7.6293945e-06, -53.20365)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_rnows")
+
+[node name="ScatterShape5" type="Node3D" parent="grass01_outside_walls" unique_id=188664164]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 200.19101, 7.6293945e-06, -63.83819)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_llq0u")
+
+[node name="ScatterShape6" type="Node3D" parent="grass01_outside_walls" unique_id=113225437]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -40.541775, 7.6293945e-06, 60.809776)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_u4to8")
+
+[node name="ScatterShape7" type="Node3D" parent="grass01_outside_walls" unique_id=1084758384]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 226.12604, 3.8146973e-06, -28.802399)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_758ye")
+
+[node name="grass01_outside_walls2" type="Node3D" parent="." unique_id=797757991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1439195, 0, 108.88653)
+visible = false
+script = ExtResource("83_xflaf")
+modifier_stack = SubResource("Resource_4lrwa")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass01_outside_walls2" unique_id=1938943729]
+script = ExtResource("90_opqas")
+path = "uid://do58gnnhmir0a"
+
+[node name="ScatterShape" type="Node3D" parent="grass01_outside_walls2" unique_id=360795921]
+transform = Transform3D(-0.9996467, 0, 0.026578339, 0, 1, 0, -0.026578339, 0, -0.9996467, 33.875496, 0, 6.8023987)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_r80ja")
+
+[node name="ScatterShape2" type="Node3D" parent="grass01_outside_walls2" unique_id=1917299917]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 33.875496, 0, 6.8023987)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_e4oxx")
+
+[node name="ScatterShape3" type="Node3D" parent="grass01_outside_walls2" unique_id=245698629]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 212.9219, 7.6293945e-06, 91.09733)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_oxmya")
+
+[node name="ScatterShape4" type="Node3D" parent="grass01_outside_walls2" unique_id=367085846]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 118.80377, 7.6293945e-06, -53.20365)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_owx7l")
+
+[node name="ScatterShape5" type="Node3D" parent="grass01_outside_walls2" unique_id=1045078840]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 200.19101, 7.6293945e-06, -63.83819)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_rly8f")
+
+[node name="ScatterShape6" type="Node3D" parent="grass01_outside_walls2" unique_id=324143653]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -40.541775, 7.6293945e-06, 60.809776)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_ybyt7")
+
+[node name="ScatterShape7" type="Node3D" parent="grass01_outside_walls2" unique_id=1646040810]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 226.12604, 3.8146973e-06, -28.802399)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_n7gs6")
+
+[node name="grass01_outside_walls3" type="Node3D" parent="." unique_id=1761191244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1439195, 0, 108.88653)
+visible = false
+script = ExtResource("83_xflaf")
+global_seed = 69
+modifier_stack = SubResource("Resource_f7nhs")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass01_outside_walls3" unique_id=1471387552]
+script = ExtResource("90_opqas")
+path = "uid://xqs35e0j538f"
+
+[node name="ScatterShape" type="Node3D" parent="grass01_outside_walls3" unique_id=547742047]
+transform = Transform3D(-0.9996467, 0, 0.026578339, 0, 1, 0, -0.026578339, 0, -0.9996467, 33.875496, 0, 6.8023987)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_d5fei")
+
+[node name="ScatterShape2" type="Node3D" parent="grass01_outside_walls3" unique_id=778168531]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 33.875496, 0, 6.8023987)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_q3p7u")
+
+[node name="ScatterShape3" type="Node3D" parent="grass01_outside_walls3" unique_id=562182471]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 212.9219, 7.6293945e-06, 91.09733)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_t30mr")
+
+[node name="ScatterShape4" type="Node3D" parent="grass01_outside_walls3" unique_id=455662030]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 118.80377, 7.6293945e-06, -53.20365)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_1wwha")
+
+[node name="ScatterShape5" type="Node3D" parent="grass01_outside_walls3" unique_id=716343329]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 200.19101, 7.6293945e-06, -63.83819)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_ujbt2")
+
+[node name="ScatterShape6" type="Node3D" parent="grass01_outside_walls3" unique_id=704612627]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -40.541775, 7.6293945e-06, 60.809776)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_lkx4x")
+
+[node name="ScatterShape7" type="Node3D" parent="grass01_outside_walls3" unique_id=227587647]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 226.12604, 3.8146973e-06, -28.802399)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_tqyfk")
+
+[node name="grass_small01_outside_gate" type="Node3D" parent="." unique_id=362721366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.638214, 0, 7.805846)
+visible = false
+script = ExtResource("83_xflaf")
+global_seed = 48
+modifier_stack = SubResource("Resource_4y6i2")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_small01_outside_gate" unique_id=690860902]
+script = ExtResource("90_opqas")
+path = "uid://cduywahb3bwg1"
+
+[node name="ScatterShape" type="Node3D" parent="grass_small01_outside_gate" unique_id=872009223]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0.08518219, -0.24480343, -40.30147)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_p16w1")
+
+[node name="ScatterShape2" type="Node3D" parent="grass_small01_outside_gate" unique_id=1825585559]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -7.724823, -0.20678616, -40.30147)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_m3p3h")
+
+[node name="ScatterShape3" type="Node3D" parent="grass_small01_outside_gate" unique_id=1407465127]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -7.724823, -0.20678616, -40.30147)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_opqas")
+
+[node name="ScatterShape5" type="Node3D" parent="grass_small01_outside_gate" unique_id=1319502747]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -7.724823, -0.20678616, -40.30147)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_wt0h8")
+
+[node name="ProtonScatterShape" type="Node3D" parent="grass_small01_outside_gate" unique_id=2009279416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0192165, 0, 3.9913397)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_pbfli")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="ProtonScatterShape2" type="Node3D" parent="grass_small01_outside_gate" unique_id=424455051]
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_86na2")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="ProtonScatterShape3" type="Node3D" parent="grass_small01_outside_gate" unique_id=1110963610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.638214, 0, -7.805846)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_hqc71")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="ProtonScatterShape4" type="Node3D" parent="grass_small01_outside_gate" unique_id=1698698554]
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_dsj6c")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="ProtonScatterShape5" type="Node3D" parent="grass_small01_outside_gate" unique_id=632374750]
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_6mqud")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="grass_small01_outside_gate2" type="Node3D" parent="." unique_id=2053335440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.638214, 0, 7.805846)
+visible = false
+script = ExtResource("83_xflaf")
+global_seed = 113
+modifier_stack = SubResource("Resource_28wya")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_small01_outside_gate2" unique_id=642171815]
+script = ExtResource("90_opqas")
+path = "uid://cduywahb3bwg1"
+
+[node name="ScatterShape" type="Node3D" parent="grass_small01_outside_gate2" unique_id=933668477]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0.08518219, -0.24480343, -40.30147)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_qos6n")
+
+[node name="ScatterShape2" type="Node3D" parent="grass_small01_outside_gate2" unique_id=1405199136]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -7.724823, -0.20678616, -40.30147)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_m70m2")
+
+[node name="ScatterShape3" type="Node3D" parent="grass_small01_outside_gate2" unique_id=1098416262]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -7.724823, -0.20678616, -40.30147)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_yr6a8")
+
+[node name="ScatterShape5" type="Node3D" parent="grass_small01_outside_gate2" unique_id=1391717041]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -7.724823, -0.20678616, -40.30147)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_ro1ho")
+
+[node name="ProtonScatterShape" type="Node3D" parent="grass_small01_outside_gate2" unique_id=1193331882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0192165, 0, 3.9913397)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_y7mf2")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="ProtonScatterShape2" type="Node3D" parent="grass_small01_outside_gate2" unique_id=450524752]
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_p3bg1")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="ProtonScatterShape3" type="Node3D" parent="grass_small01_outside_gate2" unique_id=728488887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.638214, 0, -7.805846)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_rhicm")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="ProtonScatterShape4" type="Node3D" parent="grass_small01_outside_gate2" unique_id=23609279]
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_mf4t7")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="ProtonScatterShape5" type="Node3D" parent="grass_small01_outside_gate2" unique_id=613053351]
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_ytvcq")
+metadata/_custom_type_script = "uid://c7xxfbh6jeekr"
+
+[node name="grass_right_side_of_house" type="Node3D" parent="." unique_id=246761529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.44204, 0, 0.20677471)
+visible = false
+script = ExtResource("83_xflaf")
+modifier_stack = SubResource("Resource_6er0u")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_right_side_of_house" unique_id=1464702399]
+script = ExtResource("90_opqas")
+path = "uid://do58gnnhmir0a"
+
+[node name="ScatterShape" type="Node3D" parent="grass_right_side_of_house" unique_id=1086520972]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 7.026558, 0, -63.472878)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_w6131")
+
+[node name="ScatterShape2" type="Node3D" parent="grass_right_side_of_house" unique_id=776119346]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 7.026558, 0, -11.440224)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_uh1ii")
+
+[node name="ScatterShape3" type="Node3D" parent="grass_right_side_of_house" unique_id=128856859]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 7.026558, 0, -11.440224)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_llcw2")
+
+[node name="grass_right_side_of_house2" type="Node3D" parent="." unique_id=1936960724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.44204, 0, 0.20677471)
+visible = false
+script = ExtResource("83_xflaf")
+global_seed = 396
+modifier_stack = SubResource("Resource_e735o")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_right_side_of_house2" unique_id=1609862061]
+script = ExtResource("90_opqas")
+path = "uid://cduywahb3bwg1"
+
+[node name="ScatterShape" type="Node3D" parent="grass_right_side_of_house2" unique_id=1365440945]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 7.026558, 0, -63.472878)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_xnbwg")
+
+[node name="ScatterShape2" type="Node3D" parent="grass_right_side_of_house2" unique_id=257626505]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 7.026558, 0, -11.440224)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_4rj1k")
+
+[node name="ScatterShape3" type="Node3D" parent="grass_right_side_of_house2" unique_id=2136201063]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 7.026558, 0, -11.440224)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_6xffq")
+
+[node name="grass_left_side_of_house" type="Node3D" parent="." unique_id=72520378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -125.62333, 0, -35.533123)
+visible = false
+script = ExtResource("83_xflaf")
+modifier_stack = SubResource("Resource_j0bsw")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_left_side_of_house" unique_id=582629229]
+script = ExtResource("90_opqas")
+path = "uid://ttihcotq6f6g"
+
+[node name="ScatterShape" type="Node3D" parent="grass_left_side_of_house" unique_id=1955587768]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -0.17125702, 0, -8.666515)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_xkh07")
+
+[node name="grass_left_side_of_house2" type="Node3D" parent="." unique_id=1700133614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -125.62333, 0, -35.533123)
+visible = false
+script = ExtResource("83_xflaf")
+global_seed = 5
+modifier_stack = SubResource("Resource_qdjsk")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_left_side_of_house2" unique_id=10996101]
+script = ExtResource("90_opqas")
+path = "uid://do58gnnhmir0a"
+
+[node name="ScatterShape" type="Node3D" parent="grass_left_side_of_house2" unique_id=1219352127]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -0.22579193, 0, -8.666515)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_p3tka")
+
+[node name="grass_left_side_of_house3" type="Node3D" parent="." unique_id=666211252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -125.62333, 0, -35.533123)
+visible = false
+script = ExtResource("83_xflaf")
+global_seed = 134
+modifier_stack = SubResource("Resource_6qlf1")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_left_side_of_house3" unique_id=2000114327]
+script = ExtResource("90_opqas")
+path = "uid://xqs35e0j538f"
+
+[node name="ScatterShape" type="Node3D" parent="grass_left_side_of_house3" unique_id=517923735]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.3655701, 0, -8.666515)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_a7juv")
+
+[node name="grass_left_side_of_house_road" type="Node3D" parent="." unique_id=2014534664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -78.89091, 0, 0)
+visible = false
+script = ExtResource("83_xflaf")
+modifier_stack = SubResource("Resource_kn063")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_left_side_of_house_road" unique_id=999072511]
+script = ExtResource("90_opqas")
+path = "uid://cduywahb3bwg1"
+
+[node name="ScatterShape" type="Node3D" parent="grass_left_side_of_house_road" unique_id=927322738]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.8309708, 0, -34.546654)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_ddmhg")
+
+[node name="ScatterShape2" type="Node3D" parent="grass_left_side_of_house_road" unique_id=2037223487]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.8309708, 0, -34.546654)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_87r7q")
+
+[node name="grass_left_side_of_house_road2" type="Node3D" parent="." unique_id=144370939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -78.89091, 0, 0)
+visible = false
+script = ExtResource("83_xflaf")
+global_seed = 141
+modifier_stack = SubResource("Resource_t5jmr")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_left_side_of_house_road2" unique_id=1542691907]
+script = ExtResource("90_opqas")
+path = "uid://do58gnnhmir0a"
+
+[node name="ScatterShape" type="Node3D" parent="grass_left_side_of_house_road2" unique_id=875168468]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.8309708, 0, -34.546654)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_gnrva")
+
+[node name="ScatterShape2" type="Node3D" parent="grass_left_side_of_house_road2" unique_id=667153722]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.8309708, 0, -34.546654)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_a4t7v")
+
+[node name="grass_left_side_of_house_road3" type="Node3D" parent="." unique_id=1808204117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -78.89091, 0, 0)
+visible = false
+script = ExtResource("83_xflaf")
+global_seed = 235
+modifier_stack = SubResource("Resource_plint")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="grass_left_side_of_house_road3" unique_id=409954443]
+script = ExtResource("90_opqas")
+path = "uid://xqs35e0j538f"
+
+[node name="ScatterShape" type="Node3D" parent="grass_left_side_of_house_road3" unique_id=276723992]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.8309708, 0, -34.546654)
+script = ExtResource("91_pbfli")
+shape = SubResource("Resource_1o0a7")
+
+[node name="ScatterShape2" type="Node3D" parent="grass_left_side_of_house_road3" unique_id=680245643]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.8309708, 0, -34.546654)
+script = ExtResource("91_pbfli")
+negative = true
+shape = SubResource("Resource_2nclb")
+
+[node name="Street Lamps" type="Node3D" parent="." unique_id=1497777421]
+
+[node name="street_lamp" parent="Street Lamps" unique_id=1049884272 instance=ExtResource("104_s2nry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.7094555, -0.045477837, 19.320642)
+
+[node name="street_lamp5" parent="Street Lamps" unique_id=15902289 instance=ExtResource("104_s2nry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.140003, -0.045477837, 19.320642)
+
+[node name="street_lamp6" parent="Street Lamps" unique_id=1203374109 instance=ExtResource("104_s2nry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.85888, -0.045477837, 19.320642)
+
+[node name="street_lamp7" parent="Street Lamps" unique_id=1238636191 instance=ExtResource("104_s2nry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.923187, -0.045477837, 19.320642)
+
+[node name="street_lamp8" parent="Street Lamps" unique_id=901656472 instance=ExtResource("104_s2nry")]
+transform = Transform3D(0.7906361, 0, -0.61228627, 0, 1, 0, 0.61228627, 0, 0.7906361, -67.79685, -0.045477718, 16.241901)
+
+[node name="street_lamp9" parent="Street Lamps" unique_id=1409581566 instance=ExtResource("104_s2nry")]
+transform = Transform3D(0.011326935, 0, -0.99993587, 0, 1, 0, 0.99993587, 0, 0.011326935, -73.759895, -0.045477837, 8.470919)
+
+[node name="street_lamp2" parent="Street Lamps" unique_id=1685077441 instance=ExtResource("104_s2nry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1757479, -0.045, 19.011478)
+
+[node name="street_lamp3" parent="Street Lamps" unique_id=2045112660 instance=ExtResource("104_s2nry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.554876, -0.045, 18.876638)
+
+[node name="street_lamp4" parent="Street Lamps" unique_id=746454705 instance=ExtResource("104_s2nry")]
+transform = Transform3D(0.99213654, 0, -0.12516008, 0, 1, 0, 0.12516008, 0, 0.99213654, 29.410742, -0.045, 18.450907)
+
+[node name="ending_trigger" type="Area3D" parent="." unique_id=833316494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.58257, 0.8964133, 92.9861)
+script = ExtResource("94_24ll8")
+
+[node name="end" type="CollisionShape3D" parent="ending_trigger" unique_id=32239455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.440375, 4.2673035, 0)
+shape = SubResource("BoxShape3D_2nclb")
+debug_color = Color(5.198121e-06, 0.74960625, 0.8748556, 0.41960785)
+
+[node name="end2" type="CollisionShape3D" parent="ending_trigger" unique_id=1310894607]
+transform = Transform3D(0.73321974, 0, -0.6799918, 0, 1, 0, 0.6799918, 0, 0.73321974, 51.18438, 4.267296, 15.306061)
+shape = SubResource("BoxShape3D_knbis")
+debug_color = Color(7.70092e-06, 0.7359137, 0.85903156, 0.41960785)
+
+[node name="end3" type="CollisionShape3D" parent="ending_trigger" unique_id=1958011876]
+transform = Transform3D(-0.021867216, 0, -0.99976087, 0, 1, 0, 0.99976087, 0, -0.021867216, 67.44456, 4.267296, 38.83101)
+shape = SubResource("BoxShape3D_lha4t")
+debug_color = Color(7.70092e-06, 0.7359137, 0.85903156, 0.41960785)
+
+[node name="end4" type="CollisionShape3D" parent="ending_trigger" unique_id=1944623783]
+transform = Transform3D(0.97408664, 0, 0.22617538, 0, 1, 0, -0.22617538, 0, 0.97408664, 82.15504, 4.267296, 42.683273)
+shape = SubResource("BoxShape3D_tmk2t")
+debug_color = Color(7.70092e-06, 0.7359137, 0.85903156, 0.41960785)
+
+[node name="end5" type="CollisionShape3D" parent="ending_trigger" unique_id=1408373529]
+transform = Transform3D(0.8429316, 0, 0.53802073, 0, 1, 0, -0.53802073, 0, 0.8429316, 131.9113, 4.267296, 16.883545)
+shape = SubResource("BoxShape3D_y3ocg")
+debug_color = Color(7.70092e-06, 0.7359137, 0.85903156, 0.41960785)
+
+[node name="end6" type="CollisionShape3D" parent="ending_trigger" unique_id=440402659]
+transform = Transform3D(0.25757134, 0, 0.9662593, 0, 1, 0, -0.9662593, 0, 0.25757134, 173.81548, 4.267296, -24.978241)
+shape = SubResource("BoxShape3D_p16w1")
+debug_color = Color(7.70092e-06, 0.7359137, 0.85903156, 0.41960785)
+
+[node name="end7" type="CollisionShape3D" parent="ending_trigger" unique_id=2105320142]
+transform = Transform3D(0.6190939, 0, -0.7853169, 0, 1, 0, 0.7853169, 0, 0.6190939, -79.84419, 4.2673035, -30.767094)
+shape = SubResource("BoxShape3D_r21g3")
+debug_color = Color(5.198121e-06, 0.74960625, 0.8748556, 0.41960785)
+
+[node name="end8" type="CollisionShape3D" parent="ending_trigger" unique_id=656517091]
+transform = Transform3D(0.021134436, 0, -0.9997767, 0, 1, 0, 0.9997767, 0, 0.021134436, -104.13029, 4.2673035, -100.94106)
+shape = SubResource("BoxShape3D_5ee7i")
+debug_color = Color(5.198121e-06, 0.74960625, 0.8748556, 0.41960785)
+
+[node name="end9" type="CollisionShape3D" parent="ending_trigger" unique_id=1050905966]
+transform = Transform3D(-0.99999994, 0, -0.0005759746, 0, 1, 0, 0.0005759746, 0, -0.99999994, -76.63976, 4.2673035, -138.91443)
+shape = SubResource("BoxShape3D_rnows")
+debug_color = Color(5.198121e-06, 0.74960625, 0.8748556, 0.41960785)
+
+[node name="end10" type="CollisionShape3D" parent="ending_trigger" unique_id=535932445]
+transform = Transform3D(-0.8367453, 0, 0.5475926, 0, 1, 0, -0.5475926, 0, -0.8367453, 57.451645, -17.54994, -275.34125)
+shape = SubResource("BoxShape3D_0rjfc")
+debug_color = Color(7.70092e-06, 0.7359137, 0.85903156, 0.41960785)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="ending_trigger" unique_id=1496384050]
+layer = 5
+visible = false
+
+[node name="fade" type="Control" parent="ending_trigger/CanvasLayer" unique_id=1354013279]
+modulate = Color(1, 1, 1, 0)
+top_level = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="ending_trigger/CanvasLayer/fade" unique_id=897752059]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Triggers and Lamps" type="Node3D" parent="." unique_id=342426300]
+
+[node name="Trigger_Backyard_small_porch" type="Node3D" parent="Triggers and Lamps" unique_id=539790758]
+
+[node name="basic_light_trigger3" parent="Triggers and Lamps/Trigger_Backyard_small_porch" unique_id=501342934 node_paths=PackedStringArray("light") instance=ExtResource("103_hqc71")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -46.545982, 2.3109996, -43.015396)
+light = NodePath("../ouside_small_lamp")
+
+[node name="ouside_small_lamp" parent="Triggers and Lamps/Trigger_Backyard_small_porch" unique_id=1956683280 instance=ExtResource("105_knbis")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.099773, 4.5516753, -43.2372)
+
+[node name="Trigger_Backyard_big_porch" type="Node3D" parent="Triggers and Lamps" unique_id=1337454818]
+
+[node name="ouside_small_lamp" parent="Triggers and Lamps/Trigger_Backyard_big_porch" unique_id=1323582340 instance=ExtResource("105_knbis")]
+transform = Transform3D(0.701407, 0, -0.712761, 0, 1, 0, 0.712761, 0, 0.701407, 5.3991556, 5.11681, -66.030846)
+
+[node name="basic_light_trigger" parent="Triggers and Lamps/Trigger_Backyard_big_porch" unique_id=1954075655 node_paths=PackedStringArray("light") instance=ExtResource("103_hqc71")]
+transform = Transform3D(-0.6898597, 0, -0.72394305, 0, 1, 0, 0.72394305, 0, -0.6898597, 2.065426, 2.3648536, -64.170494)
+light = NodePath("../ouside_small_lamp")
+
+[node name="Trigger_Backyard_big_porch2" type="Node3D" parent="Triggers and Lamps" unique_id=607926981]
+
+[node name="basic_light_trigger" parent="Triggers and Lamps/Trigger_Backyard_big_porch2" unique_id=881399798 node_paths=PackedStringArray("light") instance=ExtResource("103_hqc71")]
+transform = Transform3D(0.005846781, 0, -0.9999829, 0, 1, 0, 0.9999829, 0, 0.005846781, -11.106053, 2.367745, -50.567688)
+light = NodePath("../ouside_small_lamp")
+
+[node name="ouside_small_lamp" parent="Triggers and Lamps/Trigger_Backyard_big_porch2" unique_id=1095787134 instance=ExtResource("105_knbis")]
+transform = Transform3D(0.8376329, 0, 0.54623353, 0, 1, 0, -0.54623353, 0, 0.8376329, -13.079872, 5.087422, -46.883434)
+
+[node name="Trigger_Front_Door" type="Node3D" parent="Triggers and Lamps" unique_id=1882199142]
+
+[node name="ouside_small_lamp" parent="Triggers and Lamps/Trigger_Front_Door" unique_id=851852960 instance=ExtResource("105_knbis")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -18.740536, 5.6760626, -13.4458065)
+
+[node name="basic_light_trigger" parent="Triggers and Lamps/Trigger_Front_Door" unique_id=1644757526 node_paths=PackedStringArray("light") instance=ExtResource("103_hqc71")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.582972, 2.4016519, -15.1816635)
+light = NodePath("../ouside_small_lamp")
+
+[node name="Trigger_pool_side" type="Node3D" parent="Triggers and Lamps" unique_id=1553361787]
+
+[node name="yard_light_automatic" parent="Triggers and Lamps/Trigger_pool_side" unique_id=926404693 instance=ExtResource("102_86na2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.411814, -0.0026325667, -71.66463)
+
+[node name="basic_light_trigger" parent="Triggers and Lamps/Trigger_pool_side" unique_id=1451983438 node_paths=PackedStringArray("light") instance=ExtResource("103_hqc71")]
+transform = Transform3D(-0.6912105, 0, -0.7226535, 0, 1, 0, 0.7226535, 0, -0.6912105, -4.8795447, 2.4665158, -57.21724)
+light = NodePath("../yard_light_automatic")
+
+[node name="Trigger_pool_side2" type="Node3D" parent="Triggers and Lamps" unique_id=274260407]
+
+[node name="basic_light_trigger2" parent="Triggers and Lamps/Trigger_pool_side2" unique_id=179677156 node_paths=PackedStringArray("light") instance=ExtResource("103_hqc71")]
+transform = Transform3D(-0.6912105, 0, -0.7226535, 0, 1, 0, 0.7226535, 0, -0.6912105, -4.7291365, 2.4665158, -57.372654)
+light = NodePath("../yard_light_automatic2")
+
+[node name="yard_light_automatic2" parent="Triggers and Lamps/Trigger_pool_side2" unique_id=1245183502 instance=ExtResource("102_86na2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.611652, -0.0026325667, -71.66463)
+
+[node name="Trigger_pool_side3" type="Node3D" parent="Triggers and Lamps" unique_id=343538177]
+
+[node name="basic_light_trigger3" parent="Triggers and Lamps/Trigger_pool_side3" unique_id=198064720 node_paths=PackedStringArray("light") instance=ExtResource("103_hqc71")]
+transform = Transform3D(-0.6912105, 0, -0.7226535, 0, 1, 0, 0.7226535, 0, -0.6912105, -4.7291365, 2.6599782, -57.372654)
+light = NodePath("../yard_light_automatic3")
+
+[node name="yard_light_automatic3" parent="Triggers and Lamps/Trigger_pool_side3" unique_id=1041742158 instance=ExtResource("102_86na2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.298367, -0.0026325667, -71.66463)
+
+[node name="Trigger_pool_side4" type="Node3D" parent="Triggers and Lamps" unique_id=1301488624]
+
+[node name="basic_light_trigger4" parent="Triggers and Lamps/Trigger_pool_side4" unique_id=1660782975 node_paths=PackedStringArray("light") instance=ExtResource("103_hqc71")]
+transform = Transform3D(-0.6912105, 0, -0.7226535, 0, 1, 0, 0.7226535, 0, -0.6912105, -4.877106, 2.6599782, -57.213406)
+light = NodePath("../yard_light_automatic4")
+
+[node name="yard_light_automatic4" parent="Triggers and Lamps/Trigger_pool_side4" unique_id=1792812270 instance=ExtResource("102_86na2")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -52.31646, -0.0026311362, -58.448284)
+
+[node name="Automatic Triggers and Lamps" type="Node3D" parent="." unique_id=1864889823]
+
+[node name="ouside_small_lamp_automatic01" parent="Automatic Triggers and Lamps" unique_id=902485383 instance=ExtResource("105_knbis")]
+transform = Transform3D(0.033120252, 0, 0.9994514, 0, 1, 0, -0.9994514, 0, 0.033120252, -50.83816, 4.293849, -36.96263)
+
+[node name="automatic_lamp_trigger" type="Area3D" parent="Automatic Triggers and Lamps" unique_id=602587968 node_paths=PackedStringArray("light")]
+script = ExtResource("103_s2nry")
+light = NodePath("../ouside_small_lamp_automatic01")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Automatic Triggers and Lamps/automatic_lamp_trigger" unique_id=1658531561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.684566, 1.1979392, -36.655663)
+shape = SubResource("BoxShape3D_86na2")
+
+[node name="ouside_small_lamp_automatic02" parent="Automatic Triggers and Lamps" unique_id=2099848836 instance=ExtResource("105_knbis")]
+transform = Transform3D(0.033120252, 0, 0.9994514, 0, 1, 0, -0.9994514, 0, 0.033120252, -50.83816, 4.293849, -23.865164)
+
+[node name="automatic_lamp_trigger2" type="Area3D" parent="Automatic Triggers and Lamps" unique_id=489929139 node_paths=PackedStringArray("light")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 13.097467)
+script = ExtResource("103_s2nry")
+light = NodePath("../ouside_small_lamp_automatic02")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Automatic Triggers and Lamps/automatic_lamp_trigger2" unique_id=1264621359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54.684566, 1.1979392, -36.04852)
+shape = SubResource("BoxShape3D_hqc71")
+
+[node name="Automatic Triggers and Lamps Fornt Side" type="Node3D" parent="." unique_id=91855110]
+
+[node name="yard_light_automatic" parent="Automatic Triggers and Lamps Fornt Side" unique_id=2032166069 instance=ExtResource("102_86na2")]
+transform = Transform3D(0.5733906, 0, 0.8192822, 0, 1, 0, -0.8192822, 0, 0.5733906, -28.954489, -0.024669379, -6.7890763)
+
+[node name="yard_light_automatic2" parent="Automatic Triggers and Lamps Fornt Side" unique_id=1184809679 instance=ExtResource("102_86na2")]
+transform = Transform3D(-0.57573324, 0, 0.8176377, 0, 1, 0, -0.8176377, 0, -0.57573324, -29.514631, -0.024669379, 7.10247)
+
+[node name="yard_light_automatic3" parent="Automatic Triggers and Lamps Fornt Side" unique_id=1033772137 instance=ExtResource("102_86na2")]
+transform = Transform3D(-0.30562896, 0, -0.9521507, 0, 1, 0, 0.9521507, 0, -0.30562896, -6.9595413, -0.024669379, 4.227069)
+
+[node name="yard_light_automatic4" parent="Automatic Triggers and Lamps Fornt Side" unique_id=213997725 instance=ExtResource("102_86na2")]
+transform = Transform3D(-0.94385874, 0, -0.33034948, 0, 1, 0, 0.33034948, 0, -0.94385874, 3.7578583, -0.024669379, -6.0048757)
+
+[node name="yard_light_automatic5" parent="Automatic Triggers and Lamps Fornt Side" unique_id=1322162231 instance=ExtResource("102_86na2")]
+transform = Transform3D(-0.72281057, 0, -0.6910462, 0, 1, 0, 0.6910462, 0, -0.72281057, 19.18046, -0.024669379, -16.274158)
+
+[node name="auto_trigger_front01" type="Area3D" parent="Automatic Triggers and Lamps Fornt Side" unique_id=15471180 node_paths=PackedStringArray("light")]
+transform = Transform3D(0.5733906, 0, 0.8192822, 0, 1, 0, -0.8192822, 0, 0.5733906, -28.954489, -0.024669379, -6.7890763)
+script = ExtResource("103_s2nry")
+light = NodePath("../yard_light_automatic")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Automatic Triggers and Lamps Fornt Side/auto_trigger_front01" unique_id=1954466247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02771473, 9.536743e-07, 4.446226)
+shape = SubResource("SphereShape3D_hqc71")
+
+[node name="auto_trigger_front02" type="Area3D" parent="Automatic Triggers and Lamps Fornt Side" unique_id=510700023 node_paths=PackedStringArray("light")]
+transform = Transform3D(0.5733908, 0, 0.8192821, 0, 1, 0, -0.8192821, 0, 0.5733908, -28.954489, -0.024669379, -6.789076)
+script = ExtResource("103_s2nry")
+light = NodePath("../yard_light_automatic5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Automatic Triggers and Lamps Fornt Side/auto_trigger_front02" unique_id=306448398]
+transform = Transform3D(0.9873066, 0, -0.15882975, 0, 1, 0, 0.15882975, 0, 0.9873066, 36.117, 9.536743e-07, 29.056644)
+shape = SubResource("SphereShape3D_tmk2t")
+
+[node name="auto_trigger_front03" type="Area3D" parent="Automatic Triggers and Lamps Fornt Side" unique_id=289279782 node_paths=PackedStringArray("light")]
+transform = Transform3D(0.5733907, 0, 0.8192822, 0, 1, 0, -0.8192822, 0, 0.5733907, -28.95449, -0.024669379, -6.789077)
+script = ExtResource("103_s2nry")
+light = NodePath("../yard_light_automatic3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Automatic Triggers and Lamps Fornt Side/auto_trigger_front03" unique_id=706755249]
+transform = Transform3D(0.94524544, 0, 0.32636017, 0, 1, 0, -0.32636017, 0, 0.94524544, 2.3247528, 9.536743e-07, 20.694311)
+shape = SubResource("SphereShape3D_knbis")
+
+[node name="auto_trigger_front04" type="Area3D" parent="Automatic Triggers and Lamps Fornt Side" unique_id=705089722 node_paths=PackedStringArray("light")]
+transform = Transform3D(0.5733908, 0, 0.8192821, 0, 1, 0, -0.8192821, 0, 0.5733908, -28.95449, -0.024669379, -6.7890763)
+script = ExtResource("103_s2nry")
+light = NodePath("../yard_light_automatic4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Automatic Triggers and Lamps Fornt Side/auto_trigger_front04" unique_id=2137873736]
+transform = Transform3D(0.8192426, 0, -0.57344764, 0, 1, 0, 0.57344764, 0, 0.8192426, 20.39587, 9.536743e-07, 23.983513)
+shape = SubResource("SphereShape3D_lha4t")
+
+[node name="auto_trigger_front05" type="Area3D" parent="Automatic Triggers and Lamps Fornt Side" unique_id=748161928 node_paths=PackedStringArray("light")]
+transform = Transform3D(0.57339066, 0, 0.8192822, 0, 1, 0, -0.8192822, 0, 0.57339066, -28.95449, -0.024669379, -6.7890763)
+script = ExtResource("103_s2nry")
+light = NodePath("../yard_light_automatic2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Automatic Triggers and Lamps Fornt Side/auto_trigger_front05" unique_id=1926781106]
+transform = Transform3D(0.9402524, 0, -0.34047803, 0, 1, 0, 0.34047803, 0, 0.9402524, -7.8532467, 9.536743e-07, 9.1475525)
+shape = SubResource("SphereShape3D_s2nry")
+
+[node name="garage_light_outside" parent="Automatic Triggers and Lamps Fornt Side" unique_id=257805581 instance=ExtResource("104_knbis")]
+transform = Transform3D(0.00086635316, 0.46695384, 1.9447247, -7.9671794e-05, 1.9447249, -0.46695384, -1.9999998, 0.0001247914, 0.0008610123, 9.257148, 5.4907823, -35.444126)
+
+[node name="Area3D" type="Area3D" parent="Automatic Triggers and Lamps Fornt Side" unique_id=2093885216 node_paths=PackedStringArray("light")]
+script = ExtResource("103_s2nry")
+light = NodePath("../garage_light_outside")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Automatic Triggers and Lamps Fornt Side/Area3D" unique_id=482547143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.162848, 1.0908203, -35.00999)
+shape = SubResource("BoxShape3D_s2nry")
+
+[node name="Volumetric Fog Minus" type="Node3D" parent="." unique_id=1391986717]
+
+[node name="FogVolume" type="FogVolume" parent="Volumetric Fog Minus" unique_id=2121216243]
+transform = Transform3D(0.9247123, 0, 0.38066697, 0, 1, 0, -0.38066697, 0, 0.9247123, 42.540554, -15.208707, -167.86627)
+size = Vector3(22.102926, 27.840622, 15.545211)
+material = SubResource("FogMaterial_s2nry")
+
+[node name="note" parent="." unique_id=875140119 instance=ExtResource("115_758ye")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 6.21432, 1.7866193, -174.50684)
+item_data = ExtResource("116_lqkum")
+
+[node name="Volumetric Fog Minus Inside House" type="Node3D" parent="." unique_id=1643389768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.269262, 2.079122, -36.842148)
+
+[node name="FogVolume" type="FogVolume" parent="Volumetric Fog Minus Inside House" unique_id=1526185110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.37760353, 3.9257507, 8.292786)
+size = Vector3(9.703974, 10.053284, 26.573854)
+material = SubResource("FogMaterial_lqkum")
+
+[node name="FogVolume2" type="FogVolume" parent="Volumetric Fog Minus Inside House" unique_id=1073384195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.560331, 1.3721466, 4.566738)
+size = Vector3(8.802654, 4.9460754, 29.30447)
+material = SubResource("FogMaterial_lqkum")
+
+[connection signal="body_entered" from="ending_trigger" to="ending_trigger" method="enter_trigger"]
+[connection signal="body_entered" from="Automatic Triggers and Lamps/automatic_lamp_trigger" to="Automatic Triggers and Lamps/automatic_lamp_trigger" method="turn_light_automatic"]
+[connection signal="body_exited" from="Automatic Triggers and Lamps/automatic_lamp_trigger" to="Automatic Triggers and Lamps/automatic_lamp_trigger" method="turn_off_light_automatic"]
+[connection signal="body_entered" from="Automatic Triggers and Lamps/automatic_lamp_trigger2" to="Automatic Triggers and Lamps/automatic_lamp_trigger2" method="turn_light_automatic"]
+[connection signal="body_exited" from="Automatic Triggers and Lamps/automatic_lamp_trigger2" to="Automatic Triggers and Lamps/automatic_lamp_trigger2" method="turn_off_light_automatic"]
+[connection signal="body_entered" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front01" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front01" method="turn_light_automatic"]
+[connection signal="body_exited" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front01" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front01" method="turn_off_light_automatic"]
+[connection signal="body_entered" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front02" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front02" method="turn_light_automatic"]
+[connection signal="body_exited" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front02" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front02" method="turn_off_light_automatic"]
+[connection signal="body_entered" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front03" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front03" method="turn_light_automatic"]
+[connection signal="body_exited" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front03" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front03" method="turn_off_light_automatic"]
+[connection signal="body_entered" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front04" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front04" method="turn_light_automatic"]
+[connection signal="body_exited" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front04" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front04" method="turn_off_light_automatic"]
+[connection signal="body_entered" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front05" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front05" method="turn_light_automatic"]
+[connection signal="body_exited" from="Automatic Triggers and Lamps Fornt Side/auto_trigger_front05" to="Automatic Triggers and Lamps Fornt Side/auto_trigger_front05" method="turn_off_light_automatic"]
+[connection signal="body_entered" from="Automatic Triggers and Lamps Fornt Side/Area3D" to="Automatic Triggers and Lamps Fornt Side/Area3D" method="turn_light_automatic"]
+[connection signal="body_exited" from="Automatic Triggers and Lamps Fornt Side/Area3D" to="Automatic Triggers and Lamps Fornt Side/Area3D" method="turn_off_light_automatic"]

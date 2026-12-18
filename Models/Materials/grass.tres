@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c0lflc0mmfp6"]
+
+[ext_resource type="Texture2D" uid="uid://c44qghj7hikpm" path="res://Models/Textures/Terrain/Grass/Grass005_2K-JPG_Color.jpg" id="1_guymp"]
+[ext_resource type="Texture2D" uid="uid://deu6d2pv0w0w5" path="res://Models/Textures/Terrain/Grass/Grass005_2K-JPG_AmbientOcclusion.jpg" id="2_mr6kx"]
+[ext_resource type="Texture2D" uid="uid://c1emy72sxboey" path="res://Models/Textures/Terrain/Grass/Grass005_2K-JPG_NormalGL.jpg" id="3_cbq2j"]
+[ext_resource type="Texture2D" uid="uid://honfr71yptxa" path="res://Models/Textures/Terrain/Grass/Grass005_2K-JPG_Roughness.jpg" id="4_38awu"]
+
+[resource]
+albedo_texture = ExtResource("1_guymp")
+roughness_texture = ExtResource("4_38awu")
+normal_enabled = true
+normal_texture = ExtResource("3_cbq2j")
+ao_enabled = true
+ao_texture = ExtResource("2_mr6kx")
+uv1_scale = Vector3(5, 5, 5)

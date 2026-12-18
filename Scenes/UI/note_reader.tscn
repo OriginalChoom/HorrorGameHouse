@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://c3ob22m54k142"]
+
+[ext_resource type="Script" uid="uid://mxxmgmau2tpg" path="res://Scripts/Utility/note_reader.gd" id="1_lhk7p"]
+[ext_resource type="Shader" uid="uid://0pu4xyw0qkhk" path="res://Shaders/blur.gdshader" id="2_actr5"]
+[ext_resource type="PackedScene" uid="uid://tltpt34ygj07" path="res://Scenes/UI/note_view.tscn" id="3_actr5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fkwig"]
+shader = ExtResource("2_actr5")
+shader_parameter/blur_amount = 2.5
+
+[node name="NoteReader" type="CanvasLayer" unique_id=545643840]
+layer = 20
+script = ExtResource("1_lhk7p")
+
+[node name="dim" type="ColorRect" parent="." unique_id=977192426]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.27450982)
+
+[node name="blur" type="ColorRect" parent="." unique_id=776345869]
+material = SubResource("ShaderMaterial_fkwig")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1066262640]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 200
+theme_override_constants/margin_top = 80
+theme_override_constants/margin_right = 200
+theme_override_constants/margin_bottom = 80
+
+[node name="note_view" parent="MarginContainer" unique_id=36757007 instance=ExtResource("3_actr5")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="hint" type="Label" parent="." unique_id=634311257]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -117.5
+offset_top = -68.0
+offset_right = 117.5
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 25
+text = "[R] / [Esc] - Close"
+horizontal_alignment = 1
+vertical_alignment = 1

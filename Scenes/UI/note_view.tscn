@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://tltpt34ygj07"]
+
+[ext_resource type="Script" uid="uid://b72ht35odfivg" path="res://Scripts/Utility/note_view.gd" id="1_cu6wc"]
+[ext_resource type="Shader" uid="uid://c4gmv2n0qdqmn" path="res://Shaders/black_feathered_background.gdshader" id="2_cu6wc"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nujcy"]
+shader = ExtResource("2_cu6wc")
+shader_parameter/feather = 0.2
+shader_parameter/opacity = 0.800000038
+
+[node name="note_view" type="Control" unique_id=36757007]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cu6wc")
+
+[node name="backdrop" type="ColorRect" parent="." unique_id=1601392249]
+material = SubResource("ShaderMaterial_nujcy")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="image" type="TextureRect" parent="." unique_id=61315165]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.06
+anchor_top = 0.11
+anchor_right = 0.94
+anchor_bottom = 0.85
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="text_label" type="RichTextLabel" parent="." unique_id=1613517383]
+unique_name_in_owner = true
+clip_contents = false
+custom_minimum_size = Vector2(220, 500)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.12
+anchor_top = 0.1
+anchor_right = 0.88
+anchor_bottom = 0.9
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+bbcode_enabled = true

@@ -34,6 +34,9 @@ func resume_game():
 func quit_game():
 	get_tree().quit()
 	
+func return_to_main_menu():
+	get_tree().change_scene_to_file("res://Scenes/Levels/main_menu.tscn")
+	
 #safe ui
 #func kojeg raycast hvata na keypadu
 func safe_enter_password(): 
@@ -73,7 +76,7 @@ func confirm_safe_password():
 		safe_pass.grab_focus()
 	
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("escape") and !safe_ui.visible:
+	if (Input.is_action_just_pressed("escape") or Input.is_action_just_pressed("inventory")) and !safe_ui.visible and GlobalInteractions.can_pause == true:
 		pause_menu.visible = !pause_menu.visible
 		get_tree().paused = pause_menu.visible
 		if get_tree().paused:
@@ -81,7 +84,7 @@ func _process(delta: float) -> void:
 		if !get_tree().paused:
 			Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	
-	elif safe_ui.visible and Input.is_action_just_pressed("escape"):
+	elif safe_ui.visible and (Input.is_action_just_pressed("escape") or (Input.is_action_just_pressed("inventory"))):
 		safe_ui.visible = false
 		get_tree().paused = false
 		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)

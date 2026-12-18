@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://l2h8bityvvhx"]
+
+[ext_resource type="Texture2D" uid="uid://o8sisf2lojny" path="res://Models/Materials/Basement/Texture/Basement Concrete 03/concrete_wall_008_diff_2k.jpg" id="1_vn1uq"]
+[ext_resource type="Texture2D" uid="uid://d2d51psr5lnmt" path="res://Models/Materials/Basement/Texture/Basement Concrete 03/concrete_wall_008_arm_2k.jpg" id="2_w473o"]
+[ext_resource type="Texture2D" uid="uid://rhufeilghdbt" path="res://Models/Materials/Basement/Texture/Basement Concrete 03/concrete_wall_008_nor_gl_2k.jpg" id="3_qh6ww"]
+
+[resource]
+albedo_texture = ExtResource("1_vn1uq")
+metallic = 1.0
+metallic_texture = ExtResource("2_w473o")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_w473o")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_qh6ww")
+ao_enabled = true
+ao_texture = ExtResource("2_w473o")

@@ -1,7 +1,7 @@
 extends Node3D
 
-@onready var flashlight_light = $flashlight_mesh/flashlight_light
 @onready var flashlight_mesh = $flashlight_mesh
+@onready var flashlight_light: SpotLight3D = $flashlight_mesh/flashlight_light
 
 var picked_up = false
 

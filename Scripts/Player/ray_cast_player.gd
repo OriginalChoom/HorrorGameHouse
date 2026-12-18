@@ -13,11 +13,11 @@ func _process(_delta):
 	if is_colliding():
 		hit = get_collider()
 		
-		#flashlight pickup
-		if hit != null and hit.has_method("pickup_flashlight"):
+		#All pickups with inspect
+		if hit != null and hit.has_method("inspect_item"):
 			interactable = true
 			if Input.is_action_just_pressed("interact"):
-				hit.pickup_flashlight()
+				hit.inspect_item()
 				
 		#front gate methods
 		elif hit != null and hit.has_method("toggle_door_trigger"):
@@ -36,17 +36,8 @@ func _process(_delta):
 			if Input.is_action_just_pressed("interact"):
 				hit.garden_door_detect()
 				
-		elif hit != null and hit.has_method("garden_door_key"):
-			interactable = true
-			if Input.is_action_just_pressed("interact"):
-				hit.garden_door_key()
 				
 		#shack door metods
-		elif hit != null and hit.has_method("shack_door_key_pickup"):
-			interactable = true
-			if Input.is_action_just_pressed("interact"):
-				hit.shack_door_key_pickup()
-				
 		elif hit != null and hit.has_method("open_shack_door_trigger") and GlobalInteractions.shack_hindge_unlocked:
 			interactable = true
 			if Input.is_action_just_pressed("interact"):
@@ -78,11 +69,6 @@ func _process(_delta):
 			if Input.is_action_just_pressed("interact"):
 				hit.safe_door_open_trigger()
 				
-		#crowbar pickup
-		elif hit != null and hit.has_method("crowbar_pickup"):
-			interactable = true
-			if Input.is_action_just_pressed("interact"):
-				hit.crowbar_pickup()
 				
 		#falling bricks
 		elif hit != null and hit.has_method("activate_falling_brick") and GlobalInteractions.has_crowbar:
@@ -90,18 +76,13 @@ func _process(_delta):
 			if Input.is_action_just_pressed("interact"):
 				hit.activate_falling_brick()
 				
-		#carper -> trenutno ga nema
+		#carpet -> trenutno ga nema
 		elif hit != null and hit.has_method("carpet_interact") and GlobalInteractions.is_carpet_moved == false:
 			interactable = true
 			if Input.is_action_just_pressed("interact"):
 				hit.carpet_interact()
 				
 		#mansion methods
-		elif hit != null and hit.has_method("pick_up_mansion_key"):
-			interactable = true
-			if Input.is_action_just_pressed("interact"):
-				hit.pick_up_mansion_key()
-				
 		elif hit != null and hit.has_method("unlock_mansion_door_trigger") and GlobalInteractions.mansion_key_picked_up and !GlobalInteractions.mansion_door_unlocked:
 			interactable = true
 			if Input.is_action_just_pressed("interact"):
@@ -142,12 +123,6 @@ func _process(_delta):
 			if Input.is_action_just_pressed("interact"):
 				hit.door_window_knob_2_triggger()
 				
-		#bolt cutters pickup
-		elif hit != null and hit.has_method("bolt_cutters_pick_up"):
-			interactable = true
-			if Input.is_action_just_pressed("interact"):
-				hit.bolt_cutters_pick_up()
-				
 		#celler door methods
 		elif hit != null and hit.has_method("celler_door_trigger") and !GlobalInteractions.celler_door_opened and GlobalInteractions.celler_door_chain_broken:
 			interactable = true
@@ -158,6 +133,11 @@ func _process(_delta):
 			interactable = true
 			if Input.is_action_just_pressed("interact"):
 				hit.unlock_celler_door_chain()
+				
+		elif hit != null and hit.has_method("turn_light_trigger"):
+			interactable = true
+			if Input.is_action_just_pressed("interact"):
+				hit.turn_light_trigger()
 				
 	crosshair.visible = !interactable
 	crosshair_hand.visible = interactable

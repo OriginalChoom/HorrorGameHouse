@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://chdu1h4cq6xsc"]
+
+[ext_resource type="PackedScene" uid="uid://dnnodh5qmp38f" path="res://Models/Meshes/Outside/Outside_playable_area/city.blend" id="1_7kq5s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3e5ps"]
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2cf6m"]
+albedo_color = Color(0.87038714, 1.4439225e-06, 1.2513996e-06, 1)
+
+[node name="City" type="Node3D" unique_id=526730868]
+
+[node name="city" parent="." unique_id=1337813007 instance=ExtResource("1_7kq5s")]
+
+[node name="red_cube" parent="city/buildings_raw" parent_id_path=PackedInt32Array(1337813007, 1325577722) index="0" unique_id=1213411721]
+surface_material_override/0 = SubResource("StandardMaterial3D_3e5ps")
+
+[node name="red_cube1001" parent="city" index="2" unique_id=622563771]
+surface_material_override/0 = SubResource("StandardMaterial3D_2cf6m")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="city" unique_id=1604309776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -198.71793, 78.31381, 191.89185)
+light_color = Color(0.87140584, 0.7710249, 0.6989975, 1)
+light_energy = 500.0
+omni_range = 288.14
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="city" unique_id=1871827683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -266.09647, 78.31381, -266.46283)
+light_color = Color(0.87140584, 0.7710249, 0.6989975, 1)
+light_energy = 500.0
+omni_range = 288.14
+
+[editable path="city"]

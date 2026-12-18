@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cbvde0y0ixmhi"]
+
+[ext_resource type="Texture2D" uid="uid://dllcfldvoanlw" path="res://Items/Item Icons/shack_door_key.png" id="1_7211x"]
+[ext_resource type="Script" uid="uid://cwy4g2crx2mns" path="res://Scripts/Utility/Inventory/item_data.gd" id="1_hexap"]
+[ext_resource type="PackedScene" uid="uid://8nglnpqn46nd" path="res://Models/Meshes/Keys/shack_door_lock_key.blend" id="1_kmb1j"]
+
+[resource]
+script = ExtResource("1_hexap")
+id = "shack_door_key"
+item_name = "Small Key"
+description = "Key for a small lock"
+icon = ExtResource("1_7211x")
+inspect_scene = ExtResource("1_kmb1j")
+metadata/_custom_type_script = "uid://cwy4g2crx2mns"

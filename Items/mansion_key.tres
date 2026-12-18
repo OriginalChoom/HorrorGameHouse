@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c1c7oap6et2ss"]
+
+[ext_resource type="Texture2D" uid="uid://c0oq585hy8mmn" path="res://Items/Item Icons/mansion_key_icon.png" id="1_ccrig"]
+[ext_resource type="Script" uid="uid://cwy4g2crx2mns" path="res://Scripts/Utility/Inventory/item_data.gd" id="1_j8iew"]
+[ext_resource type="PackedScene" uid="uid://df56bfw27besx" path="res://Models/Meshes/Mansion/mansion_key.blend" id="1_kon12"]
+
+[resource]
+script = ExtResource("1_j8iew")
+id = "mansion_key"
+item_name = "Expensive Key"
+description = "Looks like it opens something expensive"
+icon = ExtResource("1_ccrig")
+inspect_scene = ExtResource("1_kon12")
+metadata/_custom_type_script = "uid://cwy4g2crx2mns"

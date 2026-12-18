@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ttihcotq6f6g"]
+
+[ext_resource type="Texture2D" uid="uid://bcgpna80n863k" path="res://Models/Meshes/Outside/Foliage/Grass/Grass Texture/grass_diffuse.png" id="1_cj003"]
+[ext_resource type="Shader" uid="uid://bgfk5v0m2r2ly" path="res://Shaders/grass_sway.gdshader" id="3_6geod"]
+[ext_resource type="PackedScene" uid="uid://dgjysi6ilblm7" path="res://Models/Meshes/Outside/Foliage/Grass/grass01.glb" id="5_1a4pl"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_6geod"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_u1khg"]
+noise = SubResource("FastNoiseLite_6geod")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u1khg"]
+render_priority = 0
+shader = ExtResource("3_6geod")
+shader_parameter/albedo_tex = ExtResource("1_cj003")
+shader_parameter/wind_noise = SubResource("NoiseTexture2D_u1khg")
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/alpha_scissor = 0.25
+shader_parameter/backlight_amount = 0.35
+shader_parameter/ao_strength = 0.050000002375
+shader_parameter/wind_direction = Vector2(1, 0.3)
+shader_parameter/wind_speed = 1.5
+shader_parameter/wind_strength = 0.15
+shader_parameter/wind_scale = 0.4
+shader_parameter/bend_power = 1.5
+shader_parameter/noise_scale = 0.08
+shader_parameter/noise_speed = 0.06
+shader_parameter/light_variation = 0.3
+shader_parameter/normal_tilt = 0.25
+
+[node name="grass_root" type="Node3D" unique_id=684117545]
+
+[node name="grass012" parent="." unique_id=1684031124 instance=ExtResource("5_1a4pl")]
+
+[node name="grass01" parent="grass012" index="0" unique_id=634040196]
+surface_material_override/0 = SubResource("ShaderMaterial_u1khg")
+
+[editable path="grass012"]

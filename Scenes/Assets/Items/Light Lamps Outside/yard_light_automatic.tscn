@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://x61cg4rh0h3s"]
+
+[ext_resource type="Script" uid="uid://ck320nkohdhfa" path="res://Scripts/Items/Light Triggers/yard_light_automatic.gd" id="1_1ugyo"]
+[ext_resource type="PackedScene" uid="uid://k5xtlukjvq1e" path="res://Models/Meshes/Items/Light Lamps Outside/yard_lamp.blend" id="1_iw6co"]
+[ext_resource type="Material" uid="uid://b60ptfffgyna4" path="res://Models/Materials/Metal/metal_handle_doors.tres" id="2_1gvoh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iw6co"]
+emission_enabled = true
+emission = Color(0.8732984, 0.8732984, 0.8732984, 1)
+emission_energy_multiplier = 5.0
+
+[node name="yard_light_automatic" type="Node3D" unique_id=926404693 node_paths=PackedStringArray("light", "bowl")]
+script = ExtResource("1_1ugyo")
+light = NodePath("yard_lamp/light")
+bowl = NodePath("yard_lamp/pole/light_head/light_emission")
+
+[node name="yard_lamp" parent="." unique_id=1713246885 instance=ExtResource("1_iw6co")]
+
+[node name="pole" parent="yard_lamp" index="0" unique_id=379528210]
+surface_material_override/0 = ExtResource("2_1gvoh")
+
+[node name="light_head" parent="yard_lamp/pole" index="0" unique_id=1728421852]
+surface_material_override/0 = ExtResource("2_1gvoh")
+
+[node name="light_emission" parent="yard_lamp/pole/light_head" index="0" unique_id=1262755407]
+surface_material_override/0 = SubResource("StandardMaterial3D_iw6co")
+
+[node name="light" type="SpotLight3D" parent="yard_lamp" unique_id=1264295803]
+transform = Transform3D(1, 0, 0, 0, -0.4076134, 0.91315454, 0, -0.91315454, -0.4076134, 0, 7.1959705, 1.443566)
+visible = false
+light_energy = 5.0
+light_volumetric_fog_energy = 0.5
+shadow_enabled = true
+spot_range = 20.538069
+spot_angle = 32.92
+spot_angle_attenuation = 1.2311449
+
+[editable path="yard_lamp"]

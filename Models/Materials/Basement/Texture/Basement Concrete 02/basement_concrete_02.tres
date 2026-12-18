@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cbqtpn1xkw2cu"]
+
+[ext_resource type="Texture2D" uid="uid://bmclo0cgcjjbf" path="res://Models/Materials/Basement/Texture/Basement Concrete 02/Concrete034_2K-JPG_Color.jpg" id="1_3fyu8"]
+[ext_resource type="Texture2D" uid="uid://crrmi2ysthn6m" path="res://Models/Materials/Basement/Texture/Basement Concrete 02/Concrete034_2K-JPG_NormalGL.jpg" id="2_767id"]
+[ext_resource type="Texture2D" uid="uid://s4g6dnkkn8jj" path="res://Models/Materials/Basement/Texture/Basement Concrete 02/Concrete034_2K-JPG_Roughness.jpg" id="3_go4o0"]
+
+[resource]
+albedo_texture = ExtResource("1_3fyu8")
+roughness_texture = ExtResource("3_go4o0")
+normal_enabled = true
+normal_texture = ExtResource("2_767id")

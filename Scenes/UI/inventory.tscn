@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dlfn3bdljeyf"]
+
+[ext_resource type="Script" uid="uid://k8v73ymh48pd" path="res://Scripts/Utility/Inventory/inventory_controller.gd" id="1_osrsm"]
+[ext_resource type="Shader" uid="uid://0pu4xyw0qkhk" path="res://Shaders/blur.gdshader" id="1_s6m5x"]
+[ext_resource type="PackedScene" uid="uid://mcbr3wcyyhhn" path="res://Scenes/UI/item_viewer.tscn" id="2_dt15g"]
+[ext_resource type="PackedScene" uid="uid://tltpt34ygj07" path="res://Scenes/UI/note_view.tscn" id="4_ic2qw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dt15g"]
+shader = ExtResource("1_s6m5x")
+shader_parameter/blur_amount = 2.5
+
+[node name="inventory" type="CanvasLayer" unique_id=801822998]
+script = ExtResource("1_osrsm")
+
+[node name="blur" type="ColorRect" parent="." unique_id=858833966]
+material = SubResource("ShaderMaterial_dt15g")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=424811798]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=131676182]
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1497439393]
+custom_minimum_size = Vector2(480, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1143644978]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "INVENTORY"
+
+[node name="title_line" type="ColorRect" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1480891781]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.0059439866, 0.0059439866, 0.0059439866, 1)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=826204788]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="grid" type="GridContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/ScrollContainer" unique_id=1754722024]
+layout_mode = 2
+columns = 4
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=2004640921]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="item_viewer" parent="MarginContainer/HBoxContainer/VBoxContainer2" unique_id=279096525 instance=ExtResource("2_dt15g")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+size_flags_vertical = 3
+target_size = 0.5
+
+[node name="note_view" parent="MarginContainer/HBoxContainer/VBoxContainer2" unique_id=36757007 instance=ExtResource("4_ic2qw")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="name_label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer2" unique_id=469359111]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc_label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer2" unique_id=841087946]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 20)
+layout_mode = 2
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="used_label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer2" unique_id=1688029355]
+unique_name_in_owner = true
+layout_mode = 2
+vertical_alignment = 1
+
+[node name="hint_label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer2" unique_id=1327617763]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1

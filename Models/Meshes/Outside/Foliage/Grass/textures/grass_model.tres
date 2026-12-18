@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cwuxs8noksau5"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_b11bh"]
+load_path = "res://.godot/imported/grass01_grass_diffuse.png-9f3db31fbea329f8151df507e67e27bb.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_eqy4j"]
+load_path = "res://.godot/imported/grass01_grass_normal.png-d879418a464bba8af14779af894617bf.s3tc.ctex"
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.1
+alpha_antialiasing_mode = 1
+alpha_antialiasing_edge = 0.3
+albedo_texture = SubResource("CompressedTexture2D_b11bh")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_eqy4j")
+ao_light_affect = 0.88
+backlight_enabled = true
+backlight = Color(0.7201242, 0.5454515, 0.45462155, 1)

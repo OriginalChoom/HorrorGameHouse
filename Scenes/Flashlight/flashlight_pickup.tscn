@@ -1,22 +1,21 @@
 [gd_scene format=3 uid="uid://qhm3ou8hungo"]
 
 [ext_resource type="Script" uid="uid://dh388bcoaigny" path="res://Scripts/Flashlight/flashlight_pickup.gd" id="1_l5b3j"]
-[ext_resource type="PackedScene" uid="uid://b3jrlkem3gupj" path="res://Models/Meshes/Flashlight/flashlight.glb" id="2_spqxp"]
-[ext_resource type="Material" uid="uid://brlbj36fkyt5n" path="res://Models/Materials/battery_plastic.tres" id="3_00dk3"]
+[ext_resource type="Resource" uid="uid://dxv22d8uuw1mm" path="res://Items/flashlight.tres" id="2_00dk3"]
+[ext_resource type="PackedScene" uid="uid://bimdhfbrcrdf7" path="res://Models/Meshes/Items/Flashlight/small_plastic_torch.glb" id="3_00dk3"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_cqxhk"]
-size = Vector3(0.40388477, 0.1027528, 0.101493716)
+size = Vector3(0.24100488, 0.05239488, 0.055646867)
 
 [node name="flashlight_pickup" type="StaticBody3D" unique_id=1186400810]
 script = ExtResource("1_l5b3j")
+item_data = ExtResource("2_00dk3")
 
-[node name="flashlight" parent="." unique_id=170379297 instance=ExtResource("2_spqxp")]
-
-[node name="flashlight" parent="flashlight" index="0" unique_id=790352835]
-material_override = ExtResource("3_00dk3")
+[node name="small_plastic_torch2" parent="." unique_id=1845477719 instance=ExtResource("3_00dk3")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
 
 [node name="flashlight_pickup_cols" type="CollisionShape3D" parent="." unique_id=1174359382]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07788038, -0.00046208221, -0.00028625317)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0035595596, -0.0002923319, 0.00021062605)
 shape = SubResource("BoxShape3D_cqxhk")
 
-[editable path="flashlight"]
+[editable path="small_plastic_torch2"]

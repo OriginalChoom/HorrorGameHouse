@@ -2,17 +2,18 @@
 
 [ext_resource type="Script" uid="uid://dghr0ge7c744e" path="res://Scripts/Garden Door/garden_door_key_function.gd" id="1_npon8"]
 [ext_resource type="PackedScene" uid="uid://cekv1p1wpmss0" path="res://Models/Meshes/Keys/garden_door_key.blend" id="2_2utrr"]
-[ext_resource type="Material" uid="uid://1nootifq4kj8" path="res://Models/Materials/rusted_metal_garden_key.tres" id="3_npon8"]
+[ext_resource type="Material" uid="uid://1nootifq4kj8" path="res://Models/Materials/Metal/rusted_metal_garden_key.tres" id="3_npon8"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_byjhd"]
 size = Vector3(0.3901061, 0.1144408, 0.03193661)
 
 [node name="garden_door_key" type="RigidBody3D" unique_id=1366417019]
 script = ExtResource("1_npon8")
+inspect_scene = ExtResource("2_2utrr")
 
 [node name="garden_door_key" parent="." unique_id=1346987780 instance=ExtResource("2_2utrr")]
 
-[node name="key" parent="garden_door_key" index="0" unique_id=696662549]
+[node name="key" parent="garden_door_key" index="0" unique_id=1381975801]
 material_override = ExtResource("3_npon8")
 
 [node name="key_collision" type="CollisionShape3D" parent="." unique_id=309251091]

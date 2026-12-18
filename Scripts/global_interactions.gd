@@ -29,3 +29,6 @@ var door_window_opened_2 = false
 var bolt_cutters_picked_up = false
 var celler_door_opened = false
 var celler_door_chain_broken = false
+
+#pause menu
+var can_pause = true

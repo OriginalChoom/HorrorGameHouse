@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bve3fntqn0vjf"]
+
+[ext_resource type="Texture2D" uid="uid://b6hrnelyv7r5i" path="res://Items/Item Icons/garden_door_key_icon.png" id="1_dan2f"]
+[ext_resource type="Script" uid="uid://cwy4g2crx2mns" path="res://Scripts/Utility/Inventory/item_data.gd" id="1_l14oy"]
+[ext_resource type="PackedScene" uid="uid://cekv1p1wpmss0" path="res://Models/Meshes/Keys/garden_door_key.blend" id="1_ptj7w"]
+
+[resource]
+script = ExtResource("1_l14oy")
+id = "garden_door_key"
+item_name = "Garden Door Key"
+description = "Opens garden door"
+icon = ExtResource("1_dan2f")
+inspect_scene = ExtResource("1_ptj7w")
+metadata/_custom_type_script = "uid://cwy4g2crx2mns"

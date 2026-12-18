@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://b7bah4px4k2r7"]
+
+[ext_resource type="PackedScene" uid="uid://brvnqg15wmjto" path="res://Models/Meshes/Outside/Foliage/Trees/Oak Tree/oak_tree.glb" id="1_wv5i3"]
+[ext_resource type="Shader" uid="uid://bxe1otxi5tqlq" path="res://Shaders/oak_sway.gdshader" id="2_yqhhy"]
+[ext_resource type="Texture2D" uid="uid://bjuo3s1ylqf7x" path="res://Models/Meshes/Outside/Foliage/Trees/Oak Tree/mossybark02.png" id="3_res2f"]
+[ext_resource type="Texture2D" uid="uid://bomjjmdb2lyc3" path="res://Models/Meshes/Outside/Foliage/Trees/Oak Tree/mossybark02_normal.png" id="4_avu8a"]
+[ext_resource type="Texture2D" uid="uid://dflhnlsvfahiy" path="res://Models/Meshes/Outside/Foliage/Trees/spruceLOD0_stump03.png" id="5_3vuvh"]
+[ext_resource type="Texture2D" uid="uid://cuyg5dfr7nict" path="res://Models/Meshes/Outside/Foliage/Trees/Oak Tree/oak leaf.png" id="5_f1d04"]
+[ext_resource type="Texture2D" uid="uid://b4usiswyyyo65" path="res://Models/Meshes/Outside/Foliage/Trees/Oak Tree/oak leaf_Normal.png" id="6_3vuvh"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_eh20k"]
+render_priority = 0
+shader = ExtResource("2_yqhhy")
+shader_parameter/albedo_tex = ExtResource("3_res2f")
+shader_parameter/normal_tex = ExtResource("4_avu8a")
+shader_parameter/normal_strength = 1.0
+shader_parameter/roughness = 0.9
+shader_parameter/alpha_cutoff = 0.5
+shader_parameter/is_bark = true
+shader_parameter/wind_dir = Vector2(1, 0.3)
+shader_parameter/wind_strength = 1.0000000475
+shader_parameter/wind_speed = 0.5
+shader_parameter/tree_height = 16.0
+shader_parameter/sway_amount = 1.0
+shader_parameter/sway_lag = 0.15
+shader_parameter/flutter_amp = 0.12
+shader_parameter/edge_amp = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eh20k"]
+albedo_texture = ExtResource("5_3vuvh")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e3u1x"]
+render_priority = 0
+shader = ExtResource("2_yqhhy")
+shader_parameter/albedo_tex = ExtResource("5_f1d04")
+shader_parameter/normal_tex = ExtResource("6_3vuvh")
+shader_parameter/normal_strength = 1.0
+shader_parameter/roughness = 0.0
+shader_parameter/alpha_cutoff = 0.10000000475
+shader_parameter/is_bark = false
+shader_parameter/wind_dir = Vector2(1, 0.3)
+shader_parameter/wind_strength = 1.0000000475
+shader_parameter/wind_speed = 0.5
+shader_parameter/tree_height = 16.0
+shader_parameter/sway_amount = 1.0
+shader_parameter/sway_lag = 0.15
+shader_parameter/flutter_amp = 0.1
+shader_parameter/edge_amp = 0.06
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_res2f"]
+height = 3.7703857
+radius = 0.38378906
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_avu8a"]
+height = 0.24895477
+radius = 0.19824219
+
+[node name="oak_tree" type="Node3D" unique_id=1935846227]
+
+[node name="oak_tree" parent="." unique_id=1025534735 instance=ExtResource("1_wv5i3")]
+
+[node name="mossybark02_0" parent="oak_tree" index="0" unique_id=492394712]
+surface_material_override/0 = SubResource("ShaderMaterial_eh20k")
+
+[node name="stump03_1" parent="oak_tree/mossybark02_0" index="0" unique_id=501407033]
+surface_material_override/0 = SubResource("StandardMaterial3D_eh20k")
+
+[node name="oak leaf_2" parent="oak_tree/mossybark02_0/stump03_1" index="0" unique_id=2137348921]
+surface_material_override/0 = SubResource("ShaderMaterial_e3u1x")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="oak_tree" unique_id=1645086725]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="oak_tree/StaticBody3D" unique_id=1500812289]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0490669, 1.9147339, -0.09852561)
+shape = SubResource("CylinderShape3D_res2f")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="oak_tree/StaticBody3D" unique_id=1235240543]
+transform = Transform3D(-3.8364334e-08, -0.8776737, 0.47925875, 1, -4.371139e-08, 0, 2.0949065e-08, 0.47925875, 0.8776737, 0.4233077, 1.1988964, -0.29216635)
+shape = SubResource("CylinderShape3D_avu8a")
+
+[editable path="oak_tree"]

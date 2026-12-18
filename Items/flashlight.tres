@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dxv22d8uuw1mm"]
+
+[ext_resource type="Script" uid="uid://cwy4g2crx2mns" path="res://Scripts/Utility/Inventory/item_data.gd" id="1_n7cbq"]
+[ext_resource type="Texture2D" uid="uid://drgtvuiqbtvsg" path="res://Items/Item Icons/flashlight_icon.png" id="1_ryb6k"]
+[ext_resource type="PackedScene" uid="uid://bimdhfbrcrdf7" path="res://Models/Meshes/Items/Flashlight/small_plastic_torch.glb" id="1_ul1hx"]
+
+[resource]
+script = ExtResource("1_n7cbq")
+id = "flashlight"
+item_name = "Flashlight"
+description = "Lights up stuff"
+icon = ExtResource("1_ryb6k")
+inspect_scene = ExtResource("1_ul1hx")
+metadata/_custom_type_script = "uid://cwy4g2crx2mns"

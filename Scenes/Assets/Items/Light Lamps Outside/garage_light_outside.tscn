@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://n7vub41gaxot"]
+
+[ext_resource type="PackedScene" uid="uid://o7a2x8y77alo" path="res://Models/Meshes/Items/Light Lamps Outside/garage_light_outside.blend" id="1_3r8un"]
+[ext_resource type="Script" uid="uid://ck320nkohdhfa" path="res://Scripts/Items/Light Triggers/yard_light_automatic.gd" id="1_t54b6"]
+[ext_resource type="Material" uid="uid://b60ptfffgyna4" path="res://Models/Materials/Metal/metal_handle_doors.tres" id="2_q5iou"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3r8un"]
+albedo_color = Color(0.7628318, 0.73502636, 0.6255, 1)
+emission = Color(0.83033526, 0.83033514, 0.83033514, 1)
+emission_energy_multiplier = 3.0
+
+[node name="garage_light_outside" type="Node3D" unique_id=257805581 node_paths=PackedStringArray("light", "bowl")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+script = ExtResource("1_t54b6")
+light = NodePath("SpotLight3D")
+bowl = NodePath("garage_light_outside/light_emission")
+
+[node name="garage_light_outside" parent="." unique_id=1884335428 instance=ExtResource("1_3r8un")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="holder" parent="garage_light_outside" index="0" unique_id=592048688]
+surface_material_override/0 = ExtResource("2_q5iou")
+
+[node name="light_bowl" parent="garage_light_outside" index="1" unique_id=1597857120]
+surface_material_override/0 = ExtResource("2_q5iou")
+
+[node name="light_emission" parent="garage_light_outside" index="2" unique_id=1121945579]
+surface_material_override/0 = SubResource("StandardMaterial3D_3r8un")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1679319310]
+transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 0, 0.19134614)
+light_energy = 5.0
+shadow_enabled = true
+spot_range = 14.822726
+spot_angle = 26.87343
+
+[editable path="garage_light_outside"]

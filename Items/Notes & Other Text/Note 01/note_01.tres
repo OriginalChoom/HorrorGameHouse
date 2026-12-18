@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dvr2837ersr44"]
+
+[ext_resource type="PackedScene" uid="uid://dowu84d7upvav" path="res://Models/Meshes/Items/Notes/note_default.blend" id="1_x1wrl"]
+[ext_resource type="Texture2D" uid="uid://bk07pdpfi3lte" path="res://Items/Notes & Other Text/Note 01/note_01_image.png" id="2_501aq"]
+[ext_resource type="Script" uid="uid://cwy4g2crx2mns" path="res://Scripts/Utility/Inventory/item_data.gd" id="3_35der"]
+
+[resource]
+script = ExtResource("3_35der")
+id = "note_01"
+item_name = "Note"
+description = "A hand written note"
+inspect_scene = ExtResource("1_x1wrl")
+note_text = "[i]Day 14.[/i]
+
+I don't think the noise is coming from the cellar anymore. It's coming from the walls.
+
+If you find this, don't go near the shack at night.
+"
+note_page = ExtResource("2_501aq")
+metadata/_custom_type_script = "uid://cwy4g2crx2mns"

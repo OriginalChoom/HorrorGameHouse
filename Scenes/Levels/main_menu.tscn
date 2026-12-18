@@ -1,0 +1,423 @@
+[gd_scene format=3 uid="uid://ba4ooo81rb1kl"]
+
+[ext_resource type="Material" uid="uid://c0lflc0mmfp6" path="res://Models/Materials/grass.tres" id="1_qqk0j"]
+[ext_resource type="Shader" uid="uid://oscdl13ony5u" path="res://Shaders/night_sky.gdshader" id="2_3vs42"]
+[ext_resource type="Texture2D" uid="uid://d0ipgoaon6ykx" path="res://Models/Textures/Sky/Moon/moon2k.jpg" id="3_6y6r6"]
+[ext_resource type="Script" uid="uid://boe883jl1jpay" path="res://Scripts/Utility/main_menu_ui.gd" id="15_ch2lh"]
+[ext_resource type="Script" uid="uid://unu8ovfren7n" path="res://addons/proton_scatter/src/scatter.gd" id="83_qhwck"]
+[ext_resource type="Script" uid="uid://bm1wsxts6wvub" path="res://addons/proton_scatter/src/stack/modifier_stack.gd" id="84_rgkuh"]
+[ext_resource type="Script" uid="uid://bhph16ykypwyh" path="res://addons/proton_scatter/src/modifiers/base_modifier.gd" id="85_gpt0h"]
+[ext_resource type="Script" uid="uid://bwbdqd2koob4u" path="res://addons/proton_scatter/src/modifiers/create_inside_random.gd" id="86_tnmws"]
+[ext_resource type="Script" uid="uid://ceuu8ot1c5vji" path="res://addons/proton_scatter/src/modifiers/randomize_transforms.gd" id="87_nplib"]
+[ext_resource type="Script" uid="uid://b0f1eoulyrexr" path="res://addons/proton_scatter/src/modifiers/relax.gd" id="88_6bqeh"]
+[ext_resource type="Script" uid="uid://uq5hd48s3t1c" path="res://addons/proton_scatter/src/modifiers/project_on_geometry.gd" id="89_o2ffu"]
+[ext_resource type="Script" uid="uid://b6lcnr2wlgqrb" path="res://addons/proton_scatter/src/scatter_item.gd" id="90_lfnw2"]
+[ext_resource type="Script" uid="uid://c7xxfbh6jeekr" path="res://addons/proton_scatter/src/scatter_shape.gd" id="91_8x681"]
+[ext_resource type="Script" uid="uid://bvuoca8tro7bt" path="res://addons/proton_scatter/src/shapes/box_shape.gd" id="92_t8lqf"]
+[ext_resource type="PackedScene" uid="uid://b7bah4px4k2r7" path="res://Scenes/Assets/Trees/Oak Tree/oak_tree.tscn" id="97_setvd"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_2n722"]
+size = Vector2(50, 70)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t475i"]
+shader = ExtResource("2_3vs42")
+shader_parameter/zenith_color = Color(0.07058824, 0.09411765, 0.1254902, 1)
+shader_parameter/horizon_color = Color(0.15294118, 0.15686275, 0.16470589, 1)
+shader_parameter/ground_color = Color(0.10980392, 0.09019608, 0.06666667, 1)
+shader_parameter/gradient_power = 0.4
+shader_parameter/star_scale = 90.48
+shader_parameter/star_amount = 0.0210000009975
+shader_parameter/star_size = 0.31400001328506
+shader_parameter/star_brightness = 2.0
+shader_parameter/moon_texture = ExtResource("3_6y6r6")
+shader_parameter/moon_color = Color(0.8185639, 0.8213616, 0.7870681, 1)
+shader_parameter/moon_radius = 0.2
+shader_parameter/moon_brightness = 6.0
+shader_parameter/moon_rotation = 0.0
+shader_parameter/halo_size = 0.185
+shader_parameter/halo_strength = 0.25
+
+[sub_resource type="Sky" id="Sky_to8t2"]
+sky_material = SubResource("ShaderMaterial_t475i")
+
+[sub_resource type="Environment" id="Environment_xg7my"]
+background_mode = 2
+sky = SubResource("Sky_to8t2")
+ambient_light_source = 1
+ambient_light_color = Color(0.80615675, 0.86671627, 0.8662399, 1)
+ambient_light_energy = 2.0
+tonemap_mode = 3
+ssao_enabled = true
+ssao_intensity = 4.0
+sdfgi_enabled = true
+glow_enabled = true
+fog_light_color = Color(0.20051634, 0.22125834, 0.25353256, 1)
+fog_light_energy = 0.1
+fog_sky_affect = 0.0
+volumetric_fog_enabled = true
+volumetric_fog_emission = Color(0.03529412, 0.0627451, 0.06666667, 1)
+volumetric_fog_sky_affect = 0.9
+adjustment_enabled = true
+adjustment_brightness = 0.8
+adjustment_contrast = 1.02
+adjustment_saturation = 1.2
+
+[sub_resource type="Resource" id="Resource_juchl"]
+script = ExtResource("86_tnmws")
+amount = 30
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_as8ev"]
+script = ExtResource("87_nplib")
+position = Vector3(0.15, 0.15, 0.15)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_ch2lh"]
+script = ExtResource("88_6bqeh")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_uwu3h"]
+script = ExtResource("89_o2ffu")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_ggkx6"]
+script = ExtResource("84_rgkuh")
+stack = Array[ExtResource("85_gpt0h")]([SubResource("Resource_juchl"), SubResource("Resource_as8ev"), SubResource("Resource_ch2lh"), SubResource("Resource_uwu3h")])
+
+[sub_resource type="Resource" id="Resource_wlsvp"]
+script = ExtResource("92_t8lqf")
+size = Vector3(47.689358, 1, 48.824425)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Resource" id="Resource_f3cs8"]
+script = ExtResource("92_t8lqf")
+size = Vector3(18.128065, 1, 8.708492)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Resource" id="Resource_rcukj"]
+script = ExtResource("86_tnmws")
+amount = 30
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_d1w2i"]
+script = ExtResource("87_nplib")
+position = Vector3(0.15, 0.15, 0.15)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_x0b5x"]
+script = ExtResource("88_6bqeh")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_6o04t"]
+script = ExtResource("89_o2ffu")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_ucnu3"]
+script = ExtResource("84_rgkuh")
+stack = Array[ExtResource("85_gpt0h")]([SubResource("Resource_rcukj"), SubResource("Resource_d1w2i"), SubResource("Resource_x0b5x"), SubResource("Resource_6o04t")])
+
+[sub_resource type="Resource" id="Resource_5qviw"]
+script = ExtResource("92_t8lqf")
+size = Vector3(47.689358, 1, 48.824425)
+
+[sub_resource type="Resource" id="Resource_bhd7j"]
+script = ExtResource("92_t8lqf")
+size = Vector3(18.128065, 1, 8.708492)
+
+[sub_resource type="Resource" id="Resource_fovt1"]
+script = ExtResource("86_tnmws")
+amount = 300
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_fw5y3"]
+script = ExtResource("87_nplib")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_fptm0"]
+script = ExtResource("88_6bqeh")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_jgofx"]
+script = ExtResource("89_o2ffu")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_thqng"]
+script = ExtResource("84_rgkuh")
+stack = Array[ExtResource("85_gpt0h")]([SubResource("Resource_fovt1"), SubResource("Resource_fw5y3"), SubResource("Resource_fptm0"), SubResource("Resource_jgofx")])
+
+[sub_resource type="Resource" id="Resource_dfwgw"]
+script = ExtResource("92_t8lqf")
+size = Vector3(10.015469, 1, 11.0153885)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Resource" id="Resource_cdlvb"]
+script = ExtResource("92_t8lqf")
+size = Vector3(2.7737246, 1, 1.6890259)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="Resource" id="Resource_hjvjf"]
+script = ExtResource("92_t8lqf")
+size = Vector3(4.6943493, 1.2828451, 2.4661713)
+
+[sub_resource type="Resource" id="Resource_bmj4i"]
+script = ExtResource("86_tnmws")
+amount = 500
+restrict_height = true
+reference_frame = 1
+
+[sub_resource type="Resource" id="Resource_8vr5x"]
+script = ExtResource("87_nplib")
+position = Vector3(0.15, 0.15, 0.15)
+rotation = Vector3(20, 360, 20)
+scale = Vector3(0.1, 0.1, 0.1)
+reference_frame = 2
+
+[sub_resource type="Resource" id="Resource_wmwid"]
+script = ExtResource("88_6bqeh")
+offset_step = 0.2
+consecutive_step_multiplier = 0.75
+restrict_height = true
+
+[sub_resource type="Resource" id="Resource_fbijd"]
+script = ExtResource("89_o2ffu")
+ray_length = 5.0
+ray_offset = 5.0
+remove_points_on_miss = false
+align_with_collision_normal = true
+
+[sub_resource type="Resource" id="Resource_7c7c7"]
+script = ExtResource("84_rgkuh")
+stack = Array[ExtResource("85_gpt0h")]([SubResource("Resource_bmj4i"), SubResource("Resource_8vr5x"), SubResource("Resource_wmwid"), SubResource("Resource_fbijd")])
+
+[sub_resource type="Resource" id="Resource_xje2v"]
+script = ExtResource("92_t8lqf")
+size = Vector3(9.855955, 1, 11.4306755)
+
+[sub_resource type="Resource" id="Resource_ew3tc"]
+script = ExtResource("92_t8lqf")
+size = Vector3(5.0436354, 1, 2.4670715)
+metadata/_custom_type_script = "uid://bvuoca8tro7bt"
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_as8ev"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 15.74
+dof_blur_far_transition = 9.05
+dof_blur_amount = 0.03
+
+[node name="main_menu" type="Node3D" unique_id=1784972310]
+
+[node name="world3d" type="Node3D" parent="." unique_id=938231918]
+
+[node name="ground" type="MeshInstance3D" parent="world3d" unique_id=1571228529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0041873455, 0, -7.2391596)
+mesh = SubResource("PlaneMesh_2n722")
+skeleton = NodePath("")
+surface_material_override/0 = ExtResource("1_qqk0j")
+
+[node name="Moon" type="DirectionalLight3D" parent="world3d" unique_id=689026917]
+transform = Transform3D(0.9996101, 0.017947685, -0.021389216, 0, 0.76604444, 0.64278764, 0.02792164, -0.642537, 0.76574576, 0.0041873455, 0, 0)
+light_color = Color(0.6627451, 0.7372549, 1, 1)
+light_energy = 0.1
+shadow_enabled = true
+shadow_opacity = 0.8
+shadow_blur = 1.3
+directional_shadow_max_distance = 150.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="world3d" unique_id=543889745]
+environment = SubResource("Environment_xg7my")
+
+[node name="ProtonScatter" type="Node3D" parent="world3d" unique_id=281670936]
+script = ExtResource("83_qhwck")
+global_seed = 5
+modifier_stack = SubResource("Resource_ggkx6")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="world3d/ProtonScatter" unique_id=1162566629]
+script = ExtResource("90_lfnw2")
+path = "uid://b7bah4px4k2r7"
+
+[node name="ScatterShape" type="Node3D" parent="world3d/ProtonScatter" unique_id=1435847168]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0.028653383, 0)
+script = ExtResource("91_8x681")
+shape = SubResource("Resource_wlsvp")
+
+[node name="ScatterShape2" type="Node3D" parent="world3d/ProtonScatter" unique_id=1149128828]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0.028653383, -21.03336)
+script = ExtResource("91_8x681")
+negative = true
+shape = SubResource("Resource_f3cs8")
+
+[node name="ProtonScatter2" type="Node3D" parent="world3d" unique_id=52766353]
+script = ExtResource("83_qhwck")
+global_seed = 104
+modifier_stack = SubResource("Resource_ucnu3")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="world3d/ProtonScatter2" unique_id=1892954055]
+script = ExtResource("90_lfnw2")
+path = "uid://c8ex21pjxu4r8"
+
+[node name="ScatterShape" type="Node3D" parent="world3d/ProtonScatter2" unique_id=387163756]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0.06600571, 0)
+script = ExtResource("91_8x681")
+shape = SubResource("Resource_5qviw")
+
+[node name="ScatterShape3" type="Node3D" parent="world3d/ProtonScatter2" unique_id=1122898209]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, -0.05075741, 0.028653383, -21.03336)
+script = ExtResource("91_8x681")
+negative = true
+shape = SubResource("Resource_bhd7j")
+
+[node name="ProtonScatter3" type="Node3D" parent="world3d" unique_id=145262450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.630192, 0, -25.607075)
+script = ExtResource("83_qhwck")
+global_seed = 96
+modifier_stack = SubResource("Resource_thqng")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="world3d/ProtonScatter3" unique_id=602310761]
+script = ExtResource("90_lfnw2")
+path = "uid://ttihcotq6f6g"
+
+[node name="ScatterShape" type="Node3D" parent="world3d/ProtonScatter3" unique_id=329614403]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.1729889, 0, -3.7992592)
+script = ExtResource("91_8x681")
+shape = SubResource("Resource_dfwgw")
+
+[node name="ScatterShape2" type="Node3D" parent="world3d/ProtonScatter3" unique_id=1403161833]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0.93934345, 0, -9.406418)
+script = ExtResource("91_8x681")
+negative = true
+shape = SubResource("Resource_cdlvb")
+
+[node name="ScatterShape3" type="Node3D" parent="world3d/ProtonScatter3" unique_id=1414890896]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.7392702, 0.2615193, -8.33601)
+script = ExtResource("91_8x681")
+negative = true
+shape = SubResource("Resource_hjvjf")
+
+[node name="ProtonScatter4" type="Node3D" parent="world3d" unique_id=1174337389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.630192, 0, -25.607075)
+script = ExtResource("83_qhwck")
+global_seed = 35
+modifier_stack = SubResource("Resource_7c7c7")
+Performance/use_chunks = true
+Performance/chunk_dimensions = Vector3(15, 15, 15)
+metadata/_custom_type_script = "uid://unu8ovfren7n"
+
+[node name="ScatterItem" type="Node3D" parent="world3d/ProtonScatter4" unique_id=1791299227]
+script = ExtResource("90_lfnw2")
+path = "uid://xqs35e0j538f"
+
+[node name="ScatterShape" type="Node3D" parent="world3d/ProtonScatter4" unique_id=1595575264]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.1073055, 0, -3.586277)
+script = ExtResource("91_8x681")
+shape = SubResource("Resource_xje2v")
+
+[node name="ScatterShape2" type="Node3D" parent="world3d/ProtonScatter4" unique_id=281903124]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 1.7790279, 0.2615193, -8.398083)
+script = ExtResource("91_8x681")
+negative = true
+shape = SubResource("Resource_ew3tc")
+
+[node name="Camera3D" type="Camera3D" parent="world3d" unique_id=793985630]
+transform = Transform3D(-0.91949975, -0.14631276, -0.36484635, 0, 0.92814803, -0.37221122, 0.3930907, -0.3422481, -0.8534319, -6.7899213, 0.32486773, -34.378197)
+attributes = SubResource("CameraAttributesPractical_as8ev")
+
+[node name="oak_tree" parent="world3d" unique_id=1935846227 instance=ExtResource("97_setvd")]
+transform = Transform3D(0.9763753, 0, 0.21608177, 0, 1, 0, -0.21608177, 0, 0.9763753, -5.0662913, 0, -33.76589)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="world3d" unique_id=1065021391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.134567, 1.7851679, -36.799816)
+omni_range = 4.2901616
+
+[node name="main_menu_ui" type="Control" parent="." unique_id=1626379129]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("15_ch2lh")
+
+[node name="Start" type="Button" parent="main_menu_ui" unique_id=894417206]
+layout_mode = 0
+offset_left = 98.0
+offset_top = 99.0
+offset_right = 255.0
+offset_bottom = 176.0
+theme_override_colors/font_color = Color(0.7750631, 0.7750635, 0.77506316, 1)
+theme_override_colors/font_pressed_color = Color(0.9869887, 0.9193376, 2.3102762e-06, 1)
+theme_override_colors/font_hover_color = Color(0.827451, 0.7921569, 0.46666667, 1)
+theme_override_font_sizes/font_size = 40
+text = "Start"
+flat = true
+
+[node name="Settings" type="Button" parent="main_menu_ui" unique_id=1313552352]
+layout_mode = 0
+offset_left = 52.0
+offset_top = 207.0
+offset_right = 254.0
+offset_bottom = 284.0
+theme_override_colors/font_color = Color(0.7764706, 0.7764706, 0.7764706, 1)
+theme_override_colors/font_pressed_color = Color(0.9882353, 0.91764706, 0, 1)
+theme_override_colors/font_hover_color = Color(0.827451, 0.7921569, 0.46666667, 1)
+theme_override_font_sizes/font_size = 40
+text = "Settings
+"
+flat = true
+
+[node name="Controls" type="Button" parent="main_menu_ui" unique_id=902684227]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 327.0
+offset_right = 239.0
+offset_bottom = 404.0
+theme_override_colors/font_color = Color(0.7764706, 0.7764706, 0.7764706, 1)
+theme_override_colors/font_pressed_color = Color(0.9882353, 0.91764706, 0, 1)
+theme_override_colors/font_hover_color = Color(0.827451, 0.7921569, 0.46666667, 1)
+theme_override_font_sizes/font_size = 40
+text = "Controls"
+flat = true
+
+[node name="Quit" type="Button" parent="main_menu_ui" unique_id=270131865]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 437.0
+offset_right = 214.0
+offset_bottom = 514.0
+theme_override_colors/font_color = Color(0.7764706, 0.7764706, 0.7764706, 1)
+theme_override_colors/font_pressed_color = Color(0.9882353, 0.91764706, 0, 1)
+theme_override_colors/font_hover_color = Color(0.8283235, 0.7930097, 0.46755576, 1)
+theme_override_font_sizes/font_size = 40
+text = "Quit"
+flat = true
